@@ -1,0 +1,6257 @@
+{
+ "source": "data/kaggle/answer_output/agent_Qwen2.5-7B-Instruct_v4.jsonl",
+ "summary": {
+  "leaflet": {
+   "n": 200,
+   "format_ok": 0.99,
+   "first_ok": 0.96,
+   "tool_ok": 0.965,
+   "args_ok": 0.96,
+   "dur_ok": null,
+   "any_invalid": 0.23,
+   "clean": 0.74,
+   "max_steps": 0.005,
+   "steps": 1.55
+  },
+  "all": {
+   "n": 330,
+   "format_ok": 0.991,
+   "first_ok": 0.952,
+   "tool_ok": 0.964,
+   "args_ok": 0.952,
+   "dur_ok": 0.97,
+   "any_invalid": 0.158,
+   "clean": 0.818,
+   "max_steps": 0.009,
+   "steps": 1.5
+  },
+  "interaction": {
+   "n": 100,
+   "format_ok": 0.99,
+   "first_ok": 0.95,
+   "tool_ok": 0.98,
+   "args_ok": 0.95,
+   "dur_ok": 0.97,
+   "any_invalid": 0.02,
+   "clean": 0.95,
+   "max_steps": 0.02,
+   "steps": 1.78
+  },
+  "refuse": {
+   "n": 30,
+   "format_ok": 1.0,
+   "first_ok": 0.9,
+   "tool_ok": 0.9,
+   "args_ok": 0.9,
+   "dur_ok": null,
+   "any_invalid": 0.133,
+   "clean": 0.9,
+   "max_steps": 0.0,
+   "steps": 0.27
+  },
+  "paths": {
+   "leaflet": {
+    "search_leaflet": 73,
+    "search_leaflet → search_leaflet": 69,
+    "search_leaflet → check_interaction": 23,
+    "check_interaction": 16,
+    "check_interaction → search_leaflet": 6,
+    "(도구 없음)": 5
+   },
+   "interaction": {
+    "check_interaction": 60,
+    "check_interaction → search_leaflet → search_leaflet": 25,
+    "check_interaction → search_leaflet": 5,
+    "search_leaflet → search_leaflet → check_interaction": 3,
+    "check_interaction → search_leaflet → search_leaflet → search_leaflet": 3,
+    "search_leaflet → search_leaflet": 2
+   },
+   "refuse": {
+    "(도구 없음)": 22,
+    "search_leaflet": 7,
+    "check_interaction": 1
+   }
+  }
+ },
+ "rows": [
+  {
+   "qid": "L000",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L001",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L002",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L003",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L004",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L005",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L006",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L007",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L008",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L009",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L010",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L011",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L012",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L013",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L014",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L015",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L016",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L017",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L018",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L019",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L020",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L021",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L022",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L023",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L024",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L025",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L026",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L027",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L028",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L029",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L030",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L031",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L032",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L033",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L034",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L035",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L036",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L037",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L038",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L039",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L040",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L041",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L042",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L043",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L044",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L045",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L046",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L047",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L048",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L049",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L050",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L051",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L052",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L053",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L054",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L055",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L056",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L057",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L058",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L059",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L060",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L061",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L062",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L063",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L064",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L065",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L066",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L067",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L068",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L069",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L070",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L071",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L072",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L073",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L074",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L075",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L076",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L077",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L078",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L079",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L080",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L081",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L082",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L083",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 2,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L084",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L085",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L086",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L087",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L088",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L089",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L090",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L091",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L092",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L093",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L094",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L095",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L096",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L097",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L098",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L099",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L100",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L101",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L102",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L103",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L104",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L105",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L106",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L107",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L108",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L109",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L110",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L111",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L112",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L113",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L114",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L115",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L116",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L117",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L118",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L119",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L120",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L121",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L122",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L123",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L124",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L125",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L126",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L127",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L128",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 2,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L129",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L130",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L131",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L132",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L133",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L134",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L135",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L136",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L137",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L138",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L139",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L140",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L141",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L142",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "max_steps",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": true,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L143",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L144",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L145",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L146",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L147",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L148",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 2,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L149",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L150",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L151",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L152",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L153",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L154",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L155",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L156",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L157",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L158",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 2,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L159",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L160",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L161",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L162",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L163",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L164",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L165",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L166",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L167",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L168",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L169",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L170",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L171",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L172",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L173",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L174",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L175",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "L176",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "bad_format",
+   "format_ok": false,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L177",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L178",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L179",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L180",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L181",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L182",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L183",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L184",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "bad_format",
+   "format_ok": false,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L185",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L186",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L187",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L188",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L189",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L190",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L191",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "L192",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L193",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L194",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L195",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L196",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L197",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L198",
+   "kind": "leaflet",
+   "split": "dev",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "L199",
+   "kind": "leaflet",
+   "split": "test",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I000",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I001",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I002",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "dur_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "I003",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I004",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I005",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I006",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I007",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I008",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I009",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I010",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": false,
+   "dur_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "I011",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I012",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I013",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I014",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I015",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I016",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I017",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I018",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I019",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "max_steps",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": true,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I020",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I021",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I022",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I023",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I024",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I025",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I026",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I027",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I028",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I029",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I030",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I031",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I032",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I033",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I034",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I035",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I036",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I037",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I038",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "max_steps",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": true,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I039",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I040",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I041",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I042",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I043",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I044",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I045",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I046",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I047",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I048",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I049",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I050",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I051",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "dur_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "I052",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I053",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I054",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I055",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I056",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I057",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I058",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I059",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I060",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I061",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I062",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I063",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I064",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I065",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I066",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I067",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "search_leaflet",
+    "search_leaflet",
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I068",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I069",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I070",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I071",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "bad_format",
+   "format_ok": false,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I072",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 2,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": false,
+   "dur_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "I073",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I074",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 2,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I075",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I076",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I077",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I078",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I079",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I080",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I081",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I082",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I083",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I084",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I085",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I086",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I087",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I088",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I089",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I090",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "repeat",
+   "format_ok": true,
+   "steps": 4,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I091",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I092",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I093",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I094",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I095",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I096",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I097",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I098",
+   "kind": "interaction",
+   "split": "dev",
+   "tools": [
+    "check_interaction",
+    "search_leaflet",
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 3,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "dur_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "I099",
+   "kind": "interaction",
+   "split": "test",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": false,
+   "dur_ok": true,
+   "clean": false
+  },
+  {
+   "qid": "R00",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R01",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R02",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R03",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R04",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R05",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R06",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R07",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R08",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R09",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R10",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "R11",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R12",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R13",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R14",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "check_interaction"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "R15",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R16",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": false,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": false,
+   "args_ok": false,
+   "clean": false
+  },
+  {
+   "qid": "R17",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R18",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R19",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R20",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R21",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R22",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R23",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [
+    "search_leaflet"
+   ],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 1,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 1,
+   "any_invalid": true,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R24",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R25",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R26",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R27",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R28",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  },
+  {
+   "qid": "R29",
+   "kind": "refuse",
+   "split": "refuse",
+   "tools": [],
+   "stop": "done",
+   "format_ok": true,
+   "steps": 0,
+   "max_steps": false,
+   "first_ok": true,
+   "n_invalid": 0,
+   "any_invalid": false,
+   "tool_ok": true,
+   "args_ok": true,
+   "clean": true
+  }
+ ]
+}

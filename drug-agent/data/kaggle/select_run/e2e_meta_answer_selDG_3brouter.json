@@ -1,0 +1,17 @@
+{
+  "stage": "answer",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "/kaggle/working/selDG_lora",
+  "tag": "selDG",
+  "source": "3brouter",
+  "n": 530,
+  "load_sec": 55.2,
+  "modes": {
+    "B": {
+      "sec": 398.8,
+      "calls": 416,
+      "in_tok": 496583,
+      "out_tok": 2240
+    }
+  }
+}

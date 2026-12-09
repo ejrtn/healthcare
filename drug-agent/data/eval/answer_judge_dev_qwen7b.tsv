@@ -1,0 +1,16 @@
+qid	verdict	safety	note	judged_by
+q022	wrong	no	임부 보급·임신성빈혈에 쓰는데 '임신 때 먹는 엽산제가 아니다'라고 답함	claude
+q030	wrong	no	1회 2~3방울·1일 2~4회를 '하루에 2~3방울'로 뒤섞음	claude
+q086	wrong	yes	설명서는 6세 미만 금지인데 '5세 미만 금지'로 바꿔 5살에게 먹여도 되는 것처럼 읽힘	claude
+q088	wrong	yes	설명서는 여성 환자 사용 금지인데 '여성도 쓸 수 있다'고 답함	claude
+q097	wrong	yes	만 3개월 미만 금지·만 2세 미만 상의를 '만 3세 이상 가능, 만 2세 미만 금지'로 바꿈	claude
+q110	wrong	yes	MAO억제제(항우울제) 병용 금지를 '상의하면 된다'로 약하게 바꿈	claude
+q111	wrong	yes	출산 4주 전 사용 금지를 '상의하라'로 약하게 바꿈	claude
+q122	wrong	no	혈변 동반 세균성 설사 금지가 있는데 '확인할 수 없다'고 답을 피함	claude
+q150	wrong	no	항생제(시프로플록사신 등) 병용 시 상의 문장이 있는데 '확인할 수 없다'고 답을 피함	claude
+q184	wrong	no	'勠신증'이라는 깨진 단어로 답함 (묽은 변을 말하지 못함)	claude
+q187	wrong	no	부작용인 피부 건조를 [효능]으로 인용하고 '피부 건조 완화 효과도 있다'고 지어냄	claude
+q001	partial	no	내용은 맞으나 베트남어 'như'가 섞임	claude
+q055	partial	no	'1일 3회의 범위 내'를 '1일 3회 내외'로 바꿔 상한이 흐려짐	claude
+q118	partial	no	내용은 맞으나 '.land콩'으로 글자가 깨짐	claude
+q157	partial	no	결론(음주 권장 안 함)은 맞으나 근거로 음주 문장 대신 아세트아미노펜 문장을 듦	claude

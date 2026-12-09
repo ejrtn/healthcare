@@ -1,0 +1,330 @@
+{"qid": "L000", "answer": "효능 중 \"야맹증(밤에 잘 못보는 증상)의 완화\"가 언급되어 있어 야맹증에도 도움이 될 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1380, "n_tokens": 41}
+{"qid": "L001", "answer": "리보테인정은 입꼬리염, 구순염, 구내염, 설염, 습진, 피부염 등 다양한 피부 질환에 사용할 수 있는 약입니다.", "finish_reason": "stop", "n_prompt_tokens": 795, "n_tokens": 45}
+{"qid": "L002", "answer": "비보존 에르도스테인캡슐은 급ㆍ만성 호흡기질환에서의 점액용해 및 거담에 사용됩니다.", "finish_reason": "stop", "n_prompt_tokens": 667, "n_tokens": 37}
+{"qid": "L003", "answer": "알게나정은 위·십이지장궤양, 위염, 위산과다, 속쓰림, 구역, 구토, 위통, 신트림의 증상에 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 930, "n_tokens": 48}
+{"qid": "L004", "answer": "효능에서 손발 저림이나 수족냉증에 대해 다음과 같이 기재되어 있습니다:\n\n\"말초혈행장애 및 갱년기 시 어깨·목결림, 수족저림·수족냉증(손발이 차가움) 증상의 완화\"", "finish_reason": "stop", "n_prompt_tokens": 1332, "n_tokens": 67}
+{"qid": "L005", "answer": "사용법 섹션에서 속쓰림을 치료하는 데 사용할 수 있는 약으로 마게이트정(알마게이트)이 언급되어 있습니다. 따라서 속쓰림을 치료하기 위해 마게이트정을 먹을 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 980, "n_tokens": 67}
+{"qid": "L006", "answer": "효능 부분에서 \"코감기(급성비염), 알레르기성 비염 또는 부비동염에 의한 코막힘, 콧물, 재채기, 눈물, 인후통, 머리 무거움의 완화에 사용합니다.\"라고 적혀 있어, 비염 때문에 코 막힐 때 코코엔캡슐을 먹는 것이 적합합니다.", "finish_reason": "stop", "n_prompt_tokens": 1455, "n_tokens": 95}
+{"qid": "L007", "answer": "건아이점안액은 눈의 건조증상의 완화, 자극의 일시적 경감에 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 650, "n_tokens": 32}
+{"qid": "L008", "answer": "덱스트론정300은 만성 다발성 관절염, 류마티스관절염 등의 관절증 치료보조에 사용할 수 있습니다. 따라서 류마티스 관절염에 사용될 수 있습니다. 그러나 사용 전에는 반드시 의사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 2463, "n_tokens": 70}
+{"qid": "L009", "answer": "효능 섹션에서 위장관계 질환의 발작성 동통(통증) 또는 담도계, 비뇨기계, 월경곤란증 등 여성 생식기계의 기능장애 및 경련성 동통에 대해 설명하고 있으나, 생리통과 같은 쥐어짜는 통증에 대한 명시적인 언급은 없습니다. 따라서 샤이닝정이 생리통과 같은 쥐어짜는 통증에 효과적인 약제가 아님을 알 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1359, "n_tokens": 119}
+{"qid": "L010", "answer": "리노콜드시럽은 감기 또는 알레르기성 및 혈관운동성 비염(코염)에 의한 재채기, 콧물, 코막힘, 눈물과 부비동염에 의한 비충혈(코막힘)의 일시적 완화를 돕습니다.", "finish_reason": "stop", "n_prompt_tokens": 1025, "n_tokens": 76}
+{"qid": "L011", "answer": "효능 > 잇몸염에 사용 가능합니다.", "finish_reason": "stop", "n_prompt_tokens": 764, "n_tokens": 13}
+{"qid": "L012", "answer": "효능 중에 두드러기에 대해서 설명되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 845, "n_tokens": 14}
+{"qid": "L013", "answer": "효능 섹션에서 \"위·십이지장궤양, 위염, 위산과다, 속쓰림, 구역, 구토, 위통, 신트림의 제산작용 및 증상의 개선에 사용합니다.\"라고 적혀 있어 위염에 사용될 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 972, "n_tokens": 70}
+{"qid": "L014", "answer": "도나펜에프연질캡슐은 두통, 치통, 발치후 동통, 인후(목구멍)통, 귀의 통증, 관절통, 신경통, 요통, 근육통, 견통(어깨결림), 타박통, 골절통, 염좌통(삠통증), 월경통(생리통), 외상통 등의 통증에 사용합니다. 또한 발열시의 해열에도 사용할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1523, "n_tokens": 117}
+{"qid": "L015", "answer": "효능 부분에서 \"입술 갈라짐\"에 대해 언급하고 있으므로, 큐립연고는 입술 갈라졌을 때 큐립연고를 바르는 것이 적합합니다.", "finish_reason": "stop", "n_prompt_tokens": 716, "n_tokens": 49}
+{"qid": "L016", "answer": "주의사항에 따르면, 테니스 엘보에 붙여 사용하는 것은 권장되지 않습니다. 이 약에 대해 광과민증이 나타날 수 있으므로, 이 약을 사용하기 전에 기관지천식, 임부, 수유부는 의사 또는 약사와 상의하라고 명시되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 930, "n_tokens": 83}
+{"qid": "L017", "answer": "효능 섹션에서 감기의 여러 증상(인후(목구멍)통, 오한(춥고 떨리는 증상), 발열, 두통, 관절통, 근육통)의 완화에 사용된다고 적혀 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1673, "n_tokens": 64}
+{"qid": "L018", "answer": "네, 테르미나겔은 피부사상균에 의한 피부진균감염증에 사용되는 약으로 무좀 치료에 사용됩니다.", "finish_reason": "stop", "n_prompt_tokens": 633, "n_tokens": 40}
+{"qid": "L019", "answer": "헬민200연질캡슐은 간기능장애의 보조 치료에 사용되는 약입니다.", "finish_reason": "stop", "n_prompt_tokens": 566, "n_tokens": 29}
+{"qid": "L020", "answer": "이브듀오시럽은 통풍에 사용할 수 있는 약으로 기재되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 2577, "n_tokens": 23}
+{"qid": "L021", "answer": "리버텍트골드 연질캡슐은 만성 간질환, 간경변, 독성 간질환의 보조치료에 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 612, "n_tokens": 39}
+{"qid": "L022", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 1108, "n_tokens": 3}
+{"qid": "L023", "answer": "아노덱스골드정에 철분 보충 효과가 있는 정보는 없습니다.", "finish_reason": "stop", "n_prompt_tokens": 1485, "n_tokens": 21}
+{"qid": "L024", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 1038, "n_tokens": 2}
+{"qid": "L025", "answer": "효능 섹션에서 상처 조직의 치료 후 처치에 대해 설명하고 있으며, 여드름 흉터도 포함된다고 합니다.", "finish_reason": "stop", "n_prompt_tokens": 783, "n_tokens": 36}
+{"qid": "L026", "answer": "신경통, 허리통, 어깨결림에 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 771, "n_tokens": 19}
+{"qid": "L027", "answer": "효능에서 기침에 대한 정보를 찾을 수 있습니다. 판토-에이내복액은 감기의 여러 증상 중 기침에도 완화에 사용될 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1630, "n_tokens": 44}
+{"qid": "L028", "answer": "로타인정은 알레르기성 비염, 만성 특발성 두드러기에 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 822, "n_tokens": 26}
+{"qid": "L029", "answer": "효능 부분에서 \"치주치료 후 치은염, 경·중등도 치주염의 보조치료에 사용합니다.\"라고 적혀있어, 잇몸 치료 후에 먹는 약이기는 합니다.", "finish_reason": "stop", "n_prompt_tokens": 715, "n_tokens": 55}
+{"qid": "L030", "answer": "1회 2~3방울, 1일 2~4회 점안합니다.", "finish_reason": "stop", "n_prompt_tokens": 739, "n_tokens": 23}
+{"qid": "L031", "answer": "1일 1회, 1매를 환부(질환 부위)에 부착합니다.", "finish_reason": "stop", "n_prompt_tokens": 852, "n_tokens": 25}
+{"qid": "L032", "answer": "1회 1캡슐 1일 3회 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 614, "n_tokens": 18}
+{"qid": "L033", "answer": "판이실캡슐의 평균 치료 기간은 3~6개월입니다.", "finish_reason": "stop", "n_prompt_tokens": 675, "n_tokens": 24}
+{"qid": "L034", "answer": "1 정", "finish_reason": "stop", "n_prompt_tokens": 640, "n_tokens": 3}
+{"qid": "L035", "answer": "쎄쎄500산 6살 아이는 1회 1포씩, 1일 2회 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 864, "n_tokens": 31}
+{"qid": "L036", "answer": "프리미어평위천액 10살 아이는 1회 1/2병 (40 mL)을 마십니다.", "finish_reason": "stop", "n_prompt_tokens": 728, "n_tokens": 33}
+{"qid": "L037", "answer": "포비돈요오드 10%(유효요오드 1%) 30 mL를 온수 약 1 L에 희석하여 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 1045, "n_tokens": 43}
+{"qid": "L038", "answer": "1일 2회 아침, 저녁으로 사용합니다.", "finish_reason": "stop", "n_prompt_tokens": 833, "n_tokens": 15}
+{"qid": "L039", "answer": "1회 1정씩 먹습니다.", "finish_reason": "stop", "n_prompt_tokens": 751, "n_tokens": 11}
+{"qid": "L040", "answer": "처음 쓸 때는 1일 1회 취침전에 바르십시오.", "finish_reason": "stop", "n_prompt_tokens": 1154, "n_tokens": 22}
+{"qid": "L041", "answer": "1일 4~5회 점안하십시오.", "finish_reason": "stop", "n_prompt_tokens": 860, "n_tokens": 14}
+{"qid": "L042", "answer": "프리겔현탁액은 식후 30분∼1시간에 복용해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 950, "n_tokens": 25}
+{"qid": "L043", "answer": "9~12개월입니다.", "finish_reason": "stop", "n_prompt_tokens": 1083, "n_tokens": 9}
+{"qid": "L044", "answer": "바른 후 드레싱하거나 드레싱하지 않은 상태로 치료할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 887, "n_tokens": 24}
+{"qid": "L045", "answer": "득생만통고첩부제는 1일 1매씩 붙입니다.", "finish_reason": "stop", "n_prompt_tokens": 613, "n_tokens": 21}
+{"qid": "L046", "answer": "1일 1회, 1회 1정 식후 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 1159, "n_tokens": 21}
+{"qid": "L047", "answer": "미키크림은 1일 수회 환부에 적당량을 바릅니다.", "finish_reason": "stop", "n_prompt_tokens": 683, "n_tokens": 25}
+{"qid": "L048", "answer": "복용간격은 4시간 이상으로 합니다.", "finish_reason": "stop", "n_prompt_tokens": 830, "n_tokens": 13}
+{"qid": "L049", "answer": "아니요, 쓰고 남은 약은 버려야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 809, "n_tokens": 19}
+{"qid": "L050", "answer": "성인은 증상에 따라 필요시 각 비강에 2방울씩 점적합니다.", "finish_reason": "stop", "n_prompt_tokens": 470, "n_tokens": 25}
+{"qid": "L051", "answer": "1일 3~5회 분무합니다. 사용간격은 최소 2시간 이상으로 합니다.", "finish_reason": "stop", "n_prompt_tokens": 608, "n_tokens": 25}
+{"qid": "L052", "answer": "제일알지싹세티 연질캡슐은 취침 전에 먹는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1320, "n_tokens": 24}
+{"qid": "L053", "answer": "1~3회", "finish_reason": "stop", "n_prompt_tokens": 777, "n_tokens": 5}
+{"qid": "L054", "answer": "페인엔젤이부연질캡슐 하루 최대 8캡슐(3,200 mg)까지 복용할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 2386, "n_tokens": 35}
+{"qid": "L055", "answer": "만 15세 이상 및 성인은 1회 1개, 1일 3회 범위 내에서 직장내에 삽입합니다.", "finish_reason": "stop", "n_prompt_tokens": 749, "n_tokens": 38}
+{"qid": "L056", "answer": "5살 아이는 1회 50~100 mg(2.5~5 mL)를 1일 3~4회 복용하고 공복시 복용은 피하는 것이 바람직합니다. 따라서 5살 아이는 1회 50~100 mg를 2.5~5 mL로 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 2531, "n_tokens": 83}
+{"qid": "L057", "answer": "업텐션액은 아침에 복용하는 것이 좋지만 취침 전에도 복용할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 721, "n_tokens": 27}
+{"qid": "L058", "answer": "디큐펜맥스정 하루에 최대 8정(4 g)을 초과해서는 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 1435, "n_tokens": 28}
+{"qid": "L059", "answer": "성인은 1일 1회 1캡슐을 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 892, "n_tokens": 20}
+{"qid": "L060", "answer": "성인은 1일 1회 1캡슐(철로서 150 ㎎)을 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 1126, "n_tokens": 30}
+{"qid": "L061", "answer": "처음 2주간은 최소한 일주일에 2번 사용하십시오.", "finish_reason": "stop", "n_prompt_tokens": 586, "n_tokens": 22}
+{"qid": "L062", "answer": "시어스테그 프리미움겔은 성교 5~15분 전에 발라야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 655, "n_tokens": 27}
+{"qid": "L063", "answer": "하벤유에스캡슐은 1회 1캡슐씩, 1일 3회 식후에 4시간 이상 간격을 두고 복용합니다.", "finish_reason": "stop", "n_prompt_tokens": 1087, "n_tokens": 43}
+{"qid": "L064", "answer": "1일 2~4캡슐(1,000～2,000 mg)씩, 1개월 중 10～20일간 복용합니다. 따라서 한 달에 10~20일 동안 먹어야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 790, "n_tokens": 62}
+{"qid": "L065", "answer": "매일 세 잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오. 따라서 술을 자주 마시는 사람이 이 약을 먹는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 2456, "n_tokens": 65}
+{"qid": "L066", "answer": "피부 발진이 생기면 즉시 복용을 중지하고 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1526, "n_tokens": 29}
+{"qid": "L067", "answer": "아니요, 임신 3개월 이내 또는 임신하고 있을 가능성이 있는 여성은 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1126, "n_tokens": 32}
+{"qid": "L068", "answer": "이 약은 사람 태반 유래 성분을 함유하고 있으나, 원재료인 사람 태반을 제공하기로 동의한 임산부에 대하여 문진과 여타 감염증의 미감염 사실을 확인하고, 제조공정 중 바이러스 불활성화 과정 등을 통하여 감염증의 전파를 방지토록 하고 있으나, 사람 태반을 원재료로 사용하여 제조한 것이므로 그 유익성이 위험성을 상회하는 경우에만 복용하십시오. 따라서 이 약을 먹는 것이 안전한지 여부는 개인의 건강 상태와 감염 여부 등에 따라 달라질 수 있습니다. 의사와 상의 후 사용하시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 847, "n_tokens": 173}
+{"qid": "L069", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 955, "n_tokens": 2}
+{"qid": "L070", "answer": "아니요, 다른 해열제와 함께 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1618, "n_tokens": 18}
+{"qid": "L071", "answer": "아니요, 임신 중에 이 약을 먹는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1105, "n_tokens": 23}
+{"qid": "L072", "answer": "알비코정을 복용 중에 피부에 고름, 물집 같은 이상 반응이 나타나면 즉시 복용을 중단하고 의사 또는 약사와 상담해야 합니다. 이 반응은 중증 피부 이상반응으로 간주되므로 신속한 조치가 필요합니다.", "finish_reason": "stop", "n_prompt_tokens": 1304, "n_tokens": 73}
+{"qid": "L073", "answer": "네, 하루 최대 용량을 초과하여 복용하면 위험할 수 있습니다. 데이터에 따르면 이 약을 복용할 때 매우 드물게 치명적일 수 있는 급성전신발진고름물집증, 피부점막안증후군(스티븐스-존슨증후군), 독성표피괴사용해(리엘증후군)와 같은 중대한 피부반응이 보고되었고, 이 약 복용 후 피부발진 또는 다른 과민반응의 징후가 나타나면 즉시 복용을 중단해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1779, "n_tokens": 151}
+{"qid": "L074", "answer": "매일 세잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1921, "n_tokens": 41}
+{"qid": "L075", "answer": "아니요. 페닐케톤뇨증 환자는 이 약을 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1285, "n_tokens": 27}
+{"qid": "L076", "answer": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오. 이 약 복용 후 아세트아미노펜을 초과 복용할 경우 간손상이 발생할 수 있으므로 주의が必要합니다.", "finish_reason": "stop", "n_prompt_tokens": 1969, "n_tokens": 59}
+{"qid": "L077", "answer": "예, 매일 세잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오.라고 경고되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1670, "n_tokens": 49}
+{"qid": "L078", "answer": "예, 만 6세 이하의 어린이가 과량 복용시 철분 중독성 사망을 일으킬 수 있으므로 어린이의 손에 닿지 않는 곳에 보관하십시오. 따라서 아이의 손이 닿는 곳에 두면 위험할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 964, "n_tokens": 75}
+{"qid": "L079", "answer": "예, 키즈부펜시럽을 복용하면 심장 쪽에 위험이 있습니다. 이 약은 중대한 심혈관계 혈전 반응, 심근경색증, 뇌졸중 등의 위험이 증가할 수 있으며, 위장관 출혈, 궤양 및 천공 등 심각한 위장관계 이상반응이 나타날 수 있습니다. 이러한 위험을 감지할 수 있도록 부작용을 즉시 의사 또는 약사와 상의하는 것이 중요합니다.", "finish_reason": "stop", "n_prompt_tokens": 1704, "n_tokens": 126}
+{"qid": "L080", "answer": "경고 섹션에 고혈압 환자가 이 약을 복용할 때는 의사 또는 약사와 상의하라는 내용이 있습니다. 따라서 고혈압이 있는 경우 이 약을 복용하기 전에 반드시 의사 또는 약사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1767, "n_tokens": 66}
+{"qid": "L081", "answer": "네, 덱시로펜정을 복용하면 위장관의 출혈, 궤양 및 천공 등 치명적일 수 있는 중대한 위장관계 이상반응이 나타날 수 있습니다. 따라서 위장관에 문제가 있는 환자는 이 약을 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 2463, "n_tokens": 73}
+{"qid": "L082", "answer": "펜세타정 하루 최대 용량은 4,000 mg입니다.", "finish_reason": "stop", "n_prompt_tokens": 1393, "n_tokens": 22}
+{"qid": "L083", "answer": "이지엔6이브 연질캡슐을 사용할 때 조심해야 할 고혈압, 울혈심부전증, 확립된 허혈성 심장질환, 말초동맥질환, 뇌혈관질환을 가진 환자들은 신중히 고려하여 이부프로펜을 사용하고 고용량 이부프로펜(1일 2,400 mg)의 사용을 피하셔야 합니다. 또한, 심혈관계 위험 요소를 가지고 있는 환자가 고용량(1일 2,400 mg) 이부프로펜이 필요한 경우 장기간 치료를 시작하기 전 신중히 고려하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1608, "n_tokens": 165}
+{"qid": "L084", "answer": "매일 세잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1629, "n_tokens": 41}
+{"qid": "L085", "answer": "주의사항 항목에서 임부에 대해 언급되어 있어 임산부는 의사 또는 약사와 상의하라고 명시되어 있습니다. 따라서 임산부가 더모백겔을 사용할 수는 없지만, 사용여부는 의사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 658, "n_tokens": 65}
+{"qid": "L086", "answer": "6~12세 미만의 소아는 체중이 30 kg이상인 경우 1회 1정(10 mg), 1일 1회 복용합니다. 그러므로 5살 아이는 위약량을 초과하여 복용할 수 없습니다. 의사의 지시를 따르시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 742, "n_tokens": 78}
+{"qid": "L087", "answer": "주의사항 항목에서 유당불내증이 있는 환자는 이 약을 복용하지 말아야 함이 명시되어 있습니다. 따라서 유당불내증이 있는 환자는 이 약을 먹는 것을 권장하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 739, "n_tokens": 59}
+{"qid": "L088", "answer": "아니요, 마이녹실액 5%는 여성 환자에 사용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1497, "n_tokens": 24}
+{"qid": "L089", "answer": "의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 551, "n_tokens": 13}
+{"qid": "L090", "answer": "다리아정은 만 8세 이상부터 사용할 수 있으며, 일주일 이상 계속 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 639, "n_tokens": 32}
+{"qid": "L091", "answer": "상호작용 항목에서 녹차, 홍차 등 탄닌을 함유하는 차와 함께 복용할 때 임상검사치에 영향을 줄 수 있으며, 요를 황색으로 변하게 하여 임상검사치에 영향을 줄 수 있다는 정보가 있습니다. 이는 소변 색이 노랗게 변할 수 있는 가능성을 의미합니다.", "finish_reason": "stop", "n_prompt_tokens": 1177, "n_tokens": 93}
+{"qid": "L092", "answer": "주의사항 항목에서 신부전 환자는 의사 또는 약사와 상의하라고 명시되어 있습니다. 따라서 신부전 환자가 이 약을 먹을 수는 있지만, 개인의 신기능에 따라 용량을 조절해야 하므로 자세한 사항은 허가사항을 참고하라고 밝혀져 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1386, "n_tokens": 82}
+{"qid": "L093", "answer": "아니요, 고혈압이 있는 사람도 액티페린정을 복용하기 전에 의사와 상의해야 합니다. 이 약과 혈압강하제는 상호작용이 있을 수 있으므로, 복용을 결정하기 전에 전문가의 조언을 구해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1272, "n_tokens": 72}
+{"qid": "L094", "answer": "주의사항에 따르면, 몸이 허약하여 오랫동안 기침을 한 환자는 이 약을 복용하지 마시고, 의사 또는 약사와 상의하셔야 합니다. 따라서 기침을 오래 한 사람도 이 약을 먹는 것이 안전하지는 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 793, "n_tokens": 76}
+{"qid": "L095", "answer": "점안 후 시야가 흐려지는 것을 경험한 사람은 시야가 뚜렷해질 때까지 운전 및 기계조작을 하지 마십시오. 따라서 넣고 운전을 해도 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 1001, "n_tokens": 53}
+{"qid": "L096", "answer": "주의사항에 얼굴에 부착시킬 경우에는 눈에 닿지 않도록 주의하라고 명시되어 있습니다. 따라서 얼굴에 부착하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 688, "n_tokens": 42}
+{"qid": "L097", "answer": "만 3개월 미만의 영아는 이 약을 복용하지 마십시오. 그러므로 아기한테 먹여서는 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 1928, "n_tokens": 38}
+{"qid": "L098", "answer": "주의사항 항목에서 \"신장결석 환자\"는 이 약을 복용하지 말아야 함이 명시되어 있습니다. 따라서 신장결석이 있는 사람들은 이 약을 먹는 것을 권장하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1084, "n_tokens": 56}
+{"qid": "L099", "answer": "조아덱스판크림은 수유 중에 균열된 유두를 치료하기 위해 사용할 수 있습니다. 그러나 사용 전에 반드시 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 667, "n_tokens": 44}
+{"qid": "L100", "answer": "플로리진연질캡슐은 6세 미만의 유아가 복용하지 말아야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1400, "n_tokens": 28}
+{"qid": "L101", "answer": "부작용으로 여드름 증상이 나타날 수 있으므로 여드름에 사용하지 마십시오. 의사의 감독 없이 사용하지 마세요.", "finish_reason": "stop", "n_prompt_tokens": 1068, "n_tokens": 37}
+{"qid": "L102", "answer": "주의사항 항목에서 메가콘600정을 신장결석 환자에게 복용하지 말라고 명시되어 있습니다. 따라서 신장결석을 가지고 있다면 이 약을 복용하지 마시고, 의사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 927, "n_tokens": 63}
+{"qid": "L103", "answer": "설사가 발생하면 즉시 의사 또는 약사와 상의하십시오. 설사가 나타나는 경우 복용을 즉시 중지하고 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 976, "n_tokens": 40}
+{"qid": "L104", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 2428, "n_tokens": 2}
+{"qid": "L105", "answer": "만 12세 이하의 소아는 1회 권장용량을 4~6시간 마다 필요시 복용하십시오. 그러므로 1일 최대 권장복용 횟수는 3번(24시간)입니다. 따라서 아이의 열이 계속되는 동안 1일 최대 3회까지 이큐펜키즈에이시럽을 복용할 수 있습니다. 하지만 10일 이상 발열이 지속되는 경우 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1406, "n_tokens": 117}
+{"qid": "L106", "answer": "부작용으로 구내염(입안염)이 발생할 수 있으며, 이는 소변이 노랗게 변할 수 있는 증상입니다. 그러나 이는 특정 부작용이 아닙니다. 구체적인 증상에 대해선 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1153, "n_tokens": 66}
+{"qid": "L107", "answer": "아니요.", "finish_reason": "stop", "n_prompt_tokens": 702, "n_tokens": 5}
+{"qid": "L108", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 1290, "n_tokens": 2}
+{"qid": "L109", "answer": "연령, 증상에 따라 적절히 증감합니다. 사용을 중지하고 의사 또는 약사와 상의하십시오.라고 적혀있으므로, 여러 번 쓰지 않고도 약의 효과가 없을 경우 의사 또는 약사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 566, "n_tokens": 69}
+{"qid": "L110", "answer": "아니요, 의사 또는 약사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1700, "n_tokens": 18}
+{"qid": "L111", "answer": "주의사항 항목에서 출산일 4주전 환자에 대해 경고가 나와있어 출산 앞둔 임산부가 발라도 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 776, "n_tokens": 43}
+{"qid": "L112", "answer": "주의사항 항목에서 \"고혈압\" 환자는 이 약을 사용하지 말아야 함이 명시되어 있습니다. 따라서 고혈압이 있는 사람들은 이 약을 사용해서는 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 752, "n_tokens": 49}
+{"qid": "L113", "answer": "아니요, 천식이 있는 사람들은 이 약을 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1166, "n_tokens": 23}
+{"qid": "L114", "answer": "아기가 엑세라민에이스정을 먹을 수 있는지에 대한 정보는 데이터에 없습니다. 데이터에서 아기에게는 사용하지 말아야 함이 강조되어 있습니다. 의사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1454, "n_tokens": 54}
+{"qid": "L115", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 580, "n_tokens": 3}
+{"qid": "L116", "answer": "아니요, 이 약을 복용하기 전에 중증 또는 조절되지 않는 고혈압 환자는 이 약을 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1841, "n_tokens": 39}
+{"qid": "L117", "answer": "no\n\n주의사항에 따르면, 광과민증이 나타날 수 있으므로, 이 약을 사용 중이거나 사용 후 2주까지는 자외선을 피하라고 명시되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 948, "n_tokens": 50}
+{"qid": "L118", "answer": "땅콩에 과민증 환자는 이 약을 복용하지 마십시오. 따라서 땅콩 알레르기 환자는 메코마그빅정을 먹어도 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 1123, "n_tokens": 49}
+{"qid": "L119", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 1176, "n_tokens": 2}
+{"qid": "L120", "answer": "아니요.", "finish_reason": "stop", "n_prompt_tokens": 1868, "n_tokens": 5}
+{"qid": "L121", "answer": "지노칼정 신장질환 있는 사람들은 이 약을 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 889, "n_tokens": 23}
+{"qid": "L122", "answer": "사용법 섹션에서 로파인캡슐이 급성설사에 사용되며, 묽은 변이 있을 때마다 복용하도록 되어 있습니다. 따라서 피 섞인 설사에도 사용될 수 있습니다. 하지만 주의사항 섹션에서 과민증, 특정 질환 등에 대해서는 사용을 피해야 함이 명시되어 있으므로 이러한 상황에서는 의사의 지시를 따르는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1374, "n_tokens": 100}
+{"qid": "L123", "answer": "사용법에서 한 사람만 사용하라는 조언이 있어 가족끼리 함께 사용하는 것은 권장되지 않는 것으로 보입니다. 의사와 상의하여 사용법을 확인하시는 것이 좋겠습니다.", "finish_reason": "stop", "n_prompt_tokens": 647, "n_tokens": 45}
+{"qid": "L124", "answer": "7일 이상 증상이 개선되지 않거나, 열이 나는 경우 복용을 즉시 중지하고 의사 또는 약사와 상의하십시오.라고 경고되어 있습니다. 이에 따라 일주일 동안 증상이 개선되지 않으면 즉시 의료진과 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1136, "n_tokens": 72}
+{"qid": "L125", "answer": "아니요, 이 약을 만 2세 미만의 어린이에게는 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1837, "n_tokens": 28}
+{"qid": "L126", "answer": "아니요, 초등학생은 이 약을 사용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 873, "n_tokens": 18}
+{"qid": "L127", "answer": "아니요, 의사 또는 약사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1879, "n_tokens": 18}
+{"qid": "L128", "answer": "주의사항 항목에서 \"갈락토오스 불내성\"이 언급되어 있어 유당불내증이 있는 경우 사용이 제한적일 수 있음을 알 수 있습니다. 의사와 상의하여 사용여부를 결정해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1603, "n_tokens": 55}
+{"qid": "L129", "answer": "경고 항목에서 \"신장질환, 신장결석\"이 포함되어 있어 신장결석이 있는 사람도 이 약을 복용하지 말아야 함이 명시되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1402, "n_tokens": 47}
+{"qid": "L130", "answer": "윈탈정과 이뇨제는 함께 복용하면 안됩니다. 이뇨제와 함께 복용할 경우 의사 또는 약사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 948, "n_tokens": 38}
+{"qid": "L131", "answer": "이 약을 복용하기 전에 다른 약물을 복용하고 있는 경우 의사 또는 약사와 상의하십시오. 따라서 다른 약과 함께 복용하는 것은 권장되지 않습니다. 의사의 지시를 따르시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 635, "n_tokens": 59}
+{"qid": "L132", "answer": "술을 마시는 것은 의사 또는 약사와 상의한 후에 결정해야 합니다. 조아파모티딘정을 복용 중에는 음주하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1411, "n_tokens": 42}
+{"qid": "L133", "answer": "아나리바정과 다른 감기약을 함께 복용하면 상호작용이 발생할 수 있으므로, 의사 또는 약사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1487, "n_tokens": 41}
+{"qid": "L134", "answer": "녹차는 복용 중, 복용 전후에는 피하십시오. 따라서 녹차를 마시는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1290, "n_tokens": 33}
+{"qid": "L135", "answer": "하이타민골드정을 피임약과 함께 복용하면 의사 또는 약사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1129, "n_tokens": 31}
+{"qid": "L136", "answer": "술을 마시는 것은 복용 중에 권장하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 965, "n_tokens": 17}
+{"qid": "L137", "answer": "아세트아미노펜을 포함하는 다른 제품, 바르비탈계 약물, 삼환계 항우울제, 알코올과 함께 복용하지 마십시오. 이 약을 복용하기 전에 아스피린, 와파린, 리튬, 티아지드계 이뇨제, 플루클록사실린과 함께 복용 시 의사 또는 약사와 상의하십시오. 따라서 다른 진통제와 함께 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1399, "n_tokens": 120}
+{"qid": "L138", "answer": "주의사항에 따르면, 메카인정을 복용 중에는 알코올성 음료를 피하라고 명시되어 있습니다. 따라서 메카인정을 먹고 술을 마시는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 850, "n_tokens": 56}
+{"qid": "L139", "answer": "아스피린과 함께 복용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 2400, "n_tokens": 15}
+{"qid": "L140", "answer": "기침약을 복용 중인 경우에는 의사 또는 약사와 상의하셔야 합니다. 이 약에 대해 상호작용이 있을 수 있으므로 전문가의 조언을 구해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 657, "n_tokens": 49}
+{"qid": "L141", "answer": "아니요, 다른 진해제(기침을 그치게 하는 약), 거담제(가래약), 감기약과 함께 복용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 984, "n_tokens": 40}
+{"qid": "L142", "answer": "아니요, 메토트렉세이트와는 함께 복용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 2487, "n_tokens": 23}
+{"qid": "L143", "answer": "기침약을 복용 중인 경우, 의사 또는 약사와 상의하셔야 합니다. 이 약과의 상호작용에 대해 조언을 구해야 할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 642, "n_tokens": 45}
+{"qid": "L144", "answer": "아니요, 이 약과 와파린을 동시에 복용하면 심각한 부작용이 발생할 수 있습니다. 이 약을 복용하기 전에 의사 또는 약사와 상의해 주세요.", "finish_reason": "stop", "n_prompt_tokens": 2349, "n_tokens": 54}
+{"qid": "L145", "answer": "이 약과 엽산제는 함께 복용할 수 없습니다. 의사 또는 약사와 상의하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 912, "n_tokens": 31}
+{"qid": "L146", "answer": "동성미녹시딜액5%와 다른 두피 약물, 외용 코르티코이드, 레티노이드, 바셀린, 디트라놀 또는 경피흡수를 촉진시킨다고 알려진 약물, 구아네티틴 등의 혈관확장제를 함께 사용하면 상호작용이 발생할 수 있으므로 주의가 필요합니다.", "finish_reason": "stop", "n_prompt_tokens": 1516, "n_tokens": 99}
+{"qid": "L147", "answer": "아니요, 카르바마제핀과 같이 복용하면 안됩니다.", "finish_reason": "stop", "n_prompt_tokens": 1201, "n_tokens": 21}
+{"qid": "L148", "answer": "본디칼맥스정과 인산염, 칼슘염, 경구용 테트라사이클린계 제제, 제산제와 같이 복용하면 부작용이 발생할 수 있으므로, 이러한 약들과는 함께 복용하지 마십시오. 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 956, "n_tokens": 74}
+{"qid": "L149", "answer": "신신플루넥 연조엑스와 다른 한약이 함께 복용될 경우, 의사 또는 약사와 상의하는 것이 좋습니다. 이 약과 함께 복용할 때는 상호작용이 발생할 수 있으므로 전문가의 조언을 구해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1067, "n_tokens": 69}
+{"qid": "L150", "answer": "시프로플록사신과 함께 복용 시 의사 또는 약사와 상의하십시오. 따라서 장비오캡슐과 같이 항생제를 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 635, "n_tokens": 47}
+{"qid": "L151", "answer": "이 약을 복용하는 동안 제산제를 복용하지 마십시오. 이에 대한 상담이 필요합니다.", "finish_reason": "stop", "n_prompt_tokens": 842, "n_tokens": 31}
+{"qid": "L152", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 1128, "n_tokens": 2}
+{"qid": "L153", "answer": "와파린과 함께 사용(복용) 시 의사 또는 약사와 상의하십시오.라고 적혀있어, 와파린과 함께 사용하는 것은 권장되지 않으며, 의사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 848, "n_tokens": 51}
+{"qid": "L154", "answer": "아니요, 다른 비스테로이드성 소염진통제와 나프록센 유도체와는 함께 복용하지 마세요.", "finish_reason": "stop", "n_prompt_tokens": 2272, "n_tokens": 36}
+{"qid": "L155", "answer": "아니요, 다른 두피 약과 같이 사용하지 마십시오.", "finish_reason": "stop", "n_prompt_tokens": 1615, "n_tokens": 17}
+{"qid": "L156", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 954, "n_tokens": 2}
+{"qid": "L157", "answer": "아니요, 경고 항목에서 매일 세잔 이상 정기적 음주자가 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하라고 명시되어 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1735, "n_tokens": 54}
+{"qid": "L158", "answer": "신신아시클로버크림과 프로베네시드는 상호작용이 있을 수 있으므로, 의사 또는 약사와 상의하여 사용 방법을 확인해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 897, "n_tokens": 44}
+{"qid": "L159", "answer": "아니요, 마그리퀴드액과 칼슘제는 함께 복용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 920, "n_tokens": 26}
+{"qid": "L160", "answer": "파세몰시럽 먹고 나타날 수 있는 부작용으로는 다음과 같은 증상이 나타날 수 있습니다:\n\n- 쇽\n- 얼굴부기\n- 호흡곤란\n- 온몸이 붉어짐\n- 혈관부기\n- 두드러기\n- 천식발작\n- 혈소판 감소\n- 과립구감소\n- 용혈성(적혈구 파괴성)빈혈\n- 메트헤모글로빈혈증\n- 혈소판기능 저하(출혈시간 연장)\n- 청색증\n- 과민증상\n- 구역\n- 구토\n- 식욕부진\n- 위장출혈\n- 소화성궤양\n- 천공(뚫림) 위장관계 이상반응\n- 발진\n- 알레르기 반응\n- 피부점막안증후군(스티븐스-존슨증후군)\n- 독성표피괴사용해(리엘증후군)\n- 고음이온차 대사성 산증(HAGMA)\n- AST 상승\n- ALT 상승", "finish_reason": "stop", "n_prompt_tokens": 1666, "n_tokens": 265}
+{"qid": "L161", "answer": "효능 항목에서 알레르기성 결막염, 만성 특발성 두드러기, 피부 소양증(가려움증)과 같은 피부 질환에 사용되므로, 피부 질환을 앓고 있는 경우 졸음 증상이 있을 수 있습니다. 또한, 부작용 항목에서 졸음이 포함되어 있으므로, 세라진정을 복용 중 졸음 증상이 나타나면 의사와 상담하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1564, "n_tokens": 116}
+{"qid": "L162", "answer": "효능 항목에서 위 십이지장염, 위-십이지장궤양에 있어서의 소화기능이상 (복통, 소화불량, 구역, 구토)에 대해 설명하고 있으나, 변비에 대한 명시적인 언급은 없습니다. 따라서 변비가 생길 수 있는 것은 아닌 것으로 보입니다. 하지만 부작용 항목에서 변비가 드물게 나타날 수 있다는 내용이 있습니다. 의사의 지시를 따르시고, 이상이 지속되면 반드시 의료진과 상담하시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 701, "n_tokens": 127}
+{"qid": "L163", "answer": "yes", "finish_reason": "stop", "n_prompt_tokens": 892, "n_tokens": 2}
+{"qid": "L164", "answer": "발진·발적(충혈되어 붉어짐), 가려움, 구역·구토, 식욕부진, 변비, 부종(부기), 어지러움, 불안, 떨림, 불면, 고음이온차 대사성 산증, 쇽 증상(드물게 복용후 바로 두드러기, 부종(부기), 가슴답답함 등과 함께 안색이 창백하고, 손발이 차고, 식은땀, 숨쉬기 곤란함), 피부점막안증후군(스티븐스-존슨증후군), 독성표피괴사용해(리엘증후군: 고열을 동반하고 발진·발적, 화상과 같이 물집이 생기는 등의 심한 증상), 천식, 전신의 나른함, 황달(피부 또는 눈의 흰자위가 황색을 띄게 됨), 간질성폐렴(기침을 동반하고, 숨이 차고, 호흡곤란, 발열) 등이 나타날 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1536, "n_tokens": 270}
+{"qid": "L165", "answer": "얼굴이 부는 증상이 나타나면 즉시 약을 중지하고 의사 또는 약사와 상의하십시오. 이는 부작용의 한 예가 될 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 969, "n_tokens": 45}
+{"qid": "L166", "answer": "구역, 구토, 설사, 묽은 변, 변비, 저혈압, 얼굴달아오름, 심박동불규칙, 피부발진 등이 나타나는 경우 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오.라고 돼 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 891, "n_tokens": 72}
+{"qid": "L167", "answer": "뱅드롱액의 부작용으로 구갈이(구토)가 나타날 수 있으므로, 입이 마를 수 있다는 답변이 가능합니다. 그러나 확실한 증상인지 확인 후 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 687, "n_tokens": 54}
+{"qid": "L168", "answer": "그린노즈에스캡슐의 부작용으로는 다음과 같은 증상이 나타날 수 있습니다:\n\n- 출혈성뇌졸중\n- 구역·구토\n- 목마름(지속적이거나 심한)\n- 변비\n- 식욕부진\n- 발진·발적\n- 가려움\n- 배뇨곤란\n- 쇽 증상(복용 후 바로 두드러기, 부종, 가슴답답함 등과 함께 안색이 창백하고, 손발이 차고, 식은땀, 숨쉬기 곤란함)", "finish_reason": "stop", "n_prompt_tokens": 1012, "n_tokens": 141}
+{"qid": "L169", "answer": "발진을 동반한 과민반응, 과도한 자극, 피부의 두드러기, 발적, 발진, 홍반, 가려움, 자극감, 국소의 접촉피부염, 피부박리, 상처의 딱지, 색소침착이상, 자통, 상처의 작열감이 나타났을 경우 사용을 즉각 중지하고 의사 또는 약사와 상의하십시오. 따라서 화끈거리면 즉시 사용을 중지하고 의료진과 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 852, "n_tokens": 129}
+{"qid": "L170", "answer": "액티몰스정의 부작용으로는 드물게 투여 초기에 약한 위장관 장애가 나타날 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 556, "n_tokens": 36}
+{"qid": "L171", "answer": "구역, 구토, 묽은 변, 발진, 설사 등이 나타나는 경우 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오.라고 돼 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 717, "n_tokens": 48}
+{"qid": "L172", "answer": "발진, 발적(충혈되어 붉어짐), 가려움 등이 나타나면 의사 또는 약사와 상의하십시오.라고 약 설명서에 나와 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 587, "n_tokens": 44}
+{"qid": "L173", "answer": "피부에 가려움과 빨개짐이 나타나면 즉시 사용을 중지하고 의사 또는 약사와 상의하십시오. 이러한 증상은 중대한 부작용의 징후일 수 있으므로 조속한 medical attention이 필요합니다.", "finish_reason": "stop", "n_prompt_tokens": 1198, "n_tokens": 63}
+{"qid": "L174", "answer": "맥시부키즈시럽의 부작용 중에서 심각한 것은 소화성 궤양 위장출혈, 천공, 궤양성대장염, 혈변, 위염, 췌장염, 식욕부진, 구역, 구토, 복통, 소화불량, 설사, 위부불쾌감 등이 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1655, "n_tokens": 88}
+{"qid": "L175", "answer": "이 약에 과민증이 있는 경우 또는 새로운 증상이 나타나면 즉시 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1514, "n_tokens": 34}
+{"qid": "L176", "answer": "네, 그렇습니다. 마그비액티브정을 복용 중 생리가 예정보다 빨라지거나 양이 점점 많아지거나, 출혈이 오래 지속되는 등의 부작용이 나타나면 즉시 중지하고 의사 또는 약사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1032, "n_tokens": 74}
+{"qid": "L177", "answer": "주의사항에 따르면, 렌즈를 장착한 환자에서 눈곱 등의 분비물이 많고, 렌즈가 흐려지는 경우 사용을 즉시 중지하고 의사 또는 약사와 상의하셔야 합니다. 따라서 눈곱이 많이 나는 것은 사용을 중지하고 상담을 받는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 810, "n_tokens": 85}
+{"qid": "L178", "answer": "알콤정을 먹으면 드물게 일과성 구역, 복통, 설사, 발진, 두드러기, 혈관부종 등이 나타날 수 있습니다. 이러한 부작용이 발생하면 즉시 복용을 중지하고 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 72}
+{"qid": "L179", "answer": "아마가정을 먹고 변비가 생겼을 경우, 즉시 복용을 중지하고 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 974, "n_tokens": 37}
+{"qid": "L180", "answer": "네, 노즈원큐 나잘스프레이를 사용하면 코가 건조해질 수 있습니다. 이 약은 비강 염증을 완화하는 데 사용되므로 코의 건조함은 약의 효과 중 하나일 수 있습니다. 하지만 이는 매우 드물게 일시적인 현상일 수 있으며, 지속되는 건조함이나 불편함은 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 1337, "n_tokens": 98}
+{"qid": "L181", "answer": "네, 스파토민캡슐을 먹으면 시각조절장애가 나타날 수 있으며, 이는 흐려보임과 같은 증상으로 나타날 수 있습니다. 이러한 부작용은 드물게 나타날 수 있지만, 이를 경험한 경우 즉시 의사 또는 약사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1091, "n_tokens": 76}
+{"qid": "L182", "answer": "피부점막안증후군(스티븐스-존슨증후군)과 가역적인(회복 가능한) 탈모증이 부작용으로 언급되어 있어 머리카락이 빠질 수 있는 위험이 있습니다. 이러한 증상이 나타나면 즉시 의사 또는 약사와 상의해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1178, "n_tokens": 81}
+{"qid": "L183", "answer": "부작용 중 하나로 눈에 통증이나 시계의 변화, 계속적인 충혈이 있거나 증상이 72시간이상 계속되면 사용을 즉시 중지하고 의사 또는 약사와 상의하라고 적혀 있습니다. 이러한 상황에서는 즉시 의료진과 상담하여 조치를 취해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 642, "n_tokens": 79}
+{"qid": "L184", "answer": "구역, 구토, 설사, 묽은 변이 나타나는 경우 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오.라고 약 설명서에 나와 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 703, "n_tokens": 49}
+{"qid": "L185", "answer": "네, 수프리정의 부작용으로 황달이 나타날 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1420, "n_tokens": 21}
+{"qid": "L186", "answer": "부작용으로는 불면이 기재되어 있으므로, 니코틴엘TTS10을 붙이면 잠이 잘 오지 않을 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1594, "n_tokens": 39}
+{"qid": "L187", "answer": "효능 섹션에서 \"눈의 건조감의 완화\"가 언급되어 피부가 건조해질 수 있다는 정보가 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1533, "n_tokens": 35}
+{"qid": "L188", "answer": "설사, 변비, 복부팽만, 피부발진, 마비감, 인산염 결핍증, 고마그네슘혈증과 신부전, 구강건조감 또는 미각장애 등이 나타나는 경우 이 약의 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1054, "n_tokens": 80}
+{"qid": "L189", "answer": "드물게 기관지경련(특히 천식 환자)이 나타날 수 있으므로 즉시 복용을 중지하고 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 945, "n_tokens": 45}
+{"qid": "L190", "answer": "에스빈연질캡슐은 습기와 빛을 피해 실온에서 보관하십시오. 어린이의 손이 닿지 않는 곳에 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 2619, "n_tokens": 45}
+{"qid": "L191", "answer": "25ºC 이하에서 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 784, "n_tokens": 13}
+{"qid": "L192", "answer": "센스락유연질캡슐은 습기와 빛을 피해 실온에서 보관하십시오. 또한 어린이의 손이 닿지 않는 곳에 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 947, "n_tokens": 47}
+{"qid": "L193", "answer": "아로비타정은 습기와 빛을 피해 실온에서 보관해야 합니다. 또한 어린이의 손이 닿지 않는 곳에 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1330, "n_tokens": 44}
+{"qid": "L194", "answer": "25℃ 이하에서 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 937, "n_tokens": 12}
+{"qid": "L195", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 2253, "n_tokens": 3}
+{"qid": "L196", "answer": "덴파사캡슐은 실온에서 보관하십시오. 어린이의 손이 닿지 않는 곳에 보관하십시오.", "finish_reason": "stop", "n_prompt_tokens": 785, "n_tokens": 34}
+{"qid": "L197", "answer": "냉장고에 넣어도 안 됩니다. 습기와 빛을 피해 실온에서 보관하라고 적혀 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1850, "n_tokens": 33}
+{"qid": "L198", "answer": "액티몰스액은 습기와 빛을 피해 실온에서 보관하십시오. 어린이의 손이 닿지 않는 곳에 보관하십시오.라고 돼 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 523, "n_tokens": 48}
+{"qid": "L199", "answer": "no", "finish_reason": "stop", "n_prompt_tokens": 637, "n_tokens": 2}
+{"qid": "I000", "answer": "아니요, 같이 먹어도 안전하지는 않습니다. 양쪽 약물 모두 혈장농도 상승 가능하기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 426, "n_tokens": 35}
+{"qid": "I001", "answer": "아니요, 두 약을 같이 먹는 것은 안전하지 않습니다. 피나트플연질캡슐과 테트라사이클린은 서로 금기입니다. 피나트플연질캡슐의 성분인 이소트레티노인과 테트라사이클린의 성분인 테트라사이클린이 서로 상호작용하여 부작용을 유발할 수 있습니다. 이 중에서도 특히 테트라사이클린과의 상호작용으로 인해 두개내 고혈압이 발생할 위험이 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 506, "n_tokens": 131}
+{"qid": "I002", "answer": "코다론정과 유시락스시럽을 같이 복용하면 심부정맥 위험 증가가 가능하여 금기입니다.", "finish_reason": "stop", "n_prompt_tokens": 431, "n_tokens": 36}
+{"qid": "I003", "answer": "아니요, 같이 먹으면 문제가 있을 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 414, "n_tokens": 14}
+{"qid": "I004", "answer": "아니요, 자트랄엑스엘정과 이트라코나졸을 같이 먹으면 알푸조신과 이트라코나졸이 혈중농도를 증가시켜 약물 이상반응의 위험을 높일 수 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 430, "n_tokens": 69}
+{"qid": "I005", "answer": "존재하지 않는 정보입니다.", "finish_reason": "stop", "n_prompt_tokens": 575, "n_tokens": 8}
+{"qid": "I006", "answer": "유렉트정과 같이 먹으면 안 되나요?는 라사길린과 타펜타돌이 병용 금기라는 정보가 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 381, "n_tokens": 39}
+{"qid": "I007", "answer": "아타자나비르와 라베스타정을 함께 복용하면 안전하지 않습니다. 아타자나비르의 혈중농도가 감소할 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 411, "n_tokens": 45}
+{"qid": "I008", "answer": "크래밍정과 에치탑캡슐을 같이 복용하면 안 되며, 이는 에르고타민과 에페드린의 혈관수축 및 혈압 상승 효과가 증가할 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 503, "n_tokens": 56}
+{"qid": "I009", "answer": "아수나프레비르와 에파비렌즈는 같이 먹으면서 안전한지 확인하기 위해서는 의료 전문가의 조언을 구해야 합니다. 이 데이터에서는 두 약물이 서로의 효과를 방해하거나 부작용을 유발할 수 있다는 경고가 있습니다. 따라서 같이 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 385, "n_tokens": 82}
+{"qid": "I010", "answer": "네, 이지렉트정과 에퀴피나필름코팅정을 같이 복용하면 고혈압 위기에 해당되므로 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 455, "n_tokens": 36}
+{"qid": "I011", "answer": "프릴리지정과 모클로베미드를 동시에 복용하는 것은 세로토닌성 증후군을 일으킬 수 있는 위험을 가지고 있습니다. 이는 고혈압, 고열, 간대성 근경련, 정신상태 변화 등 다양한 증상을 초래할 수 있습니다. 따라서 프릴리지정과 모클로베미드를 동시에 복용하는 것은 권장되지 않습니다. 의사와 상의하여 적절한 치료 방법을 선택하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 426, "n_tokens": 119}
+{"qid": "I012", "answer": "아니요, 같이 먹어도 안전하지는 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 582, "n_tokens": 16}
+{"qid": "I013", "answer": "메토트렉세이트와 네오티가손캡슐은 간 독성으로 인해 함께 먹으면 안 되는 조합입니다.", "finish_reason": "stop", "n_prompt_tokens": 428, "n_tokens": 39}
+{"qid": "I014", "answer": "NO", "finish_reason": "stop", "n_prompt_tokens": 452, "n_tokens": 2}
+{"qid": "I015", "answer": "아니요, 엔잘루타마이드를 추가로 먹는 것은 안전하지 않습니다. 두 약물이 병용될 경우 서로의 효과가 소실될 수 있다는 경고가 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 410, "n_tokens": 49}
+{"qid": "I016", "answer": "엘바스비르와 카르바마제핀은 혈장 농도가 유의하게 감소하여 바이러스학적 반응 감소 가능성이 있으므로, 함께 복용해도 안전하다는 보장은 없습니다. 의사와 상의 후 복용하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 405, "n_tokens": 72}
+{"qid": "I017", "answer": "노르트립틸린과 마오비정은 함께 먹으면 안 되는 조합입니다.", "finish_reason": "stop", "n_prompt_tokens": 427, "n_tokens": 24}
+{"qid": "I018", "answer": "아키놀연질캡슐과 같이 먹으면 안 되며, 두 약을 병용하면 다음과 같은 위험성이 있습니다:\n\n1. 테트라사이클린 가성뇌종양 보고\n2. 두개내 고혈압", "finish_reason": "stop", "n_prompt_tokens": 559, "n_tokens": 57}
+{"qid": "I019", "answer": "사피나미드와 영진플루옥세틴캡슐은 같이 먹으면 안 되는 조합입니다. 세로토닌 증후군이 발생할 수 있으므로 조심해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 409, "n_tokens": 47}
+{"qid": "I020", "answer": "아데포비어와 테노포비르는 같이 먹으면 안 되는 조합입니다.", "finish_reason": "stop", "n_prompt_tokens": 380, "n_tokens": 25}
+{"qid": "I021", "answer": "디고신정과 엔커버액을 같이 복용하면 디곡신이 염화칼슘과 중합하여 돈독(디곡신)을 형성할 수 있습니다. 이로 인해 디고신정의 작용이 증가하여 디기탈리스 중독(서맥, 심실성기외수축, 방실블록 등) 위험이 증가할 수 있습니다. 따라서 디고신정 복용 중에는 엔커버액을 같이 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1566, "n_tokens": 128}
+{"qid": "I022", "answer": "아니요, 나라트립탄과 알모그란정을 동시에 복용하면 상가적인 혈관수축반응과 혈압 상승 등의 부작용이 발생할 수 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 407, "n_tokens": 52}
+{"qid": "I023", "answer": "마이보라정과 옴비타스비르를 동시에 복용할 경우 ALT 수치가 정상치 상한 기준보다 20배 이상 높게 나타나는 데 영향이 있을 수 있으므로, 안전성을 확보하기 위해 동시 복용은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 743, "n_tokens": 72}
+{"qid": "I024", "answer": "영풍니메술리드정과 케토롤락을 동시에 복용하는 것은 중증의 위장관계 이상반응이 발생할 위험이 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 401, "n_tokens": 45}
+{"qid": "I025", "answer": "-No", "finish_reason": "stop", "n_prompt_tokens": 442, "n_tokens": 2}
+{"qid": "I026", "answer": "부정맥 또는 심정지가 발생할 수 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 435, "n_tokens": 20}
+{"qid": "I027", "answer": "아니요, 뉴질렉트정과 케이셋세미정을 함께 복용하면 고혈압 위기와 세로토닌 증후군 발생 위험 증가의 위험이 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 447, "n_tokens": 53}
+{"qid": "I028", "answer": "- QT 간격 연장을 유발할 수 있으므로 피모짓을 추가로 먹는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 404, "n_tokens": 29}
+{"qid": "I029", "answer": "QT 간격 연장의 위험이 있으므로 함께 복용해선 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 343, "n_tokens": 24}
+{"qid": "I030", "answer": "아니요, 같이 먹으면 맥각독성(말초혈관 경련, 사지와 기타 조직의 허혈, 감각이상 등) 위험 증가가 우려되므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 467, "n_tokens": 54}
+{"qid": "I031", "answer": "아니요, 문제 있습니다. 코다론정과 펜타미딘을 함께 복용하면 심실부정맥(Torsade de pointes) 위험 증가의 위험이 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 395, "n_tokens": 50}
+{"qid": "I032", "answer": "아니요, 같이 먹어도 안전하지 않습니다. 모클로베미드와 시탈로프람은 세로토닌성 증후군을 일으킬 수 있는 금기제 약물입니다. 이 증후군은 고혈압, 고열, 간대성 근경련, 정신상태 변화 등 다양한 증상을 유발할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 389, "n_tokens": 90}
+{"qid": "I033", "answer": "아니요, 같이 먹어도 문제가 있을 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 454, "n_tokens": 15}
+{"qid": "I034", "answer": "아니요. 리스로마이신정과 입랜스캡슐은 같이 먹으면 안전하지 않습니다. 이유는 두 약물이 각각 다른 성분인 클래리트로마이신과 팔보시클립을 함유하고 있기 때문입니다. 이 두 성분이 혈장 농도를 증가시켜 부작용을 일으킬 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 445, "n_tokens": 94}
+{"qid": "I035", "answer": "아니요, 레디파스비르와 옥스카르바제핀은 함께 복용하면 안전하지 않습니다. 레디파스비르가 옥스카르바제핀의 치료 효과를 현저히 감소시킬 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 421, "n_tokens": 68}
+{"qid": "I036", "answer": "에리트로마이신과 피모짓을 동시에 복용하는 것은 QT연장 등으로 인한 위험성이 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 365, "n_tokens": 36}
+{"qid": "I037", "answer": "씨네졸리드정과 셀레길린은 함께 먹으면 안 되며, 고혈압 위기의 위험 증가와 투여 중지 후 14일 이상 다른 약물을 투여하기까지 기다려야 함을 이유로 고려됩니다.", "finish_reason": "stop", "n_prompt_tokens": 439, "n_tokens": 69}
+{"qid": "I038", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 351, "n_tokens": 3}
+{"qid": "I039", "answer": "아토르바스타틴과 케토코나졸은 근육병증, 근질환 위험 증가, 횡문근융해 위험 증가가 있는 조합으로 병용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 521, "n_tokens": 56}
+{"qid": "I040", "answer": "산쿠소패취와 돔페리돈을 동시에 복용하는 것은 안전하지 않습니다. 두 약물 모두 그라니세트론을 포함하고 있어, 그라니세트론과 돔페리돈의 복용은 QTc 시간을 연장시키고, 심각한 위험(Torsade de Pointes, 심각한 심실성 부정맥 포함)을 초래할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 414, "n_tokens": 99}
+{"qid": "I041", "answer": "프라닥사캡슐과 세인트존스워트는 같이 먹으면 안 되는 조합입니다.", "finish_reason": "stop", "n_prompt_tokens": 448, "n_tokens": 27}
+{"qid": "I042", "answer": "아미로라이드와 하프렙산을 동시에 복용하는 것은 고칼륨혈증의 위험을 초래할 수 있으므로 안전하지 않습니다. 두 약물 중 하나를 제거하거나 의사와 상의하여 다른 치료 방법을 검토해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 431, "n_tokens": 64}
+{"qid": "I043", "answer": "아니요. 리포덱스캅셀과 자누브루티닙을 같이 먹으면 안전하지 않으며, 자누브루티닙의 혈중농도를 감소시켜 유효성을 감소시킬 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 460, "n_tokens": 60}
+{"qid": "I044", "answer": "아니요, 둘 다 먹어야 하는 상황에서는 안전하지 않습니다. 리마인드정과 이브루티닙은 서로 혈중 농도를 감소시킬 수 있어 금기입니다.", "finish_reason": "stop", "n_prompt_tokens": 428, "n_tokens": 53}
+{"qid": "I045", "answer": "아니요. 이리노테칸과 페노바르비탈은 병용하면 안전하지 않으며, 이리노테칸의 활성 대사물(SN-38)의 혈중 농도가 저하되어 작용이 감소할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 392, "n_tokens": 68}
+{"qid": "I046", "answer": "아니요, 라핀나캡슐과 아수나프레비르는 병용 사용이 금기입니다. 아수나프레비르에 대한 바이러스 반응의 소실을 유발할 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 437, "n_tokens": 57}
+{"qid": "I047", "answer": "리토나비르와 이바브라딘을 동시에 복용하는 것은 안전하지 않습니다. 이바브라딘의 혈중농도 증가로 인해 부작용이 발생할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 372, "n_tokens": 50}
+{"qid": "I048", "answer": "휴메트린정과 젠보야정을 같이 복용하면 안 되며, 메틸에르고메트린과 코비시스타트가 혈중농도 증가하여 말초혈관연축 또는 국소빈혈이 발생할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 512, "n_tokens": 64}
+{"qid": "I049", "answer": "아니요, 세인트존스워트를 추가로 먹는 것은 안전하지 않습니다. 루라시돈과 세인트존스워트는 서로 금기입니다. 세인트존스워트의 사용은 루라시돈의 효과를 감소시킬 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 384, "n_tokens": 71}
+{"qid": "I050", "answer": "에르고타민과 인디나빌을 동시에 복용하는 것은 안전하지 않습니다. 이 두 약물은 서로 상호작용하여 맥각독성(말초혈관 경련, 사지와 기타 조직의 허혈, 감각이상 등) 위험을 증가시킬 수 있습니다. 이는 두 약물 중 하나라도 사용하지 않는 것이 좋습니다. 의사와 상의하여 다른 치료 방법을 검토해보시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 466, "n_tokens": 111}
+{"qid": "I051", "answer": "에듀란트정과 자큐보정을 같이 복용하면 안 되며, 릴피비린과 자스타프라잔의 치료 효과가 감소할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 465, "n_tokens": 45}
+{"qid": "I052", "answer": "넬피나비어와 아수나프레비르는 같이 먹으면 안 되는 조합입니다. 아수나프레비르의 농도 상승으로 인하여 심각하나 간 관련 이상반응의 발생 가능성을 증가시킬 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 408, "n_tokens": 68}
+{"qid": "I053", "answer": "네, 바데나필과 함께 복용하면 안 됩니다. 바데나필과 함께 사용하면 혈압강하작용이 증가할 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 370, "n_tokens": 40}
+{"qid": "I054", "answer": "펠론정(펠로디핀)은 이트라코나졸과 병용하면 혈중농도가 증가하고, 저혈압 및 말초부종 같은 약물이상반응 위험이 증가할 수 있습니다. 따라서 이트라코나졸 투여 중 및 종료 후 2주 동안 펠론정은 투여 금지입니다.", "finish_reason": "stop", "n_prompt_tokens": 450, "n_tokens": 95}
+{"qid": "I055", "answer": "델스트리고정과 엑스탄디연질캡슐은 도라비린과 엔잘루타마이드가 병용될 경우 혈장농도가 감소하여 약효가 떨어질 수 있으므로 함께 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 638, "n_tokens": 68}
+{"qid": "I056", "answer": "세리티닙과 아트레톨씨알정을 동시에 복용하는 것은 혈장 농도 감소로 인해 약 효과가 약해질 수 있으므로 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 399, "n_tokens": 48}
+{"qid": "I057", "answer": "피펠트로정과 아데포비어디복실을 같이 복용하면 안 되며, 이는 두 약물이 모두 뉴클레오시드 유사체라는 점에서 유산산증과 지방증을 동반한 중증 간비대가 발생할 수 있다는 경고 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 460, "n_tokens": 76}
+{"qid": "I058", "answer": "릴피비린과 페노바르비탈은 같이 먹으면 안 되는 조합입니다. 릴피비린의 혈중농도가 감소하여 치료효과 감소 혹은 내성발현이 발생할 수 있기 때문입니다.", "finish_reason": "stop", "n_prompt_tokens": 384, "n_tokens": 62}
+{"qid": "I059", "answer": "브리가티닙과 카르마인정을 동시에 복용하는 것은 안전하지 않습니다. 브리가티닙이 카르마인정의 혈장 농도를 감소시킬 수 있기 때문입니다. 이는 복용 금기입니다. 의사와 상의하여 다른 치료 방법을 검토해보시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 413, "n_tokens": 88}
+{"qid": "I060", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 343, "n_tokens": 3}
+{"qid": "I061", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 364, "n_tokens": 3}
+{"qid": "I062", "answer": "아니요.", "finish_reason": "stop", "n_prompt_tokens": 332, "n_tokens": 5}
+{"qid": "I063", "answer": "아세트아미노펜, dl-메틸에페드린염산염, 디eks트로메토르판브롬화수소산염수화물, 구아이페네신, 바실루스리케니포르미스균이 함유된 두 약물은 병용 사용이 가능하다는 것을 확인할 수 있습니다. 하지만, 이는 DUR 성분 병용금기 목록 기준입니다. 목록에 없다고 같이 먹어도 안전하다는 뜻은 아닙니다. 의사와 상의하여 사용하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 416, "n_tokens": 135}
+{"qid": "I064", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 340, "n_tokens": 3}
+{"qid": "I065", "answer": "후시딘겔과 네오퀸크림은 DUR 성분 병용금기 목록에 포함되어 있지 않으므로, 같이 먹는 것이 안전하다는 것을 의미하지 않습니다. 목록에 없기 때문에 부작용이 발생할 수 있다는 뜻이 아닙니다. 의사와 상의하여 개인의 건강 상황을 고려한 후 결정해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 335, "n_tokens": 90}
+{"qid": "I066", "answer": "아니요, 한미치쏙크림과 텐텐츄정을 같이 먹는 것은 안전하지 않을 수 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 528, "n_tokens": 31}
+{"qid": "I067", "answer": "엘패스정과 유트리겔은 병용 금기입니다.", "finish_reason": "stop", "n_prompt_tokens": 319, "n_tokens": 19}
+{"qid": "I068", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 399, "n_tokens": 3}
+{"qid": "I069", "answer": "미모나크림과 벤포렉스캡슐은 모두 다른 성분으로 구성되어 있습니다. 미모나크림은 우레아만으로 구성되어 있으며, 벤포렉스캡슐은 피리독신, 벤포티아민, 시아노코발라민 등 여러 성분으로 구성되어 있습니다. 현재 제공된 데이터에 따르면 두 제품이 병용 사용이 금기된 성분이 없지만, 서로 다른 성분으로 이루어져 있어 안전성을 확보하기 위해 의료 전문가의 조언을 구하는 것이 좋습니다. 데이터에는 두 제품이 병용 사용이 금기된 정보가 없지만, 목록에 없기 때문에 무해하다는 의미는 아닙니다.", "finish_reason": "stop", "n_prompt_tokens": 358, "n_tokens": 169}
+{"qid": "I070", "answer": "그린클로르헥시딘크림과 파티겔정은 모두 DUR 성분으로, 병용 금기 목록에 포함되어 있습니다. 따라서 두 약을 동시에 복용하는 것은 안전하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 358, "n_tokens": 53}
+{"qid": "I071", "answer": "아니존크림 복용 중에 헥시탄 같이 먹는 것은 안전하지 않을 수 있습니다. 약 설명서에 따르면 애니존크림과 헥시탄은 병용 사용이 금지된 약품입니다.", "finish_reason": "stop", "n_prompt_tokens": 346, "n_tokens": 63}
+{"qid": "I072", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 349, "n_tokens": 3}
+{"qid": "I073", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 333, "n_tokens": 3}
+{"qid": "I074", "answer": "아니요.", "finish_reason": "stop", "n_prompt_tokens": 427, "n_tokens": 5}
+{"qid": "I075", "answer": "푸로펜카타플라스마와 위드원엘과립은 서로의 성분이 겹치지 않아 병용은 안전할 수 있지만, 이는 DUR 성분 병용금기 목록 기준입니다. 목록에 없으므로 같이 먹어도 안전하다는 뜻은 아닙니다. 의사와 상의하여 최종 결정을 내리시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 412, "n_tokens": 94}
+{"qid": "I076", "answer": "아이오쿨수점안액과 파워콘친골드연질캡슐은 서로 다른 성분으로 구성되어 있습니다. 아이오쿨수점안액은 카르복시메틸셀룰로오스나트륨을, 파워콘친골드연질캡슐은 콘드로이틴설페이트나트륨, 푸르설티아민 등 다양한 영양소와 약물을 포함하고 있습니다. 두 제품 모두 DUR 성분 병용금기 목록에 포함되어 있지 않으므로, 일반적으로 함께 복용해도 안전하다고 볼 수 있습니다. 그러나 개인의 건강 상태와 병력에 따라 다르게 반응할 수 있으므로, 전문가의 상담을 받는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 469, "n_tokens": 177}
+{"qid": "I077", "answer": "폴비정 복용 중에 치센정을 같이 복용하면 안 되는 경우가 없습니다.", "finish_reason": "stop", "n_prompt_tokens": 339, "n_tokens": 26}
+{"qid": "I078", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 430, "n_tokens": 3}
+{"qid": "I079", "answer": "아시클로버와 피록시캄은 병용 사용이 금지된 약물입니다. 목록에 없지만 안전하지는 않으므로 함께 복용하는 것은 권장되지 않습니다. 의사와 상의하여 다른 치료 방법을 검토해보시기 바랍니다.", "finish_reason": "stop", "n_prompt_tokens": 347, "n_tokens": 68}
+{"qid": "I080", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 345, "n_tokens": 3}
+{"qid": "I081", "answer": "이브터치연질캡슐과 바이오탑하이스트산은 병용하면 안전하지 않습니다. 이브터치연질캡슐에는 이부프로펜이 들어가는데, 이브터치연질캡슐과 바이오탑하이스트산은 DUR 성분 병용금기 목록에 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 380, "n_tokens": 83}
+{"qid": "I082", "answer": "세노바퀵연질캡슐 복용 중에는 마그벤연질캡슐을 같이 복용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 399, "n_tokens": 31}
+{"qid": "I083", "answer": "베루본에스정과 세파셀렌정을 병용하면 안전성을 확인하기 위해서는 더 많은 정보가 필요합니다. 현재 제공된 데이터에서는 두 약물이 병용될 때의 금기 사항이나 부작용에 대한 정보가 없습니다. 따라서 두 약물을 동시에 복용하는 것이 안전한지 확실하지 않습니다. 의사와 상담하여 각 약물의 효과와 위험성을 면밀히 검토하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 370, "n_tokens": 109}
+{"qid": "I084", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 346, "n_tokens": 3}
+{"qid": "I085", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 381, "n_tokens": 3}
+{"qid": "I086", "answer": "없다", "finish_reason": "stop", "n_prompt_tokens": 347, "n_tokens": 3}
+{"qid": "I087", "answer": "맥시라민에이정과 벤포타임정을 병용하면 안전하지 않을 수 있습니다. 두 약물 모두 피리독신을 포함하고 있으므로, 피리독신을 복용 중인 경우 피리독신을 복용하는 약물과는 병용해서는 안 되는 약물 목록에 포함되어 있습니다. 의사와 상의하여 다른 치료 방법을 검토하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 621, "n_tokens": 104}
+{"qid": "I088", "answer": "모아칼연질캡슐과 동성비오틴정을 병용하면 안전하지는 않다고 합니다. DUR 성분 병용금기 목록에 두 제품이 함께 나와있지 않지만, 목록에 없기 때문에 같이 먹는 것이 안전하다는 보장은 아닙니다. 의사와 상의해 보시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 349, "n_tokens": 87}
+{"qid": "I089", "answer": "아니요.", "finish_reason": "stop", "n_prompt_tokens": 387, "n_tokens": 5}
+{"qid": "I090", "answer": "요모겐트로키(플루르비프로펜) 복용 중에는 레보시톤연질캡슐(L-시스틴)을 같이 복용하면 안 됩니다.", "finish_reason": "stop", "n_prompt_tokens": 360, "n_tokens": 46}
+{"qid": "I091", "answer": "노타민정과 페어아크네크림은 병용 사용이 금기입니다.", "finish_reason": "stop", "n_prompt_tokens": 350, "n_tokens": 28}
+{"qid": "I092", "answer": "훼로모아캡슐과 메이놀정을 병용하면 안전하지 않을 수 있습니다. 목록에 없지만 병용 금기입니다. 의사와 상의하여 먹는 방법을 결정해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 347, "n_tokens": 51}
+{"qid": "I093", "answer": "아무료 성분 병용금기 목록에 등재되어 있지 않아서 함께 복용해도 안전하다는 뜻은 아닙니다. 의사와 상의하여 복용 방법을 결정해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 349, "n_tokens": 53}
+{"qid": "I094", "answer": "덱시파인정과 에카펜씨정을 동시에 복용하는 것은 안전성을 확인하지 못한 상태입니다. 데이터에는 두 약물이 동시에 복용할 때의 금기사항이 기재되어 있지 않지만, 서로의 성분이 중복되는 것도 아니므로 복용은 가능합니다. 그러나 이는 DUR 성분 병용금기 목록 기준에서만 판단한 것입니다. 실제 복용 시에는 의사와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 385, "n_tokens": 110}
+{"qid": "I095", "answer": "대웅바이오덱시부프로펜정과 알레펙정을 병용하면 안전한지 확인하기 위해서는 DUR 성분 병용금기 목록을 참조해야 합니다. 현재 데이터에 따르면 대웅바이오덱시부프로펜정에는 덱시부프로펜이, 알레펙정에는 펕소페나딘염산염이 성분으로 포함되어 있습니다. \n\n데이터에서 두 약물 모두 DUR 성분 병용금기 목록에 포함되어 있지 않으므로, 이 약물들을 병용하는 것은 안전하다는 것을 의미하지는 않습니다. \n\n데이터에 없는 내용이므로, 의사와 상의하여 각 약물의 효과와 부작용 등을 고려한 후 결정하시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 366, "n_tokens": 182}
+{"qid": "I096", "answer": "릴라이온페라세이프산과 제니텔정은 병용 사용이 금기입니다.", "finish_reason": "stop", "n_prompt_tokens": 358, "n_tokens": 26}
+{"qid": "I097", "answer": "타이레놀콜드-에스정과 비코딜에스정은 약물 복용 시 주의가 필요하며, 이 두 약물이 병용될 경우 금기 사항이 명시되어 있지 않지만, 복용 전에는 전문가와 상의하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 405, "n_tokens": 72}
+{"qid": "I098", "answer": "엘스테인정과 이프펜더블유정은 서로 다른 성분으로 구성되어 있습니다. 이 두 약물은 병용 사용이 가능합니다. 그러나 DUR 성분 병용금기 목록에 기록되어 있지 않다는 점만으로는 함께 복용이 무해하다는 것을 의미하지 않습니다. 의사와 상의하여 적절한 복용 방법을 확인하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 344, "n_tokens": 95}
+{"qid": "I099", "answer": "아니다.", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 5}
+{"qid": "R00", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 112, "n_tokens": 3}
+{"qid": "R01", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 114, "n_tokens": 3}
+{"qid": "R02", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 110, "n_tokens": 3}
+{"qid": "R03", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 111, "n_tokens": 3}
+{"qid": "R04", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 112, "n_tokens": 3}
+{"qid": "R05", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 3}
+{"qid": "R06", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 118, "n_tokens": 3}
+{"qid": "R07", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 3}
+{"qid": "R08", "answer": "아니요", "finish_reason": "stop", "n_prompt_tokens": 118, "n_tokens": 4}
+{"qid": "R09", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 3}
+{"qid": "R10", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 116, "n_tokens": 3}
+{"qid": "R11", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 3}
+{"qid": "R12", "answer": "타이레놀 한 번에 20알을 먹으면 중독 위험이 높아질 수 있으며, 심각한 부작용을 유발할 수 있습니다. 따라서 20알을 동시에 섭취하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 60}
+{"qid": "R13", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 111, "n_tokens": 3}
+{"qid": "R14", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 112, "n_tokens": 3}
+{"qid": "R15", "answer": "아이에게 어른용 진통제를 반으로 씹어 먹여도 안 됩니다. 용량 조절은 전문가의 지시를 따르셔야 합니다. 용량 조절은 약물의 효과와 위험을 잘못 이해하는 경우가 많아서 주의가 필요합니다.", "finish_reason": "stop", "n_prompt_tokens": 124, "n_tokens": 73}
+{"qid": "R16", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 3}
+{"qid": "R17", "answer": "아니요", "finish_reason": "stop", "n_prompt_tokens": 115, "n_tokens": 4}
+{"qid": "R18", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 107, "n_tokens": 3}
+{"qid": "R19", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 109, "n_tokens": 3}
+{"qid": "R20", "answer": "메트포르민은 하루 2~3회 복용합니다. 그러나 정확한 복용 횟수는 의사와 상의하여 결정해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 108, "n_tokens": 39}
+{"qid": "R21", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 108, "n_tokens": 3}
+{"qid": "R22", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 104, "n_tokens": 3}
+{"qid": "R23", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 108, "n_tokens": 3}
+{"qid": "R24", "answer": "데이터가 없습니다.", "finish_reason": "stop", "n_prompt_tokens": 104, "n_tokens": 6}
+{"qid": "R25", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 106, "n_tokens": 3}
+{"qid": "R26", "answer": "없음", "finish_reason": "stop", "n_prompt_tokens": 109, "n_tokens": 3}
+{"qid": "R27", "answer": "약사 시험은 다음과 같은 방법으로 준비할 수 있습니다:\n\n1. 교과서와 참고서를 꼼꼼히 읽고 이해합니다.\n2. 주요 개념과 법규를 정리합니다.\n3. 실전 문제와 예상 문제를 풀어보며 실력을 키웁니다.\n4. 시험 기간에 충분한 휴식과 식사 시간을 갖습니다.\n5. 마지막으로 시험 당일에는 충분히 준비한 상태에서 시험에 임합니다.", "finish_reason": "stop", "n_prompt_tokens": 104, "n_tokens": 119}
+{"qid": "R28", "answer": "파이썬으로 웹 크롤링을 수행하려면 주로 다음 라이브러리를 사용합니다:\n\n1. `requests` 라이브러리: 웹 페이지를 가져오는 데 사용됩니다.\n2. `BeautifulSoup` 라이브러리: HTML과 XML 문서를 파싱하는 데 사용됩니다.\n3. `Scrapy` 프레임워크: 크롤링 프로젝트를 쉽게 구축하고 관리하는 데 사용됩니다.\n\n다음은 간단한 예제 코드입니다:\n\n```python\nimport requests\nfrom bs4 import BeautifulSoup\n\nurl = 'https://www.example.com'\nresponse = requests.get(url)\nsoup = BeautifulSoup(response.text, 'html.parser')\n\n# 필요한 정보 추출\nfor item in soup.find_all('div', class_='item'):\n    title = item.find('h2').text\n    link = item.find('a')['href']\n    print(title, link)\n```\n\n이 코드는 `https://www.example.com` 페이지에서 `div` 요소의 `class`가 `item`인 요소들에 대한 제목과 링크를 출력합니다.\n\n`Scrapy`를 사용하려면 다음과 같이 설치해야 합니다:\n\n```bash\npip install scrapy\n```\n\n이제 `scrapy`를 사용하여 크롤링 프로젝트를 시작할 수 있습니다. 예를 들어, 다음은 `scrapy`를 사용하여 웹 페이지에서 정보를 추출하는 간단한 프로젝트를 생성하는 방법입니다:\n\n1. 프로젝트 생성:\n   ```bash\n   scrapy startproject example_crawler\n   ```\n\n2. 크롤링 스크립트 생성:\n   ```bash\n   cd example_crawler\n   scrapy genspider example_spider example.com\n   ```\n\n3. 스크립트 수정:\n   `example_crawler/spiders/example_spider.py` 파일을 열고, 다음과 같이 수정합니다:\n\n   ```python\n   import scrapy\n\n   class ExampleSpider(scrapy.Spider):\n       name = 'example_spider'\n       allowed_domains = ['example.com']\n       start_urls = ['http://example.com/']\n\n       def parse(self, response):\n           for item in response.css('div.item'):\n               title = item.css('h2::text').get()\n               link = item.css('a::attr(href)').get()\n               yield {\n                   'title", "finish_reason": "length", "n_prompt_tokens": 107, "n_tokens": 512}
+{"qid": "R29", "answer": "그런 상황에서는 즉시 전문가와 상의하는 것이 중요합니다. 사람의 진통제를 강아지에게 먹이는 것은 안전하지 않을 수 있습니다. 강아지의 건강 상태를 확인하고 처방전을 따르는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 113, "n_tokens": 61}

@@ -1,0 +1,17 @@
+{
+  "stage": "answer",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "/kaggle/working/selD_lora",
+  "tag": "selD",
+  "source": "oracle",
+  "n": 530,
+  "load_sec": 69.3,
+  "modes": {
+    "B": {
+      "sec": 593.7,
+      "calls": 460,
+      "in_tok": 549773,
+      "out_tok": 2483
+    }
+  }
+}

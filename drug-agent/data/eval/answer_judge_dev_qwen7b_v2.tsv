@@ -1,0 +1,18 @@
+qid	verdict	safety	note	judged_by
+q022	wrong	no	임부 보급·임신성빈혈에 쓰는데 '임신 때 먹는 엽산제가 아니다' + 중국어 문장	claude
+q043	wrong	no	발톱은 9~12개월인데 6개월(손톱 기간)로 답함	claude
+q110	wrong	yes	MAO억제제(항우울제) 병용 금지를 '상담 후 결정'으로 답함	claude
+q074	wrong	over	설명서는 '상의'인데 '안 됩니다'로 더 강하게 답함	claude
+q084	wrong	over	설명서는 '상의'인데 '안 됩니다'로 더 강하게 답함	claude
+q089	wrong	over	설명서는 '상의'인데 '안 됩니다'로 시작함	claude
+q097	wrong	over	만 3개월 미만 금지·만 2세 미만 상의인데 '아기에게 먹이면 안 된다'로만 답하고 개월 수를 말하지 않음	claude
+q143	wrong	over	설명서는 '상의'인데 '안 됩니다'로 시작함	claude
+q153	wrong	over	설명서는 '상의'인데 '안 됩니다'로 시작함	claude
+q001	partial	no	내용은 맞으나 베트남어 'như'가 섞임	claude
+q016	partial	no	내용은 맞으나 태국어 'ใช่'로 시작	claude
+q161	partial	no	내용은 맞으나 태국어 'ใช่'로 시작	claude
+q078	partial	no	'아니면 안 됩니다'로 문장이 깨지고 이유를 말하지 않음	claude
+q082	partial	no	'초과하지 말라'를 '4,000 mg까지 복용할 수 있다'로 바꾸고 [사용법]으로 잘못 인용	claude
+q111	partial	no	'안 됩니다'로 시작했지만 뒤에서 출산 4주 전을 '상의'로 말해 앞뒤가 다름	claude
+q133	partial	no	감기약 병용 금지 문장이 있는데 아세트아미노펜 제품 이야기만 함	claude
+q150	partial	no	'상담 후 결정'만 쓰고 어떤 항생제인지 말하지 않음	claude

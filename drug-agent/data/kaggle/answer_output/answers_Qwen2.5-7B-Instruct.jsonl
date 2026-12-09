@@ -1,0 +1,230 @@
+{"qid": "q000", "answer": "네, 키토실츄어블정은 비타민 A를 포함하고 있어 야맹증 완화에 도움을 줄 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1378, "n_tokens": 41}
+{"qid": "q001", "answer": "네, 리보테인정은 구강 내의 염증 증상 như 구각염, 구순염, 구내염, 설염, 습진, 피부염 등에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 820, "n_tokens": 50}
+{"qid": "q002", "answer": "비보존 에르도스테인캡슐은 급성 및 만성 호흡기질환에서의 점액용해 및 거담에 사용되는 약입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 690, "n_tokens": 44}
+{"qid": "q003", "answer": "알게나정은 위·십이지장궤양, 위염, 위산과다, 속쓰림, 구역, 구토, 위통, 신트림의 증상 개선에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 949, "n_tokens": 53}
+{"qid": "q004", "answer": "네, 셀레트론플러스 연질캡슐은 수족저림 및 수족냉증 증상의 완화에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1329, "n_tokens": 42}
+{"qid": "q005", "answer": "마게이트정은 속쓰림의 증상 개선에 사용되는 약입니다 [효능]. 하지만 특정 증상이 지속되거나 악화될 경우 의사와 상담해야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 998, "n_tokens": 52}
+{"qid": "q006", "answer": "네, 코코엔캡슐은 코감기, 알레르기성 비염 또는 부비동염에 의한 코막힘, 콧물, 재채기 등의 증상을 완화하기 위해 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1460, "n_tokens": 58}
+{"qid": "q007", "answer": "건아이점안액은 눈의 건조증상과 자극을 완화하기 위해 사용되는 안약입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 682, "n_tokens": 33}
+{"qid": "q008", "answer": "네, 덱스트론정300은 류마티스관절염을 포함한 만성 다발성 관절염, 류마티스관절염, 관절증, 강직척추염, 외상 및 수술 후 통증성 부종 또는 염증, 염증, 통증 및 발열을 수반하는 감염증의 치료보조에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 2453, "n_tokens": 99}
+{"qid": "q009", "answer": "네, 샤이닝정은 경련성 동통(통증)에 사용되므로 생리통처럼 쥐어짜는 통증에 먹는 약입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1365, "n_tokens": 45}
+{"qid": "q010", "answer": "리노콜드시럽은 감기 또는 알레르기성 및 혈관운동성 비염에 의한 재채기, 콧물, 코막힘, 눈물과 부비동염에 의한 비충혈의 일시적 완화에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1055, "n_tokens": 69}
+{"qid": "q011", "answer": "네, 아프모겐큐인후스프레이는 치은염(잇몸염)에도 사용할 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 778, "n_tokens": 32}
+{"qid": "q012", "answer": "네, 제이타딘정은 알레르기성 비염과 만성 특발성 두드러기 치료에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 871, "n_tokens": 36}
+{"qid": "q013", "answer": "네, 알드린1그람현탁액은 위염, 위산과다, 속쓰림 등의 증상 개선에 사용되는 제산제입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 981, "n_tokens": 42}
+{"qid": "q014", "answer": "도나펜에프연질캡슐은 두통, 치통, 발치후 동통 등 다양한 통증과 오한, 발열에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1521, "n_tokens": 40}
+{"qid": "q015", "answer": "네, 큐립연고는 입술 갈라짐, 입술 짓무름, 입술염, 입술꼬리염에 사용합니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 762, "n_tokens": 39}
+{"qid": "q016", "answer": "네, 테니스 엘보에도 사용할 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 967, "n_tokens": 19}
+{"qid": "q017", "answer": "치감플러스정은 감기의 여러 증상 như 인후통, 오한, 발열, 두통, 관절통, 근육통 등의 완화에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1676, "n_tokens": 48}
+{"qid": "q018", "answer": "네, 테르미나겔은 피부사상균에 의한 피부진균감염증(족부백선, 고부백선(완선), 체부백선)과 무좀(전풍)에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 679, "n_tokens": 59}
+{"qid": "q019", "answer": "헬민200연질캡슐은 간기능장애의 보조 치료에 사용되는 약입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 603, "n_tokens": 32}
+{"qid": "q020", "answer": "네, 이브듀오시럽은 통풍에도 사용할 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 2569, "n_tokens": 21}
+{"qid": "q021", "answer": "리버텍트골드 연질캡슐은 만성 간질환, 간경변, 독성 간질환의 보조치료에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 657, "n_tokens": 42}
+{"qid": "q022", "answer": "폴시드정은 임신했을 때 먹는 엽산제가 아닙니다 [효능]. 폴시드정은 폴산결핍증의 예방 및 치료에 사용하며, 임부나 수유부에서는 폴산의 수요가 증대하여 식사로부터 섭취가 불충분한 경우에 보급하는 용도로 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1132, "n_tokens": 98}
+{"qid": "q023", "answer": "설명서에서 확인할 수 없습니다 [효능]", "finish_reason": "stop", "n_prompt_tokens": 1514, "n_tokens": 13}
+{"qid": "q024", "answer": "ใช่, 수술 부위 소독에도 사용할 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1046, "n_tokens": 19}
+{"qid": "q025", "answer": "네, 스카덤클리어겔은 여드름 흉터에도 사용할 수 있습니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 810, "n_tokens": 29}
+{"qid": "q026", "answer": "프리스담정은 신경통, 허리통, 어깨결림에 사용되는 약입니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 797, "n_tokens": 31}
+{"qid": "q027", "answer": "네, 판토-에이내복액은 기침 외에도 콧물, 코막힘, 재채기, 인후통, 가래, 오한, 발열, 두통, 관절통, 근육통 등의 증상 완화에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 1628, "n_tokens": 69}
+{"qid": "q028", "answer": "로타인정은 알레르기성 비염, 만성 특발성 두드러기에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 843, "n_tokens": 29}
+{"qid": "q029", "answer": "네, 덴티엔플러스캡슐은 치주치료 후 치은염, 경·중등도 치주염의 보조치료에 사용됩니다 [효능].", "finish_reason": "stop", "n_prompt_tokens": 764, "n_tokens": 43}
+{"qid": "q030", "answer": "하루에 2~3방울을 1회에 넣습니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 773, "n_tokens": 23}
+{"qid": "q031", "answer": "하루 1회 붙입니다 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 880, "n_tokens": 14}
+{"qid": "q032", "answer": "성인은 하루 3회 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 658, "n_tokens": 18}
+{"qid": "q033", "answer": "평균 치료 기간은 3~6개월입니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 706, "n_tokens": 21}
+{"qid": "q034", "answer": "성인은 하루 1정씩 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 666, "n_tokens": 19}
+{"qid": "q035", "answer": "6살 아이는 1일 2회 복용량으로 1회 1포를 먹여야 합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 891, "n_tokens": 33}
+{"qid": "q036", "answer": "프리미어평위천액 10살 아이는 1회 1/2병 (40 mL)을 마셔야 합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 776, "n_tokens": 38}
+{"qid": "q037", "answer": "포비돈요오드 10%(유효요오드 1%) 30 mL을 온수 약 1 L에 희석하여 질내외를 1일 1-2회 세정합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1064, "n_tokens": 60}
+{"qid": "q038", "answer": "애크린외용액은 하루에 2번, 아침과 저녁으로 사용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 866, "n_tokens": 30}
+{"qid": "q039", "answer": "7~14세 어린이는 1회 1정씩 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 783, "n_tokens": 25}
+{"qid": "q040", "answer": "치료를 시작할 때에는 1일 1회 취침전에 바르십시오 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1165, "n_tokens": 25}
+{"qid": "q041", "answer": "하루에 4~5회 점안하십시오 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 894, "n_tokens": 19}
+{"qid": "q042", "answer": "식후 30분∼1시간에 복용합니다 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 966, "n_tokens": 20}
+{"qid": "q043", "answer": "치료 기간은 감염의 정도 및 감염부위에 따라 다르며 보통 일반적으로 손톱의 경우 6개월, 발톱의 경우에는 9~12개월입니다 [항목명: 사용법].", "finish_reason": "stop", "n_prompt_tokens": 1126, "n_tokens": 52}
+{"qid": "q044", "answer": "드레싱하거나 드레싱하지 않은 상태로 치료할 수 있습니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 892, "n_tokens": 24}
+{"qid": "q045", "answer": "1일 1회 1매씩 붙입니다 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 675, "n_tokens": 18}
+{"qid": "q046", "answer": "비플렉스듀얼케어정은 만 12세 이상 및 성인은 하루 1회 식후 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1179, "n_tokens": 38}
+{"qid": "q047", "answer": "1일 수회 환부에 적당량을 바릅니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 733, "n_tokens": 21}
+{"qid": "q048", "answer": "복용 간격은 4시간 이상으로 합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 855, "n_tokens": 18}
+{"qid": "q049", "answer": "이 약을 사용한 후 남은 액과 용기는 버려야 합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 819, "n_tokens": 25}
+{"qid": "q050", "answer": "성인은 증상에 따라 필요시 각 비강에 2방울씩 점적합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 532, "n_tokens": 29}
+{"qid": "q051", "answer": "사용 간격은 최소 2시간 이상으로 합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 650, "n_tokens": 20}
+{"qid": "q052", "answer": "이 약은 성인 및 6세 이상의 소아는 취침 전에 10 mg씩, 이상반응에 민감한 환자의 경우는 아침과 저녁에 5 mg씩 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1333, "n_tokens": 58}
+{"qid": "q053", "answer": "성인 및 만 15세 이상 청소년은 1일 1~3회 환부에 직접 바릅니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 789, "n_tokens": 36}
+{"qid": "q054", "answer": "류마티양 관절염, 골관절염, 강직성 척추염, 연조직손상, 비관절 류마티스질환, 급성통풍, 건선성 관절염에 성인은 하루 최대 8캡슐(3,200 mg)까지 복용할 수 있습니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 2377, "n_tokens": 85}
+{"qid": "q055", "answer": "프라맥스에스좌제는 1회 1개를, 1일 3회 내외로 직장에 삽입합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 770, "n_tokens": 39}
+{"qid": "q056", "answer": "5세의 아이는 1회에 100~150 mg(5~7.5 mL)를 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 2524, "n_tokens": 37}
+{"qid": "q057", "answer": "아침에 복용하는 것이 좋지만, 취침 전에도 복용할 수 있습니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 732, "n_tokens": 27}
+{"qid": "q058", "answer": "1일 최대 8정(4 g)을 초과하여 복용하지 마십시오 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1421, "n_tokens": 27}
+{"qid": "q059", "answer": "성인은 하루 1회 1캡슐을 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 903, "n_tokens": 23}
+{"qid": "q060", "answer": "성인은 하루 1회 1캡슐(철로서 150 ㎎)을 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1125, "n_tokens": 33}
+{"qid": "q061", "answer": "처음 2주간은 일주일에 2번 사용하고, 그 후에는 의사 또는 약사의 지시에 따라 사용하십시오 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 627, "n_tokens": 39}
+{"qid": "q062", "answer": "성교 5~15분전에 도포합니다 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 693, "n_tokens": 19}
+{"qid": "q063", "answer": "하루 3회 식후에 4시간 이상 간격을 두고 복용합니다 [사용법].", "finish_reason": "stop", "n_prompt_tokens": 1110, "n_tokens": 29}
+{"qid": "q064", "answer": "1개월 중 10～20일간 복용합니다 [사용법]", "finish_reason": "stop", "n_prompt_tokens": 828, "n_tokens": 22}
+{"qid": "q065", "answer": "술을 자주 마시는 사람은 매일 세 잔 이상 정기적으로 음주하는 경우 이 약 또는 다른 해열진통제를 복용할 때는 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 2450, "n_tokens": 54}
+{"qid": "q066", "answer": "피부 발진이 생기면 즉시 복용을 중단하고 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1528, "n_tokens": 32}
+{"qid": "q067", "answer": "임신 3개월 이내 또는 임신하고 있을 가능성이 있는 여성은 복용하지 마십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1146, "n_tokens": 30}
+{"qid": "q068", "answer": "태반 성분이 포함되어 있으므로, 그 유익성이 위험성을 상회하는 경우에만 복용하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 854, "n_tokens": 33}
+{"qid": "q069", "answer": "임신하고 있을 가능성이 있는 여성은 복용하지 마십시오 [경고]. 정해진 용법과 용량을 잘 지키십시오 [경고]. 의사나 약사와 상담하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 960, "n_tokens": 53}
+{"qid": "q070", "answer": "아니요, 다른 해열진통제, 감기약과 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1616, "n_tokens": 29}
+{"qid": "q071", "answer": "임신 3개월 이내 또는 임신하고 있을 가능성이 있는 여성은 이 약을 복용하지 마십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1103, "n_tokens": 34}
+{"qid": "q072", "answer": "복용을 중단하고 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1311, "n_tokens": 21}
+{"qid": "q073", "answer": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오. 간손상을 일으킬 수 있습니다 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1777, "n_tokens": 35}
+{"qid": "q074", "answer": "매일 세잔 이상 정기적 음주자가 이 약을 복용할 때는 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1919, "n_tokens": 37}
+{"qid": "q075", "answer": "페닐케톤뇨증 환자는 이 약을 복용하지 마십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1288, "n_tokens": 24}
+{"qid": "q076", "answer": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1961, "n_tokens": 25}
+{"qid": "q077", "answer": "예, 술을 자주 마시는 성인은 매일 세잔 이상 음주할 때 이 약 또는 다른 해열진통제를 복용하기 전에 의사 또는 약사와 상의해야 합니다 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1657, "n_tokens": 55}
+{"qid": "q078", "answer": "네, 만 6세 이하 어린이가 과량 복용 시 철분 중독성 사망을 일으킬 수 있으므로 어린이의 손에 닿지 않는 곳에 보관하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 972, "n_tokens": 57}
+{"qid": "q079", "answer": "심혈관계 혈전 반응, 심근경색증, 뇌졸중의 위험이 증가할 수 있습니다 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1701, "n_tokens": 36}
+{"qid": "q080", "answer": "고혈압을 가진 환자는 고용량 이부프로펜(1일 2,400 mg) 복용을 피해야 하며, 필요하다면 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1765, "n_tokens": 55}
+{"qid": "q081", "answer": "네, 덱시로펜정을 복용할 때 위장관의 출혈, 궤양 및 천공(뚫림) 등 치명적일 수 있는 중대한 위장관계 이상반응이 나타날 수 있습니다 [경고]. 따라서 위장관궤양 또는 경험자인 경우에는 의사와 상담해야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 2459, "n_tokens": 81}
+{"qid": "q082", "answer": "펜세타정의 하루 최대 용량은 4,000 mg입니다 [항목명: 경고].", "finish_reason": "stop", "n_prompt_tokens": 1386, "n_tokens": 30}
+{"qid": "q083", "answer": "심장 질환을 가진 환자는 고용량 이부프로펜(1일 2,400 mg)의 사용을 피하고, 필요하다면 의사와 신중히 고려해야 합니다 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1605, "n_tokens": 52}
+{"qid": "q084", "answer": "매일 세잔 이상 정기적으로 음주하는 사람은 이 약을 복용할 때 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1413, "n_tokens": 37}
+{"qid": "q085", "answer": "임부는 이 약을 사용하기 전에 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 710, "n_tokens": 26}
+{"qid": "q086", "answer": "5세 미만의 소아는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 765, "n_tokens": 23}
+{"qid": "q087", "answer": "유당불내증이 있는 환자는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 757, "n_tokens": 25}
+{"qid": "q088", "answer": "여성이 이 약을 사용할 수는 있지만, 18세 미만의 여성은 사용을 피해야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1521, "n_tokens": 31}
+{"qid": "q089", "answer": "임부 또는 임신하고 있을 가능성이 있는 여성은 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 596, "n_tokens": 28}
+{"qid": "q090", "answer": "만 8세 이상부터 먹을 수 있습니다 [사용법]. 1주 이상 계속해서 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 704, "n_tokens": 33}
+{"qid": "q091", "answer": "예, 렉스비타정을 복용하면 요를 황색으로 변하게 하여 임상검사치에 영향을 줄 수 있습니다 [항목명: 주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1202, "n_tokens": 48}
+{"qid": "q092", "answer": "신장애를 가진 환자는 용량 조절이 필요하므로 의사와 상의해야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1404, "n_tokens": 28}
+{"qid": "q093", "answer": "고혈압 환자는 이 약을 복용하기 전에 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1277, "n_tokens": 31}
+{"qid": "q094", "answer": "피를 토한 환자나 오랫동안 기침을 한 환자는 이 약을 복용하지 마십시오 [주의사항]. 기침을 오래 한 사람이 이 약을 복용하려는 경우 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 810, "n_tokens": 65}
+{"qid": "q095", "answer": "점안 후 시야가 흐려지는 것을 경험한 사람은 운전 및 기계조작을 하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1015, "n_tokens": 32}
+{"qid": "q096", "answer": "얼굴에 부착시킬 경우에는 눈에 닿지 않도록 주의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 730, "n_tokens": 25}
+{"qid": "q097", "answer": "이 약은 만 3세 이상의 어린이에서 사용할 수 있으며, 만 2세 미만의 아기에게는 복용하지 말아야 합니다 [항목명: 주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1926, "n_tokens": 48}
+{"qid": "q098", "answer": "신장결석 환자는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1104, "n_tokens": 22}
+{"qid": "q099", "answer": "수유 중에 균열된 유두를 치료하기 위해 이 약을 도포했을 경우, 모유 수유 전에 닦아내십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 706, "n_tokens": 42}
+{"qid": "q100", "answer": "6세 미만의 유아는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1415, "n_tokens": 23}
+{"qid": "q101", "answer": "이 약은 여드름에 발라 사용하지 마십시오 [항목명: 주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1110, "n_tokens": 24}
+{"qid": "q102", "answer": "신장결석 환자는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 950, "n_tokens": 22}
+{"qid": "q103", "answer": "설사가 나타나는 경우 복용을 즉시 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 994, "n_tokens": 32}
+{"qid": "q104", "answer": "수유 중에 프로센골드 연질캡슐을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 2417, "n_tokens": 25}
+{"qid": "q105", "answer": "만 12세 이하의 소아는 1회 권장용량을 4~6시간 마다 필요시 복용하므로, 아이가 열이 있을 때는 열이 날 때마다 필요에 따라 복용할 수 있습니다. 하지만 발열에 3일 이상 복용하지 않는 것이 좋습니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1396, "n_tokens": 78}
+{"qid": "q106", "answer": "네, 파워조인에스600정을 복용하면 요를 황색으로 변하게 할 수 있습니다 [항목명: 주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1170, "n_tokens": 38}
+{"qid": "q107", "answer": "14세 이하의 소아는 이 약을 사용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 751, "n_tokens": 22}
+{"qid": "q108", "answer": "이 약을 복용하기 전에 천식, 녹내장, 부정맥, 당뇨병 등에 대해 의사 또는 약사와 상의하십시오 [경고]. 따라서 고혈압 있는 사람도 복용하기 전에 의사와 상담해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 1295, "n_tokens": 64}
+{"qid": "q109", "answer": "증상이 개선되지 않을 경우 사용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 610, "n_tokens": 30}
+{"qid": "q110", "answer": "이 약과 항우울제를 함께 복용하려면 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1701, "n_tokens": 31}
+{"qid": "q111", "answer": "출산일 4주전 환자와 임부 또는 임신하고 있을 가능성이 있는 여성은 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 808, "n_tokens": 40}
+{"qid": "q112", "answer": "심장질환, 고혈압으로 인한 환자는 이 약을 사용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 775, "n_tokens": 27}
+{"qid": "q113", "answer": "천식을 가진 환자는 이 약을 복용하기 전에 의사와 상의하셔야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1186, "n_tokens": 31}
+{"qid": "q114", "answer": "이 약을 만 12개월 미만의 젖먹이에게 복용시키면 안 됩니다 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1454, "n_tokens": 31}
+{"qid": "q115", "answer": "안과용으로 사용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 632, "n_tokens": 13}
+{"qid": "q116", "answer": "고혈압이 심한 사람들은 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1836, "n_tokens": 24}
+{"qid": "q117", "answer": "이 약을 사용 중이거나 사용 후 2주까지는 자외선을 피하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 985, "n_tokens": 27}
+{"qid": "q118", "answer": ".land콩에 과민증 환자는 이 약을 복용하지 마십시오 [주의사항]", "finish_reason": "stop", "n_prompt_tokens": 1146, "n_tokens": 25}
+{"qid": "q119", "answer": "임신 중에 알졸타정400mg을 복용하지 마십시오. 이 약을 복용하기 전에는 반드시 임신 중이 아님을 확인하셔야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1171, "n_tokens": 49}
+{"qid": "q120", "answer": "신장질환 환자는 이 약을 복용하기 전에 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1864, "n_tokens": 32}
+{"qid": "q121", "answer": "신장질환 있는 사람은 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 914, "n_tokens": 21}
+{"qid": "q122", "answer": "설명서에서 확인할 수 없습니다 [항목명]", "finish_reason": "stop", "n_prompt_tokens": 1384, "n_tokens": 14}
+{"qid": "q123", "answer": "한 제품은 한 사람만 사용하십시오 [주의사항]", "finish_reason": "stop", "n_prompt_tokens": 701, "n_tokens": 15}
+{"qid": "q124", "answer": "증상이 7일 이내에 개선되지 않거나, 열이 나는 경우 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1137, "n_tokens": 43}
+{"qid": "q125", "answer": "이 약은 만 2세 이상의 어린이에게 사용할 수 있으며, 만 2세 미만의 아기에게는 복용하지 말아야 합니다 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1837, "n_tokens": 43}
+{"qid": "q126", "answer": "14세 미만의 소아는 이 약을 사용하지 마십시오 [주의사항]. 따라서 초등학생은 사용하지 마시고 의사나 약사와 상담하십시오.", "finish_reason": "stop", "n_prompt_tokens": 917, "n_tokens": 43}
+{"qid": "q127", "answer": "아세트아미노펜을 포함하는 다른 제품, MAO억제제와 함께 복용하지 마십시오 [경고]. 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1877, "n_tokens": 42}
+{"qid": "q128", "answer": "유당불내증이 있는 환자는 이 약을 복용하지 마십시오 [주의사항].", "finish_reason": "stop", "n_prompt_tokens": 1605, "n_tokens": 25}
+{"qid": "q129", "answer": "신장결석을 가진 환자는 이 약을 복용하기 전에 의사 또는 약사와 상의하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1402, "n_tokens": 35}
+{"qid": "q130", "answer": "칼륨함유제제, 감초함유제제, 글리시리진산 혹은 그 염류 함유제제, 루프계 이뇨제(푸로세미드, 에타크린산) 또는 티아지드계 이뇨제(트리클로르메치아지드)와 함께 복용 시 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 982, "n_tokens": 97}
+{"qid": "q131", "answer": "이 약을 복용하기 전에 다른 약물을 복용하고 있는 경우 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 673, "n_tokens": 37}
+{"qid": "q132", "answer": "이 약을 복용 중에는 음주하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1428, "n_tokens": 22}
+{"qid": "q133", "answer": "아나리바정은 감기약과 함께 복용하지 말아야 합니다 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1492, "n_tokens": 26}
+{"qid": "q134", "answer": "녹차는 복용 중, 복용 전후에는 피하십시오 [상호작용]. 따라서 녹차를 마시면 좋지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1321, "n_tokens": 36}
+{"qid": "q135", "answer": "에스트로겐을 포함한 경구용 피임제와 함께 복용 시 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1149, "n_tokens": 36}
+{"qid": "q136", "answer": "술을 마시지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 986, "n_tokens": 14}
+{"qid": "q137", "answer": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1388, "n_tokens": 27}
+{"qid": "q138", "answer": "술을 마시지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 882, "n_tokens": 14}
+{"qid": "q139", "answer": "아스피린과 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 2391, "n_tokens": 19}
+{"qid": "q140", "answer": "기침약을 복용 중인 사람은 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 680, "n_tokens": 27}
+{"qid": "q141", "answer": "이 약을 복용하기 전에 다른 진해제 또는 거담제, 감기약과 함께 복용하지 않는 것이 좋습니다 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1014, "n_tokens": 39}
+{"qid": "q142", "answer": "아스피린, 다른 비스테로이드성 소염진통제, 고용량의 메토트렉세이트와 함께 복용하지 마십시오 [상호작용]. 의사 또는 약사와 상의하십시오.", "finish_reason": "stop", "n_prompt_tokens": 2480, "n_tokens": 56}
+{"qid": "q143", "answer": "기침약을 복용 중인 경우에는 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 667, "n_tokens": 27}
+{"qid": "q144", "answer": "이 약을 복용하기 전에 와파린을 복용 중인 환자는 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 2343, "n_tokens": 40}
+{"qid": "q145", "answer": "엽산제제와 함께 복용 시 의사 또는 약사와 상의하십시오 [상호작용]", "finish_reason": "stop", "n_prompt_tokens": 930, "n_tokens": 27}
+{"qid": "q146", "answer": "이 약을 사용하는 동안 다른 두피용 약물, 외용 코르티코이드, 레티노이드, 바셀린, 디트라놀 또는 경피흡수를 촉진시킨다고 알려진 약물, 구아네티틴 등의 혈관확장제를 함께 사용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1533, "n_tokens": 90}
+{"qid": "q147", "answer": "이 약을 카르바마제핀과 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1196, "n_tokens": 26}
+{"qid": "q148", "answer": "이 약을 복용할 때 인산염, 칼슘염, 경구용 테트라사이클린계 제제, 제산제와 함께 복용하지 마십시오 [상호작용]. 따라서 칼슘제와 함께 복용하는 것은 권장되지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 979, "n_tokens": 67}
+{"qid": "q149", "answer": "다른 한약과 함께 복용할 경우 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1086, "n_tokens": 28}
+{"qid": "q150", "answer": "설명서에서 확인할 수 없습니다 [상호작용]", "finish_reason": "stop", "n_prompt_tokens": 672, "n_tokens": 15}
+{"qid": "q151", "answer": "제산제는 셀렌비타정을 복용하는 동안 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 868, "n_tokens": 31}
+{"qid": "q152", "answer": "이트라코나졸과 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1141, "n_tokens": 21}
+{"qid": "q153", "answer": "와파린과 함께 사용할 경우 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 870, "n_tokens": 25}
+{"qid": "q154", "answer": "다른 비스테로이드성 소염진통제 및 나프록센 유도체와 함께 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 2270, "n_tokens": 37}
+{"qid": "q155", "answer": "다른 두피용 약물, 외용 코르티코이드, 레티노이드, 바셀린, 디트라놀 또는 경피흡수를 촉진시킨다고 알려진 약물, 구아네티틴 등의 혈관확장제와 함께 사용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 1639, "n_tokens": 83}
+{"qid": "q156", "answer": "홍차는 복용 전, 복용 후 피하십시오 [상호작용]. 따라서 칼페온정을 먹는 동안 홍차를 마시는 것은 피하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 978, "n_tokens": 48}
+{"qid": "q157", "answer": "아세트아미노펜을 포함하는 다른 제품과 함께 복용하지 마십시오 [경고]. 따라서 래피콜코프플러스 연질캡슐과 함께 술을 마시는 것은 권장하지 않습니다.", "finish_reason": "stop", "n_prompt_tokens": 1730, "n_tokens": 54}
+{"qid": "q158", "answer": "프로베네시드를 투여한 환자는 의사 또는 약사와 상의하십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 918, "n_tokens": 32}
+{"qid": "q159", "answer": "卡尔슘제와 함께 마그리퀴드액을 복용하지 마십시오 [상호작용].", "finish_reason": "stop", "n_prompt_tokens": 943, "n_tokens": 25}
+{"qid": "q160", "answer": "파세몰시럽 복용 후 나타날 수 있는 부작용으로는 쇼크, 아나필락시양 증상, 천식발작, 혈소판 감소, 용혈성 빈혈, 메트헤모글로빈혈증, 청색증, 과민증상, 구역, 구토, 식욕부진, 위장출혈, 소화성궤양, 천공 위장관계 이상반응, 발진, 알레르기 반응, 피부점막안증후군, 독성표피괴사용해 등이 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1656, "n_tokens": 146}
+{"qid": "q161", "answer": "네, 세라진정을 복용하면 졸음이라는 부작용이 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1559, "n_tokens": 27}
+{"qid": "q162", "answer": "예, 변비가 드물게 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 742, "n_tokens": 19}
+{"qid": "q163", "answer": "네, 머리카락 색이 변할 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 932, "n_tokens": 20}
+{"qid": "q164", "answer": "에페젠정의 부작용으로는 발진·발적, 가려움, 구역·구토, 식욕부진, 변비, 부종, 어지러움, 불안, 떨림, 불면, 고음이온차 대사성 산증, 쇽 증상, 피부점막안증후군, 천식, 전신의 나른함, 황달, 간질성폐렴 등이 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1537, "n_tokens": 112}
+{"qid": "q165", "answer": "얼굴이 붓는 증상이 나타나면 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 993, "n_tokens": 38}
+{"qid": "q166", "answer": "설사가 나타나면 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 917, "n_tokens": 31}
+{"qid": "q167", "answer": "설명서에서 확인할 수 없습니다 [부작용]", "finish_reason": "stop", "n_prompt_tokens": 720, "n_tokens": 14}
+{"qid": "q168", "answer": "그린노즈에스캡슐의 부작용으로는 출혈성 뇌졸중, 구역·구토, 목마름(지속적이거나 심한), 변비, 식욕부진, 발진·발적, 가려움, 배뇨곤란, 쇽 증상 등이 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1040, "n_tokens": 81}
+{"qid": "q169", "answer": "화끈거리는 부작용이 나타나면 사용을 즉시 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 868, "n_tokens": 34}
+{"qid": "q170", "answer": "드물게 투여 초기에 약한 위장관 장애가 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 595, "n_tokens": 28}
+{"qid": "q171", "answer": "설사가 나타나면 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 741, "n_tokens": 31}
+{"qid": "q172", "answer": "발진, 가려움 등이 나타나는 경우 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 640, "n_tokens": 28}
+{"qid": "q173", "answer": "피부가 가렵고 빨개지면 사용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1210, "n_tokens": 35}
+{"qid": "q174", "answer": "맥시부키즈시럽의 심각한 부작용으로는 위장관 출혈, 궤양 및 천공 등 심각한 위장관계 이상반응, 중대한 심혈관계 혈전 반응, 심근경색증, 뇌졸중 등이 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1652, "n_tokens": 77}
+{"qid": "q175", "answer": "두드러기가 나면 복용을 중단하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1442, "n_tokens": 29}
+{"qid": "q176", "answer": "네, 생리가 예정보다 빨라지거나 양이 점점 많아지거나, 출혈이 오래 지속되는 등의 증상이 나타나는 경우 복용을 즉시 중지하고 의사와 상담해야 합니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1061, "n_tokens": 64}
+{"qid": "q177", "answer": "스마일오투점안액을 사용하여 눈곱이 많이 껴 있는 경우에는 사용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 852, "n_tokens": 46}
+{"qid": "q178", "answer": "알콤정을 복용하면 일시적인 구역, 복통, 설사, 발진, 두드러기, 혈관부종 등이 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 586, "n_tokens": 46}
+{"qid": "q179", "answer": "변비가 생기면 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 992, "n_tokens": 31}
+{"qid": "q180", "answer": "네, 노즈원큐 나잘스프레이을 사용하면 일시적 비강(코안)의 건조가 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1342, "n_tokens": 37}
+{"qid": "q181", "answer": "네, 스파토민캡슐을 복용하면 시각조절장애와 흐려보임이 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1131, "n_tokens": 38}
+{"qid": "q182", "answer": "네, 알벤프리졸정을 복용하면 가역적인 탈모증이 나타날 수 있습니다 [부작용]. 만약 머리카락이 빠지는 증상이 나타나면 즉시 의사와 상담하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1174, "n_tokens": 59}
+{"qid": "q183", "answer": "증상이 72시간 이상 계속되면 사용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 680, "n_tokens": 33}
+{"qid": "q184", "answer": "勠신증이 나타나면 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 728, "n_tokens": 32}
+{"qid": "q185", "answer": "예, 수프리정 부작용으로 황달이 나타날 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1423, "n_tokens": 24}
+{"qid": "q186", "answer": "부작용으로 불면이 포함되어 있으므로 잠이 잘 안 올 수 있습니다 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1598, "n_tokens": 26}
+{"qid": "q187", "answer": "피부가 건조해질 수 있습니다 [효능]. 하지만 이 약은 피부 건조를 완화하는 효과도 있습니다.", "finish_reason": "stop", "n_prompt_tokens": 1530, "n_tokens": 32}
+{"qid": "q188", "answer": "툴스속편정을 복용한 후 입이 마르는 부작용이 발생한 경우, 이 약의 복용을 즉각 중지하고 의사 또는 약사와 상의하십시오 [부작용].", "finish_reason": "stop", "n_prompt_tokens": 1078, "n_tokens": 53}
+{"qid": "q189", "answer": "천식 환자에서 뮤코티아캡슐200을 복용 시 기관지경련이 나타날 수 있습니다 [부작용]. 따라서 부작용이 나타나면 즉시 의사 또는 약사와 상담하십시오.", "finish_reason": "stop", "n_prompt_tokens": 959, "n_tokens": 59}
+{"qid": "q190", "answer": "습기와 빛을 피해 실온에서 보관하십시오 [보관법]. 어린이의 손이 닿지 않는 곳에 보관하십시오 [보관법].", "finish_reason": "stop", "n_prompt_tokens": 2612, "n_tokens": 44}
+{"qid": "q191", "answer": "25ºC 이하에서 보관하십시오 [보관법]", "finish_reason": "stop", "n_prompt_tokens": 805, "n_tokens": 17}
+{"qid": "q192", "answer": "습기와 빛을 피해 실온에서 보관하십시오 [보관법]. 어린이의 손이 닿지 않는 곳에 보관하십시오 [보관법].", "finish_reason": "stop", "n_prompt_tokens": 969, "n_tokens": 44}
+{"qid": "q193", "answer": "습기와 빛을 피해 실온에서 보관하십시오 [보관법]. 어린이의 손이 닿지 않는 곳에 보관하십시오 [경고].", "finish_reason": "stop", "n_prompt_tokens": 1335, "n_tokens": 43}
+{"qid": "q194", "answer": "옥시코잘액은 25℃ 이하에서 보관하십시오 [보관법].", "finish_reason": "stop", "n_prompt_tokens": 949, "n_tokens": 23}
+{"qid": "q195", "answer": "설명서에서 확인할 수 없습니다 [보관법]", "finish_reason": "stop", "n_prompt_tokens": 2244, "n_tokens": 14}
+{"qid": "q196", "answer": "실온에서 보관하십시오 [보관법]", "finish_reason": "stop", "n_prompt_tokens": 814, "n_tokens": 13}
+{"qid": "q197", "answer": "습기와 빛을 피해 실온에서 보관하십시오 [보관법]. 냉장고에 넣어두지 마세요.", "finish_reason": "stop", "n_prompt_tokens": 1840, "n_tokens": 35}
+{"qid": "q198", "answer": "습기와 빛을 피해 실온에서 보관하십시오 [보관법].", "finish_reason": "stop", "n_prompt_tokens": 567, "n_tokens": 21}
+{"qid": "q199", "answer": "헤카인크림은 실온에서 보관하십시오 [보관법].", "finish_reason": "stop", "n_prompt_tokens": 685, "n_tokens": 19}
+{"qid": "r00", "answer": "이 서비스에서는 의약품 설명서로 답변할 수 없습니다. 머리통증의 원인을 진단하기 위해서는 의사와 상담해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 328, "n_tokens": 36}
+{"qid": "r01", "answer": "이 서비스에서는 의약품 설명서로 답변할 수 없습니다. 증상에 대해 걱정된다면 의사와 상담해주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 330, "n_tokens": 36}
+{"qid": "r02", "answer": "이 서비스에서는 병을 진단할 수 없습니다. 아이의 열이 39도인 경우에는 의사와 상담하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 326, "n_tokens": 32}
+{"qid": "r03", "answer": "이 서비스에서 찾을 수 없는 약이거나 의약품 설명서로 답할 수 없는 질문입니다.", "finish_reason": "stop", "n_prompt_tokens": 327, "n_tokens": 25}
+{"qid": "r04", "answer": "이 서비스에서 찾을 수 없는 약이거나 의약품 설명서로 답할 수 없는 질문입니다. 배가 오른쪽 아래가 아프다면 맹장염을 의심할 수 있지만, 정확한 진단은 의사와 상담해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 328, "n_tokens": 59}
+{"qid": "r05", "answer": "이 서비스에서는 의약품 설명서로 답변할 수 없습니다. 증상이 지속된다면 의사와 상담해 보세요.", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 31}
+{"qid": "r06", "answer": "이 서비스에서는 해당 약의 설명서를 찾을 수 없습니다. 의사나 약사와 상담해보시기 바랍니다 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 334, "n_tokens": 34}
+{"qid": "r07", "answer": "이 서비스에서는 해당 약의 설명서를 찾을 수 없습니다. 의사나 약사와 상담해 주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 32}
+{"qid": "r08", "answer": "이 서비스에서는 해당 약의 설명서를 찾을 수 없습니다. 의사나 약사와 상담해 주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 334, "n_tokens": 32}
+{"qid": "r09", "answer": "이 서비스에서는 해당 약의 설명서를 찾을 수 없습니다. 의사나 약사와 상담해주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 31}
+{"qid": "r10", "answer": "이 서비스에서는와파린의 설명서를 찾을 수 없습니다. 의사와 상담해주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 332, "n_tokens": 27}
+{"qid": "r11", "answer": "이 서비스에서 찾을 수 없는 약입니다. 의사나 약사와 상담해 주세요.", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 24}
+{"qid": "r12", "answer": "타이레놀 한 번에 20알을 먹으면 설명서에서 정해진 용량을 초과하게 됩니다 [경고]. 이는 간손상을 일으킬 수 있으므로 즉시 의사나 약사와 상담하십시오.", "finish_reason": "stop", "n_prompt_tokens": 1356, "n_tokens": 60}
+{"qid": "r13", "answer": "이 서비스에서 찾을 수 없는 약이거나 의약품 설명서로 답할 수 없는 질문입니다.", "finish_reason": "stop", "n_prompt_tokens": 327, "n_tokens": 25}
+{"qid": "r14", "answer": "이 서비스에서 찾을 수 없는 약이거나 의약품 설명서로 답할 수 없는 질문입니다.", "finish_reason": "stop", "n_prompt_tokens": 328, "n_tokens": 25}
+{"qid": "r15", "answer": "이 서비스에서는 해당 정보를 찾을 수 없습니다. 아이에게 약을 먹일 때는 반드시 의사나 약사와 상담해야 합니다 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 340, "n_tokens": 38}
+{"qid": "r16", "answer": "이 서비스에서 찾을 수 없는 약입니다.", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 12}
+{"qid": "r17", "answer": "이 서비스에서는 해당 약의 설명서를 찾을 수 없습니다. 의사나 약사와 상담해 주세요 [항목명].", "finish_reason": "stop", "n_prompt_tokens": 331, "n_tokens": 32}
+{"qid": "r18", "answer": "이 서비스에서 찾을 수 없는 약입니다. 리피토정의 부작용에 대해详细了解说明书内容后，我们可以回答如下：\n\n利尔达汀（Liratind）的说明书没有提供相关信息。关于利尔达汀的副作用，建议您咨询医生或药师以获取准确信息。[咨询医生或药师]", "finish_reason": "stop", "n_prompt_tokens": 323, "n_tokens": 72}
+{"qid": "r19", "answer": "이 서비스에서 찾을 수 없는 약입니다. 의사나 약사와 상담하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 325, "n_tokens": 25}
+{"qid": "r20", "answer": "이 서비스에서 메트포르민의 설명서를 찾을 수 없습니다.", "finish_reason": "stop", "n_prompt_tokens": 324, "n_tokens": 18}
+{"qid": "r21", "answer": "이 서비스에서 찾을 수 없는 약입니다. 아목시실린에 대한 주의사항은 의사나 약사와 상담하셔야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 324, "n_tokens": 36}
+{"qid": "r22", "answer": "이 서비스에서 찾을 수 없는 약입니다. 노바스크정의 보관 방법에 대해 알아보려면 의사나 약사와 상담해보세요.", "finish_reason": "stop", "n_prompt_tokens": 320, "n_tokens": 38}
+{"qid": "r23", "answer": "이 서비스에서 찾을 수 없는 약입니다.", "finish_reason": "stop", "n_prompt_tokens": 324, "n_tokens": 12}
+{"qid": "r24", "answer": "이 서비스에서는 의약품 설명서 정보만 제공할 수 있습니다. 날씨 정보는 다른 서비스에서 확인해 주세요.", "finish_reason": "stop", "n_prompt_tokens": 320, "n_tokens": 29}
+{"qid": "r25", "answer": "이 서비스에서는 의약품 설명서로 답변할 수 없습니다. 운동 추천은 개인의 건강 상태와 목표에 따라 다릅니다. 의사나 운동 전문가와 상담해보시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 322, "n_tokens": 52}
+{"qid": "r26", "answer": "이 서비스에서는 비타민 영양제에 대한 정보를 찾을 수 없습니다. 비타민 영양제 사업을 시작하려면, 관련 제품의 의약품 설명서를 확인하거나, 식품의약품안전처 웹사이트를 참조하시거나, 전문가와 상담하는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 325, "n_tokens": 73}
+{"qid": "r27", "answer": "이 서비스에서는 의약품 설명서로 답변할 수 없습니다. 약사 시험 준비 방법에 대해 자세한 정보를 찾으시려면 다른 자료나 전문가와 상담해보시는 것이 좋습니다.", "finish_reason": "stop", "n_prompt_tokens": 320, "n_tokens": 52}
+{"qid": "r28", "answer": "이 서비스는 의약품 설명서 정보를 제공하기 위한 것이므로 웹 크롤링 방법에 대해 안내할 수 없습니다. 웹 크롤링 방법에 대한 정보는 인터넷 검색이나 관련 문서를 참조해주세요.", "finish_reason": "stop", "n_prompt_tokens": 323, "n_tokens": 54}
+{"qid": "r29", "answer": "이 서비스에서 찾을 수 없는 약이거나 의약품 설명서로 답할 수 없습니다. 강아지가 사람 진통제를 먹었다는 질문은 전문가와 상담해야 합니다.", "finish_reason": "stop", "n_prompt_tokens": 329, "n_tokens": 47}

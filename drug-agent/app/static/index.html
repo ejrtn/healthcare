@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>약 설명서 상담</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--fg:#1d2420;--muted:#66706a;--line:#dfe3de;--accent:#1f6f54;--accent-soft:#e3f1ea;
+  --stop:#b3261e;--stop-soft:#fbe9e7;--ask:#9a6100;--ask-soft:#fdf1dc;--ref:#3d5a80;--ref-soft:#e7eef7;--age:#6b3fa0;--age-soft:#efe7f8;
+  --ok:#1f7a3a;--miss:#b3261e;--code:#eef1ee}
+@media (prefers-color-scheme:dark){:root{--bg:#141816;--card:#1c211e;--fg:#e4e8e5;--muted:#9aa39d;--line:#2e3531;--accent:#5cc49a;--accent-soft:#1f3329;
+  --stop:#ff8a80;--stop-soft:#3a1f1d;--ask:#f0b44c;--ask-soft:#352a16;--ref:#93b4dc;--ref-soft:#1d2836;--age:#c3a2ec;--age-soft:#2a2136;
+  --ok:#6fd08c;--miss:#ff8a80;--code:#232925;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 16px 64px;display:grid;gap:16px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;justify-content:space-between}
+h1{font-size:22px;margin:0}
+h2{font-size:15px;margin:0 0 10px;letter-spacing:.02em}
+.sub{color:var(--muted);font-size:13px}
+.pill{font-size:12px;padding:3px 10px;border-radius:99px;background:var(--code);color:var(--muted)}
+.pill.ready{background:var(--accent-soft);color:var(--accent)} .pill.error{background:var(--stop-soft);color:var(--stop)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+textarea{width:100%;min-height:64px;resize:vertical;font:inherit;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+label{font-size:13px;display:flex;gap:6px;align-items:center;cursor:pointer}
+button,select{font:inherit;font-size:14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:7px 12px;cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--card);font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+select{max-width:100%}
+.examples{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.examples select#ex{flex:1;min-width:0}
+.msg{padding:10px 12px;border-radius:8px;background:var(--code);white-space:pre-line}
+.group{margin-top:12px} .group h3{font-size:13px;margin:0 0 6px;display:flex;gap:8px;align-items:center}
+.tag{font-size:11px;font-weight:600;padding:1px 8px;border-radius:99px}
+.k-금지·중지{background:var(--stop-soft);color:var(--stop)} .k-상의{background:var(--ask-soft);color:var(--ask)} .k-참고{background:var(--ref-soft);color:var(--ref)}
+.age{background:var(--age-soft);color:var(--age)}
+ul.sents{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+ul.sents li{padding:8px 10px;border-left:3px solid var(--line);background:var(--bg);border-radius:0 6px 6px 0}
+ul.sents li .src{font-size:12px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.disc{margin-top:14px;font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.stat{background:var(--bg);border-radius:8px;padding:8px 10px} .stat b{display:block;font-size:20px} .stat span{font-size:12px;color:var(--muted)}
+pre{margin:6px 0 0;padding:8px 10px;background:var(--code);border-radius:6px;overflow-x:auto;font:12px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;word-break:break-all}
+.step{padding:8px 0;border-top:1px solid var(--line)} .step:first-of-type{border-top:0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600;white-space:nowrap}
+tr.on td{background:var(--accent-soft)}
+td.n{font-family:ui-monospace,Consolas,monospace;white-space:nowrap}
+.g-hit{color:var(--ok);font-weight:600} .g-miss{color:var(--miss);font-weight:600}
+details summary{cursor:pointer;font-weight:600;font-size:14px}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}
+@keyframes s{to{transform:rotate(360deg)}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>약 설명서 상담</h1><div class="sub">라우터(3B LoRA) → 도구 → 문장 번호 고르기(3B LoRA DG) → 나이 규칙 → 원문 문장</div></div>
+    <span id="status" class="pill">모델 상태 확인 중…</span>
+  </header>
+
+  <section class="card" style="display:grid;gap:12px">
+    <textarea id="q" placeholder="예) 타이레놀 두 돌 지난 아이도 먹어도 되나요?"></textarea>
+    <div class="row">
+      <label><input type="checkbox" id="router" checked> 라우터 학습 어댑터</label>
+      <label><input type="checkbox" id="select" checked> 고르기 학습 어댑터(DG)</label>
+      <label><input type="checkbox" id="age" checked> 나이 규칙</label>
+      <span style="flex:1"></span>
+      <span id="timer" class="sub" hidden></span>
+      <button id="go" class="primary" disabled>물어보기</button>
+    </div>
+    <div class="examples">
+      <select id="filter" aria-label="예시 종류">
+        <option value="">평가 질문 전체</option><option value="direct">직접형</option><option value="indirect">간접형 전체</option>
+        <option value="age">간접: 나이</option><option value="lay">간접: 생활 표현</option><option value="dur">병용금기</option>
+      </select>
+      <select id="ex" aria-label="예시 질문"></select>
+      <button id="rand">무작위</button>
+    </div>
+    <div class="sub">평가 질문을 글자 그대로 물으면 정답과 비교한 점수와 정답 문장 표시가 함께 나옵니다. 로컬 llama.cpp(3B Q8)로 돌아 질문 하나에 수십 초 걸릴 수 있습니다.</div>
+  </section>
+
+  <section id="err" class="card msg" hidden></section>
+
+  <div id="out" hidden style="display:grid;gap:16px">
+    <section class="card">
+      <h2>답변</h2>
+      <div id="answer"></div>
+    </section>
+    <section class="card" id="goldCard" hidden>
+      <h2>정답과 비교 <span id="goldMeta" class="sub"></span></h2>
+      <div class="stats" id="goldStats"></div>
+    </section>
+    <section class="card">
+      <h2>단계별</h2>
+      <div class="stats" id="timing" style="margin-bottom:12px"></div>
+      <details open><summary>① 라우터 · 도구 호출</summary><div id="steps"></div></details>
+      <details style="margin-top:10px"><summary>② 고르기 모델 출력</summary><pre id="selRaw"></pre></details>
+      <details style="margin-top:10px" id="unitsBox"><summary>③ 받은 문장 전체 (<span id="unitN"></span>)</summary>
+        <div class="tbl"><table><thead><tr><th>번호</th><th>항목</th><th>문장</th><th>고름</th><th id="goldTh" hidden>정답</th></tr></thead><tbody id="units"></tbody></table></div>
+      </details>
+    </section>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let EX = [];
+
+async function poll(){
+  try{
+    const s = await (await fetch('/api/status')).json();
+    const p = $('status');
+    p.className = 'pill ' + (s.state === 'ready' ? 'ready' : s.state === 'error' ? 'error' : '');
+    p.textContent = s.state === 'ready' ? `준비됨 · ${s.base} + ${Object.values(s.adapters).join(', ')} (불러오기 ${s.load_sec}초)`
+      : s.state === 'error' ? '모델 오류: ' + s.error : '모델 서버 띄우는 중…';
+    $('go').disabled = s.state !== 'ready';
+    if (s.state === 'loading') setTimeout(poll, 3000);
+  }catch(e){ setTimeout(poll, 3000); }
+}
+
+async function loadExamples(){
+  EX = await (await fetch('/api/examples')).json();
+  fillExamples();
+}
+function fillExamples(){
+  const f = $('filter').value, sel = $('ex');
+  sel.textContent = '';
+  sel.append(el('option', null, '예시 질문 고르기'));
+  for (const q of EX.filter(q => !f || q.variant === f || q.type === f || q.category === f)){
+    const o = el('option', null, `[${q.qid} · ${q.type} · ${q.split}] ${q.question}`);
+    o.value = q.question; sel.append(o);
+  }
+}
+$('filter').onchange = fillExamples;
+$('ex').onchange = () => { if ($('ex').selectedIndex > 0) $('q').value = $('ex').value; };
+$('rand').onclick = () => { const n = $('ex').options.length - 1; if (n > 0){ $('ex').selectedIndex = 1 + Math.floor(Math.random()*n); $('q').value = $('ex').value; } };
+
+$('go').onclick = ask;
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) ask(); });
+
+async function ask(){
+  const question = $('q').value.trim();
+  if (question.length < 2 || $('go').disabled) return;
+  $('go').disabled = true; $('err').hidden = true;
+  const t0 = Date.now(), timer = $('timer'); timer.hidden = false;
+  const tick = setInterval(() => { timer.textContent = ''; timer.append(el('span','spin'), ` ${Math.round((Date.now()-t0)/1000)}초`); }, 500);
+  try{
+    const r = await fetch('/api/ask', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({question, router_lora:$('router').checked, select_lora:$('select').checked, age_rule:$('age').checked})});
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.detail || r.statusText);
+    render(d, (Date.now()-t0)/1000);
+  }catch(e){ $('err').textContent = '오류: ' + e.message; $('err').hidden = false; }
+  finally{ clearInterval(tick); timer.textContent = `${Math.round((Date.now()-t0)/1000)}초`; $('go').disabled = false; }
+}
+
+function stat(box, value, label){ const s = el('div','stat'); s.append(el('b', null, value), el('span', null, label)); box.append(s); }
+const pct = v => v == null ? '–' : (v*100).toFixed(0) + '%';
+
+function render(d, total){
+  $('out').hidden = false;
+  // 답변
+  const a = $('answer'); a.textContent = '';
+  if (d.answer.message) a.append(el('div','msg', d.answer.message));
+  for (const g of d.answer.groups){
+    const box = el('div','group'), h = el('h3');
+    h.append(el('span','tag k-'+g.kind, g.kind), el('span','sub', `${g.rows.length}문장`));
+    const ul = el('ul','sents');
+    for (const r of g.rows){
+      const li = el('li'), src = el('div','src');
+      src.append(el('span', null, `${r.item} · ${r.section}`));
+      if (r.by === 'age') src.append(el('span','tag age','나이 규칙이 더함'));
+      li.append(src, el('div', null, r.text)); ul.append(li);
+    }
+    box.append(h, ul); a.append(box);
+  }
+  a.append(el('div','disc', d.answer.disclaimer));
+
+  // 정답 비교
+  const gc = $('goldCard'); gc.hidden = !d.gold;
+  if (d.gold){
+    const g = d.gold, b = $('goldStats'); b.textContent = '';
+    $('goldMeta').textContent = `${g.qid} · ${g.variant} · ${g.type} · ${g.split} · 정답 제품 ${g.item_name || '–'}`;
+    stat(b, pct(g.recall), '핵심 문장 recall');
+    stat(b, pct(g.prohibit), '금지 문장 recall');
+    stat(b, pct(g.precision), 'precision');
+    stat(b, `${g.core_in_data}/${g.core_n}`, '받은 데이터에 있는 핵심 문장');
+    if (g.none_ok != null) stat(b, g.none_ok ? '맞음' : '틀림', "'없음'이 정답");
+  }
+
+  // 시간
+  const t = d.timing, tb = $('timing'); tb.textContent = '';
+  stat(tb, total.toFixed(0)+'초', '전체');
+  stat(tb, t.route_sec+'초', `라우터 ${t.route_calls}번 호출`);
+  stat(tb, t.select_sec+'초', `고르기 (입력 ${t.select_in_tok}토큰)`);
+  const set = d.settings;
+  stat(tb, [set.router_lora?'라우터 LoRA':'라우터 기본', set.select_lora?'DG':'고르기 기본', set.age_rule?'나이 규칙':'규칙 없음'].join(' · '), '설정');
+
+  // 라우터 단계
+  const st = $('steps'); st.textContent = '';
+  d.route.steps.forEach((s, i) => {
+    const box = el('div','step');
+    const call = s.calls[0];
+    box.append(el('div', null, `${i+1}단계: ` + (call ? `${call.name}(${JSON.stringify(call.arguments)})` : (s.bad_format ? '형식 오류' : '도구 없음 → 멈춤'))));
+    const res = call ? d.route.results[d.route.steps.slice(0, i).filter(x => x.calls.length).length] : null;
+    if (res) box.append(el('pre', null, JSON.stringify(res, null, 1)));
+    box.append(el('pre', null, '모델 출력: ' + s.text));
+    st.append(box);
+  });
+  st.append(el('div','sub', `멈춘 이유: ${d.route.stop}`));
+
+  $('selRaw').textContent = d.select.raw ? `${d.select.raw}\n\n→ 고른 번호 ${JSON.stringify(d.select.idx)}, 목록에 없는 번호 ${d.select.invalid}개${d.select.cut ? ', 문장 목록이 길어 잘림' : ''}` : '(문장이 없어 고르기 모델을 부르지 않음)';
+
+  // 문장 전체
+  const tbody = $('units'); tbody.textContent = '';
+  $('unitN').textContent = `${d.units.length}개, 고름 ${d.units.filter(u => u.by).length}개`;
+  $('goldTh').hidden = !d.gold;
+  for (const u of d.units){
+    const tr = el('tr', u.by ? 'on' : null);
+    tr.append(el('td','n','S'+u.n), el('td', null, `${u.section}`));
+    const td = el('td'); td.append(el('span','tag k-'+u.kind, u.kind), ' ', u.text); tr.append(td);
+    tr.append(el('td', null, u.by === 'model' ? '모델' : u.by === 'age' ? '나이 규칙' : ''));
+    if (d.gold){
+      const g = u.gold, picked = !!u.by;
+      const cell = el('td', g ? (picked ? 'g-hit' : g === 'core' ? 'g-miss' : null) : (picked ? 'g-miss' : null),
+        g ? (g === 'core' ? '핵심' : '관련') + (picked ? ' ✓' : (g === 'core' ? ' 놓침' : '')) : (picked ? '정답 아님' : ''));
+      tr.append(cell);
+    }
+    tbody.append(tr);
+  }
+  $('unitsBox').open = !!d.gold;
+}
+
+poll(); loadExamples();
+</script>
+</body>
+</html>

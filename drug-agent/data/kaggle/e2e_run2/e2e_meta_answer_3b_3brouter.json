@@ -1,0 +1,38 @@
+{
+  "stage": "answer",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "",
+  "tag": "3b",
+  "source": "3brouter",
+  "n": 530,
+  "load_sec": 62.6,
+  "modes": {
+    "A": {
+      "sec": 765.8,
+      "calls": 530,
+      "in_tok": 468235,
+      "out_tok": 27697
+    },
+    "B": {
+      "sec": 235.0,
+      "calls": 416,
+      "in_tok": 496583,
+      "out_tok": 4221
+    },
+    "C": {
+      "pass1": {
+        "sec": 424.7,
+        "calls": 416,
+        "in_tok": 495751,
+        "out_tok": 7525
+      },
+      "pass2": {
+        "sec": 76.1,
+        "calls": 310,
+        "in_tok": 150911,
+        "out_tok": 2569
+      },
+      "sec": 500.8
+    }
+  }
+}

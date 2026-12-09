@@ -1,0 +1,1513 @@
+{
+ "retriever": "twostage",
+ "split": "dev",
+ "n_questions": 101,
+ "n_chunks": 27891,
+ "summary": {
+  "strict@1": 0.485,
+  "strict@5": 0.95,
+  "strict@10": 0.99,
+  "lenient@1": 0.485,
+  "lenient@5": 0.95,
+  "item@1": 0.99,
+  "item@5": 0.99,
+  "MRR@10": 0.667
+ },
+ "by_section": {
+  "효능": {
+   "n": 15,
+   "strict@1": 0.533,
+   "strict@5": 1.0,
+   "strict@10": 1.0,
+   "lenient@1": 0.533,
+   "lenient@5": 1.0,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.722
+  },
+  "사용법": {
+   "n": 18,
+   "strict@1": 0.611,
+   "strict@5": 1.0,
+   "strict@10": 1.0,
+   "lenient@1": 0.611,
+   "lenient@5": 1.0,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.806
+  },
+  "경고": {
+   "n": 10,
+   "strict@1": 0.6,
+   "strict@5": 0.9,
+   "strict@10": 0.9,
+   "lenient@1": 0.6,
+   "lenient@5": 0.9,
+   "item@1": 0.9,
+   "item@5": 0.9,
+   "MRR@10": 0.733
+  },
+  "주의사항": {
+   "n": 23,
+   "strict@1": 0.435,
+   "strict@5": 1.0,
+   "strict@10": 1.0,
+   "lenient@1": 0.435,
+   "lenient@5": 1.0,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.62
+  },
+  "상호작용": {
+   "n": 15,
+   "strict@1": 0.4,
+   "strict@5": 1.0,
+   "strict@10": 1.0,
+   "lenient@1": 0.4,
+   "lenient@5": 1.0,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.582
+  },
+  "부작용": {
+   "n": 15,
+   "strict@1": 0.333,
+   "strict@5": 0.8,
+   "strict@10": 1.0,
+   "lenient@1": 0.333,
+   "lenient@5": 0.8,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.538
+  },
+  "보관법": {
+   "n": 5,
+   "strict@1": 0.6,
+   "strict@5": 0.8,
+   "strict@10": 1.0,
+   "lenient@1": 0.6,
+   "lenient@5": 0.8,
+   "item@1": 1.0,
+   "item@5": 1.0,
+   "MRR@10": 0.729
+  }
+ },
+ "build_sec": 6.9,
+ "ms_per_query": 5.8,
+ "rows": [
+  {
+   "qid": "q001",
+   "section": "효능",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "199802671:atpnQesitm",
+    "199802671:efcyQesitm",
+    "199802671:useMethodQesitm",
+    "199802671:intrcQesitm",
+    "199802671:seQesitm"
+   ]
+  },
+  {
+   "qid": "q002",
+   "section": "효능",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "201601858:atpnQesitm",
+    "201601858:seQesitm",
+    "201601858:intrcQesitm",
+    "201601858:efcyQesitm",
+    "201601858:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q003",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199600597:efcyQesitm",
+    "199600597:atpnQesitm",
+    "199600597:intrcQesitm",
+    "199600597:useMethodQesitm",
+    "199600597:seQesitm"
+   ]
+  },
+  {
+   "qid": "q008",
+   "section": "효능",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201502386:useMethodQesitm",
+    "201502386:atpnWarnQesitm",
+    "201502386:efcyQesitm",
+    "201502386:atpnQesitm",
+    "201502386:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q009",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200001102:efcyQesitm",
+    "200001102:intrcQesitm",
+    "200001102:atpnQesitm",
+    "200001102:atpnWarnQesitm",
+    "200001102:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q011",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202101212:efcyQesitm",
+    "202101212:seQesitm",
+    "202101212:atpnQesitm",
+    "202101212:useMethodQesitm",
+    "202101212:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q014",
+   "section": "효능",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "202200707:atpnWarnQesitm",
+    "202200707:intrcQesitm",
+    "202200707:atpnQesitm",
+    "202200707:efcyQesitm",
+    "202200707:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q016",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200803538:efcyQesitm",
+    "200803538:useMethodQesitm",
+    "200803538:atpnQesitm",
+    "200803538:seQesitm",
+    "200803538:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q018",
+   "section": "효능",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "201404408:atpnQesitm",
+    "201404408:efcyQesitm",
+    "201404408:useMethodQesitm",
+    "201404408:seQesitm",
+    "201404408:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q019",
+   "section": "효능",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "198700511:useMethodQesitm",
+    "198700511:efcyQesitm",
+    "198700511:atpnQesitm",
+    "198700511:seQesitm",
+    "198700511:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q020",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200606413:efcyQesitm",
+    "200606413:useMethodQesitm",
+    "200606413:atpnWarnQesitm",
+    "200606413:atpnQesitm",
+    "200606413:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q022",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199802670:efcyQesitm",
+    "199802670:useMethodQesitm",
+    "199802670:atpnQesitm",
+    "199802670:intrcQesitm",
+    "199802670:seQesitm"
+   ]
+  },
+  {
+   "qid": "q025",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201903580:efcyQesitm",
+    "201903580:useMethodQesitm",
+    "201903580:atpnQesitm",
+    "201903580:intrcQesitm",
+    "201903580:seQesitm"
+   ]
+  },
+  {
+   "qid": "q026",
+   "section": "효능",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202401045:useMethodQesitm",
+    "202401045:efcyQesitm",
+    "202401045:intrcQesitm",
+    "202401045:atpnQesitm",
+    "202401045:seQesitm"
+   ]
+  },
+  {
+   "qid": "q029",
+   "section": "효능",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200300598:efcyQesitm",
+    "200300598:atpnQesitm",
+    "200300598:useMethodQesitm",
+    "200300598:seQesitm",
+    "200300598:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q030",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202008115:useMethodQesitm",
+    "202008115:atpnQesitm",
+    "202008115:efcyQesitm",
+    "202008115:depositMethodQesitm",
+    "200600050:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q031",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "201602322:efcyQesitm",
+    "201602322:useMethodQesitm",
+    "201602322:atpnQesitm",
+    "201602322:seQesitm",
+    "201602322:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q034",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202005495:efcyQesitm",
+    "202005495:useMethodQesitm",
+    "202005495:atpnQesitm",
+    "202005495:intrcQesitm",
+    "202005495:seQesitm"
+   ]
+  },
+  {
+   "qid": "q036",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201105817:useMethodQesitm",
+    "201105817:efcyQesitm",
+    "201105817:atpnQesitm",
+    "201105817:seQesitm",
+    "201105817:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q039",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200809204:efcyQesitm",
+    "200809204:useMethodQesitm",
+    "200809204:atpnQesitm",
+    "200809204:intrcQesitm",
+    "200809204:seQesitm"
+   ]
+  },
+  {
+   "qid": "q040",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202400593:useMethodQesitm",
+    "202400593:seQesitm",
+    "202400593:efcyQesitm",
+    "202400593:atpnQesitm",
+    "202400593:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q043",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201600934:useMethodQesitm",
+    "201600934:efcyQesitm",
+    "201600934:atpnQesitm",
+    "201600934:seQesitm",
+    "201600934:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q046",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202300755:efcyQesitm",
+    "202300755:useMethodQesitm",
+    "202300755:atpnQesitm",
+    "202300755:intrcQesitm",
+    "202300755:seQesitm"
+   ]
+  },
+  {
+   "qid": "q047",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200308600:useMethodQesitm",
+    "200308600:efcyQesitm",
+    "200308600:atpnQesitm",
+    "200308600:seQesitm",
+    "200308600:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q048",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200202423:useMethodQesitm",
+    "200202423:intrcQesitm",
+    "200202423:seQesitm",
+    "200202423:atpnQesitm",
+    "200202423:efcyQesitm"
+   ]
+  },
+  {
+   "qid": "q050",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199303012:useMethodQesitm",
+    "199303012:efcyQesitm",
+    "199303012:atpnQesitm",
+    "199303012:depositMethodQesitm",
+    "202501091:efcyQesitm"
+   ]
+  },
+  {
+   "qid": "q051",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202105353:useMethodQesitm",
+    "202105353:atpnQesitm",
+    "202105353:intrcQesitm",
+    "202105353:seQesitm",
+    "202105353:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q052",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "201803236:efcyQesitm",
+    "201803236:useMethodQesitm",
+    "201803236:atpnQesitm",
+    "201803236:intrcQesitm",
+    "201803236:seQesitm"
+   ]
+  },
+  {
+   "qid": "q055",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202106673:efcyQesitm",
+    "202106673:useMethodQesitm",
+    "202106673:atpnQesitm",
+    "202106673:intrcQesitm",
+    "202106673:seQesitm"
+   ]
+  },
+  {
+   "qid": "q057",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202302341:useMethodQesitm",
+    "202302341:efcyQesitm",
+    "202302341:atpnQesitm",
+    "202302341:intrcQesitm",
+    "202302341:seQesitm"
+   ]
+  },
+  {
+   "qid": "q058",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202301097:useMethodQesitm",
+    "202301097:atpnWarnQesitm",
+    "202301097:efcyQesitm",
+    "202301097:atpnQesitm",
+    "202301097:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q062",
+   "section": "사용법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202004278:efcyQesitm",
+    "202004278:useMethodQesitm",
+    "202004278:atpnQesitm",
+    "202004278:seQesitm",
+    "202004278:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q063",
+   "section": "사용법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201309581:useMethodQesitm",
+    "201309581:efcyQesitm",
+    "201309581:atpnQesitm",
+    "201309581:intrcQesitm",
+    "201309581:seQesitm"
+   ]
+  },
+  {
+   "qid": "q066",
+   "section": "경고",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202103680:seQesitm",
+    "202103680:atpnWarnQesitm",
+    "202103680:atpnQesitm",
+    "202103680:efcyQesitm",
+    "202103680:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q069",
+   "section": "경고",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "200302005:efcyQesitm",
+    "200302005:useMethodQesitm",
+    "200302005:atpnWarnQesitm",
+    "200302005:atpnQesitm",
+    "200302005:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q072",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201404747:atpnWarnQesitm",
+    "201404747:seQesitm",
+    "201404747:efcyQesitm",
+    "201404747:useMethodQesitm",
+    "201404747:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q074",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202300393:atpnWarnQesitm",
+    "202300393:efcyQesitm",
+    "202300393:useMethodQesitm",
+    "202300393:atpnQesitm",
+    "202300393:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q076",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202302835:atpnWarnQesitm",
+    "202302835:intrcQesitm",
+    "202302835:atpnQesitm",
+    "202302835:efcyQesitm",
+    "202302835:seQesitm"
+   ]
+  },
+  {
+   "qid": "q078",
+   "section": "경고",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200607969:depositMethodQesitm",
+    "200607969:atpnWarnQesitm",
+    "200607969:useMethodQesitm",
+    "200607969:efcyQesitm",
+    "200607969:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q079",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201005606:atpnWarnQesitm",
+    "201005606:atpnQesitm",
+    "201005606:seQesitm",
+    "201005606:efcyQesitm",
+    "201005606:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q081",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200400135:atpnWarnQesitm",
+    "200400135:atpnQesitm",
+    "200400135:seQesitm",
+    "200400135:efcyQesitm",
+    "200400135:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q082",
+   "section": "경고",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199601484:atpnWarnQesitm",
+    "199601484:efcyQesitm",
+    "199601484:useMethodQesitm",
+    "199601484:atpnQesitm",
+    "199601484:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q084",
+   "section": "경고",
+   "rank_strict": null,
+   "rank_lenient": null,
+   "rank_item": 8,
+   "top": [
+    "200402947:useMethodQesitm",
+    "200402947:atpnQesitm",
+    "200402947:efcyQesitm",
+    "200402947:atpnWarnQesitm",
+    "200402947:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q086",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201908562:efcyQesitm",
+    "201908562:useMethodQesitm",
+    "201908562:atpnQesitm",
+    "201908562:intrcQesitm",
+    "201908562:seQesitm"
+   ]
+  },
+  {
+   "qid": "q088",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "199803081:efcyQesitm",
+    "199803081:useMethodQesitm",
+    "199803081:atpnQesitm",
+    "199803081:intrcQesitm",
+    "199803081:seQesitm"
+   ]
+  },
+  {
+   "qid": "q089",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201506633:efcyQesitm",
+    "201506633:useMethodQesitm",
+    "201506633:atpnQesitm",
+    "201506633:seQesitm",
+    "201506633:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q091",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202009139:atpnQesitm",
+    "202009139:efcyQesitm",
+    "202009139:useMethodQesitm",
+    "202009139:intrcQesitm",
+    "202009139:seQesitm"
+   ]
+  },
+  {
+   "qid": "q095",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200300752:atpnQesitm",
+    "200300752:efcyQesitm",
+    "200300752:useMethodQesitm",
+    "200300752:seQesitm",
+    "200300752:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q096",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200809293:atpnQesitm",
+    "200809293:efcyQesitm",
+    "200809293:useMethodQesitm",
+    "200809293:seQesitm",
+    "200809293:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q097",
+   "section": "주의사항",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "201900975:efcyQesitm",
+    "201900975:useMethodQesitm",
+    "201900975:atpnWarnQesitm",
+    "201900975:atpnQesitm",
+    "201900975:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q100",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201801393:atpnQesitm",
+    "201801393:useMethodQesitm",
+    "201801393:efcyQesitm",
+    "201801393:intrcQesitm",
+    "201801393:seQesitm"
+   ]
+  },
+  {
+   "qid": "q102",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201803248:atpnQesitm",
+    "201803248:efcyQesitm",
+    "201803248:useMethodQesitm",
+    "201803248:intrcQesitm",
+    "201803248:seQesitm"
+   ]
+  },
+  {
+   "qid": "q104",
+   "section": "주의사항",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "201403431:efcyQesitm",
+    "201403431:useMethodQesitm",
+    "201403431:atpnWarnQesitm",
+    "201403431:atpnQesitm",
+    "201403431:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q106",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "202301762:efcyQesitm",
+    "202301762:useMethodQesitm",
+    "202301762:atpnQesitm",
+    "202301762:intrcQesitm",
+    "202301762:seQesitm"
+   ]
+  },
+  {
+   "qid": "q110",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201801917:intrcQesitm",
+    "201801917:seQesitm",
+    "201801917:atpnQesitm",
+    "201801917:efcyQesitm",
+    "201801917:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q111",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200800170:atpnQesitm",
+    "200800170:useMethodQesitm",
+    "200800170:efcyQesitm",
+    "200800170:intrcQesitm",
+    "200800170:seQesitm"
+   ]
+  },
+  {
+   "qid": "q112",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202107875:atpnQesitm",
+    "202107875:intrcQesitm",
+    "202107875:efcyQesitm",
+    "202107875:useMethodQesitm",
+    "202107875:seQesitm"
+   ]
+  },
+  {
+   "qid": "q114",
+   "section": "주의사항",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "201902063:efcyQesitm",
+    "201902063:useMethodQesitm",
+    "201902063:atpnWarnQesitm",
+    "201902063:atpnQesitm",
+    "201902063:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q116",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202302990:atpnQesitm",
+    "202302990:seQesitm",
+    "202302990:atpnWarnQesitm",
+    "202302990:efcyQesitm",
+    "202302990:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q118",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202301270:atpnQesitm",
+    "202301270:efcyQesitm",
+    "202301270:useMethodQesitm",
+    "202301270:intrcQesitm",
+    "202301270:seQesitm"
+   ]
+  },
+  {
+   "qid": "q119",
+   "section": "주의사항",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200905943:useMethodQesitm",
+    "200905943:atpnQesitm",
+    "200905943:efcyQesitm",
+    "200905943:atpnWarnQesitm",
+    "200905943:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q122",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "197800212:efcyQesitm",
+    "197800212:useMethodQesitm",
+    "197800212:atpnQesitm",
+    "197800212:intrcQesitm",
+    "197800212:seQesitm"
+   ]
+  },
+  {
+   "qid": "q125",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201503959:useMethodQesitm",
+    "201503959:seQesitm",
+    "201503959:atpnQesitm",
+    "201503959:efcyQesitm",
+    "201503959:atpnWarnQesitm"
+   ]
+  },
+  {
+   "qid": "q126",
+   "section": "주의사항",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200401424:atpnQesitm",
+    "200401424:efcyQesitm",
+    "200401424:useMethodQesitm",
+    "200401424:seQesitm",
+    "200401424:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q127",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201802695:seQesitm",
+    "201802695:intrcQesitm",
+    "201802695:atpnQesitm",
+    "201802695:efcyQesitm",
+    "201802695:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q128",
+   "section": "주의사항",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "200201855:seQesitm",
+    "200201855:atpnWarnQesitm",
+    "200201855:atpnQesitm",
+    "200201855:efcyQesitm",
+    "200201855:useMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q132",
+   "section": "상호작용",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "202007434:efcyQesitm",
+    "202007434:useMethodQesitm",
+    "202007434:atpnQesitm",
+    "202007434:intrcQesitm",
+    "202007434:seQesitm"
+   ]
+  },
+  {
+   "qid": "q133",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199801877:intrcQesitm",
+    "199801877:atpnQesitm",
+    "199801877:efcyQesitm",
+    "199801877:useMethodQesitm",
+    "199801877:atpnWarnQesitm"
+   ]
+  },
+  {
+   "qid": "q134",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202003660:intrcQesitm",
+    "202003660:efcyQesitm",
+    "202003660:useMethodQesitm",
+    "202003660:atpnQesitm",
+    "202003660:seQesitm"
+   ]
+  },
+  {
+   "qid": "q135",
+   "section": "상호작용",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "202204621:efcyQesitm",
+    "202204621:useMethodQesitm",
+    "202204621:atpnQesitm",
+    "202204621:intrcQesitm",
+    "202204621:seQesitm"
+   ]
+  },
+  {
+   "qid": "q137",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199500466:intrcQesitm",
+    "199500466:atpnWarnQesitm",
+    "199500466:efcyQesitm",
+    "199500466:useMethodQesitm",
+    "199500466:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q138",
+   "section": "상호작용",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "199100996:efcyQesitm",
+    "199100996:useMethodQesitm",
+    "199100996:atpnQesitm",
+    "199100996:intrcQesitm",
+    "199100996:seQesitm"
+   ]
+  },
+  {
+   "qid": "q139",
+   "section": "상호작용",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200904082:useMethodQesitm",
+    "200904082:intrcQesitm",
+    "200904082:atpnQesitm",
+    "200904082:efcyQesitm",
+    "200904082:atpnWarnQesitm"
+   ]
+  },
+  {
+   "qid": "q143",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201804394:intrcQesitm",
+    "201804394:efcyQesitm",
+    "201804394:atpnQesitm",
+    "201804394:useMethodQesitm",
+    "201804394:seQesitm"
+   ]
+  },
+  {
+   "qid": "q145",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201205361:intrcQesitm",
+    "201205361:useMethodQesitm",
+    "201205361:efcyQesitm",
+    "201205361:atpnQesitm",
+    "201205361:seQesitm"
+   ]
+  },
+  {
+   "qid": "q146",
+   "section": "상호작용",
+   "rank_strict": 5,
+   "rank_lenient": 5,
+   "rank_item": 1,
+   "top": [
+    "200600194:useMethodQesitm",
+    "200600194:atpnQesitm",
+    "200600194:seQesitm",
+    "200600194:efcyQesitm",
+    "200600194:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q147",
+   "section": "상호작용",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200300623:useMethodQesitm",
+    "200300623:intrcQesitm",
+    "200300623:atpnQesitm",
+    "200300623:atpnWarnQesitm",
+    "200300623:efcyQesitm"
+   ]
+  },
+  {
+   "qid": "q150",
+   "section": "상호작용",
+   "rank_strict": 4,
+   "rank_lenient": 4,
+   "rank_item": 1,
+   "top": [
+    "200808862:efcyQesitm",
+    "200808862:useMethodQesitm",
+    "200808862:atpnQesitm",
+    "200808862:intrcQesitm",
+    "200808862:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q153",
+   "section": "상호작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201701906:intrcQesitm",
+    "201701906:atpnQesitm",
+    "201701906:efcyQesitm",
+    "201701906:useMethodQesitm",
+    "201701906:seQesitm"
+   ]
+  },
+  {
+   "qid": "q155",
+   "section": "상호작용",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201702434:useMethodQesitm",
+    "201702434:atpnQesitm",
+    "201702434:intrcQesitm",
+    "201702434:seQesitm",
+    "201702434:efcyQesitm"
+   ]
+  },
+  {
+   "qid": "q157",
+   "section": "상호작용",
+   "rank_strict": 5,
+   "rank_lenient": 5,
+   "rank_item": 1,
+   "top": [
+    "201902261:useMethodQesitm",
+    "201902261:efcyQesitm",
+    "201902261:atpnWarnQesitm",
+    "201902261:atpnQesitm",
+    "201902261:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q161",
+   "section": "부작용",
+   "rank_strict": 5,
+   "rank_lenient": 5,
+   "rank_item": 1,
+   "top": [
+    "199801495:efcyQesitm",
+    "199801495:useMethodQesitm",
+    "199801495:atpnQesitm",
+    "199801495:intrcQesitm",
+    "199801495:seQesitm"
+   ]
+  },
+  {
+   "qid": "q164",
+   "section": "부작용",
+   "rank_strict": 6,
+   "rank_lenient": 6,
+   "rank_item": 1,
+   "top": [
+    "201701158:atpnWarnQesitm",
+    "201701158:atpnQesitm",
+    "201701158:efcyQesitm",
+    "201701158:useMethodQesitm",
+    "201701158:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q166",
+   "section": "부작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202500641:seQesitm",
+    "202500641:efcyQesitm",
+    "202500641:useMethodQesitm",
+    "202500641:atpnQesitm",
+    "202500641:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q171",
+   "section": "부작용",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "200000801:useMethodQesitm",
+    "200000801:seQesitm",
+    "200000801:efcyQesitm",
+    "200000801:atpnQesitm",
+    "200000801:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q173",
+   "section": "부작용",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202002817:useMethodQesitm",
+    "202002817:seQesitm",
+    "202002817:atpnQesitm",
+    "202002817:efcyQesitm",
+    "202002817:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q174",
+   "section": "부작용",
+   "rank_strict": 6,
+   "rank_lenient": 6,
+   "rank_item": 1,
+   "top": [
+    "201907915:atpnWarnQesitm",
+    "201907915:atpnQesitm",
+    "201907915:efcyQesitm",
+    "201907915:useMethodQesitm",
+    "201907915:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q179",
+   "section": "부작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "201906127:seQesitm",
+    "201906127:atpnQesitm",
+    "201906127:efcyQesitm",
+    "201906127:useMethodQesitm",
+    "201906127:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q180",
+   "section": "부작용",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201907005:efcyQesitm",
+    "201907005:useMethodQesitm",
+    "201907005:seQesitm",
+    "201907005:atpnQesitm",
+    "201907005:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q181",
+   "section": "부작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "197900411:seQesitm",
+    "197900411:useMethodQesitm",
+    "197900411:atpnQesitm",
+    "197900411:efcyQesitm",
+    "197900411:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q183",
+   "section": "부작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "202003827:seQesitm",
+    "202003827:useMethodQesitm",
+    "202003827:efcyQesitm",
+    "202003827:atpnQesitm",
+    "202003827:depositMethodQesitm"
+   ]
+  },
+  {
+   "qid": "q184",
+   "section": "부작용",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "199802000:seQesitm",
+    "199802000:efcyQesitm",
+    "199802000:useMethodQesitm",
+    "199802000:atpnQesitm",
+    "199802000:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q186",
+   "section": "부작용",
+   "rank_strict": 6,
+   "rank_lenient": 6,
+   "rank_item": 1,
+   "top": [
+    "199806462:useMethodQesitm",
+    "199806462:atpnWarnQesitm",
+    "199806462:efcyQesitm",
+    "199806462:atpnQesitm",
+    "199806462:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q187",
+   "section": "부작용",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "201606463:intrcQesitm",
+    "201606463:seQesitm",
+    "201606463:efcyQesitm",
+    "201606463:atpnWarnQesitm",
+    "201606463:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q188",
+   "section": "부작용",
+   "rank_strict": 5,
+   "rank_lenient": 5,
+   "rank_item": 1,
+   "top": [
+    "202302436:efcyQesitm",
+    "202302436:useMethodQesitm",
+    "202302436:atpnQesitm",
+    "202302436:intrcQesitm",
+    "202302436:seQesitm"
+   ]
+  },
+  {
+   "qid": "q189",
+   "section": "부작용",
+   "rank_strict": 3,
+   "rank_lenient": 3,
+   "rank_item": 1,
+   "top": [
+    "201602738:useMethodQesitm",
+    "201602738:efcyQesitm",
+    "201602738:seQesitm",
+    "201602738:atpnQesitm",
+    "201602738:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q190",
+   "section": "보관법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200903668:depositMethodQesitm",
+    "200903668:efcyQesitm",
+    "200903668:useMethodQesitm",
+    "200903668:atpnWarnQesitm",
+    "200903668:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q192",
+   "section": "보관법",
+   "rank_strict": 2,
+   "rank_lenient": 2,
+   "rank_item": 1,
+   "top": [
+    "202007142:useMethodQesitm",
+    "202007142:depositMethodQesitm",
+    "202007142:efcyQesitm",
+    "202007142:atpnQesitm",
+    "202007142:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q193",
+   "section": "보관법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200904542:depositMethodQesitm",
+    "200904542:atpnWarnQesitm",
+    "200904542:efcyQesitm",
+    "200904542:useMethodQesitm",
+    "200904542:atpnQesitm"
+   ]
+  },
+  {
+   "qid": "q197",
+   "section": "보관법",
+   "rank_strict": 7,
+   "rank_lenient": 7,
+   "rank_item": 1,
+   "top": [
+    "201900290:efcyQesitm",
+    "201900290:useMethodQesitm",
+    "201900290:atpnWarnQesitm",
+    "201900290:atpnQesitm",
+    "201900290:intrcQesitm"
+   ]
+  },
+  {
+   "qid": "q198",
+   "section": "보관법",
+   "rank_strict": 1,
+   "rank_lenient": 1,
+   "rank_item": 1,
+   "top": [
+    "200906270:depositMethodQesitm",
+    "200906270:efcyQesitm",
+    "200906270:useMethodQesitm",
+    "200906270:atpnQesitm",
+    "200906270:seQesitm"
+   ]
+  }
+ ]
+}

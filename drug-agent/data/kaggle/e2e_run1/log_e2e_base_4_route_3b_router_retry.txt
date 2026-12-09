@@ -1,0 +1,636 @@
+INFO 12-08 12:49:51 [__init__.py:216] Automatically detected platform cuda.
+INFO 12-08 12:49:53 [utils.py:328] non-default args: {'dtype': 'half', 'seed': 0, 'max_model_len': 8192, 'gpu_memory_utilization': 0.8, 'max_num_seqs': 32, 'disable_log_stats': True, 'enforce_eager': True, 'disable_custom_all_reduce': True, 'enable_lora': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+INFO 12-08 12:50:11 [__init__.py:742] Resolved architecture: Qwen2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING 12-08 12:50:11 [__init__.py:2767] Casting torch.bfloat16 to torch.float16.
+INFO 12-08 12:50:11 [__init__.py:1815] Using max model len 8192
+INFO 12-08 12:50:14 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 12-08 12:50:14 [lora.py:92] `lora_extra_vocab_size` is deprecated and will be removed in v0.12.0. Additional vocabulary support for LoRA adapters is being phased out.
+INFO 12-08 12:50:14 [__init__.py:3400] Cudagraph is disabled under eager mode
+WARNING 12-08 12:50:15 [__init__.py:2974] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized
+INFO 12-08 12:50:26 [__init__.py:216] Automatically detected platform cuda.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:28 [core.py:654] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:28 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-3B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-3B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=True, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-3B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":null,"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":0,"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":0,"local_cache_dir":null}
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:50:32 [fa_utils.py:57] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability >= 8
+[W1208 12:50:33.217343599 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:33 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=6140)[0;0m WARNING 12-08 12:50:33 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:33 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-3B-Instruct...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:34 [gpu_model_runner.py:2370] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:34 [cuda.py:368] Using FlexAttention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:34 [weight_utils.py:348] Using model weights format ['*.safetensors']
+[1;36m(EngineCore_DP0 pid=6140)[0;0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m 
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:03<00:03,  3.86s/it]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m 
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.78s/it]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m 
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.94s/it]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m 
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:40 [default_loader.py:268] Loading weights took 5.90 seconds
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:40 [punica_selector.py:19] Using PunicaWrapperGPU.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:41 [gpu_model_runner.py:2392] Model loading took 5.8477 GiB and 6.461437 seconds
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:49 [gpu_worker.py:298] Available KV cache memory: 5.15 GiB
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:49 [kv_cache_utils.py:864] GPU KV cache size: 150,080 tokens
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:49 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 18.32x
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:49 [gpu_worker.py:391] Free memory on device (14.44/14.56 GiB) on startup. Desired GPU memory utilization is (0.8, 11.65 GiB). Actual usage is 5.85 GiB for weight, 0.64 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=5375515545` to fit into requested memory, or `--kv-cache-memory=8375976448` to fully utilize gpu memory. Current kv cache memory in use is 5532801945 bytes.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:50 [core.py:218] init engine (profile, create kv cache, warmup model) took 8.25 seconds
+[1;36m(EngineCore_DP0 pid=6140)[0;0m INFO 12-08 12:50:50 [__init__.py:3400] Cudagraph is disabled under eager mode
+INFO 12-08 12:50:51 [llm.py:295] Supported_tasks: ['generate']
+INFO 12-08 12:50:51 [__init__.py:36] No IOProcessor plugins requested by the model
+WARNING 12-08 12:50:52 [tokenizer.py:286] No tokenizer found in /kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1, using base model tokenizer instead. (Exception: Unrecognized model in /kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1. Should have a `model_type` key in its config.json, or contain one of the following strings in its name: aimv2, aimv2_vision_model, albert, align, altclip, apertus, arcee, aria, aria_text, audio-spectrogram-transformer, autoformer, aya_vision, bamba, bark, bart, beit, bert, bert-generation, big_bird, bigbird_pegasus, biogpt, bit, bitnet, blenderbot, blenderbot-small, blip, blip-2, blip_2_qformer, bloom, bridgetower, bros, camembert, canine, chameleon, chinese_clip, chinese_clip_vision_model, clap, clip, clip_text_model, clip_vision_model, clipseg, clvp, code_llama, codegen, cohere, cohere2, cohere2_vision, colpali, colqwen2, conditional_detr, convbert, convnext, convnextv2, cpmant, csm, ctrl, cvt, d_fine, dab-detr, dac, data2vec-audio, data2vec-text, data2vec-vision, dbrx, deberta, deberta-v2, decision_transformer, deepseek_v2, deepseek_v3, deepseek_vl, deepseek_vl_hybrid, deformable_detr, deit, depth_anything, depth_pro, deta, detr, dia, diffllama, dinat, dinov2, dinov2_with_registers, dinov3_convnext, dinov3_vit, distilbert, doge, donut-swin, dots1, dpr, dpt, efficientformer, efficientloftr, efficientnet, electra, emu3, encodec, encoder-decoder, eomt, ernie, ernie4_5, ernie4_5_moe, ernie_m, esm, evolla, exaone4, falcon, falcon_h1, falcon_mamba, fastspeech2_conformer, fastspeech2_conformer_with_hifigan, flaubert, flava, florence2, fnet, focalnet, fsmt, funnel, fuyu, gemma, gemma2, gemma3, gemma3_text, gemma3n, gemma3n_audio, gemma3n_text, gemma3n_vision, git, glm, glm4, glm4_moe, glm4v, glm4v_moe, glm4v_moe_text, glm4v_text, glpn, got_ocr2, gpt-sw3, gpt2, gpt_bigcode, gpt_neo, gpt_neox, gpt_neox_japanese, gpt_oss, gptj, gptsan-japanese, granite, granite_speech, granitemoe, granitemoehybrid, granitemoeshared, granitevision, graphormer, grounding-dino, groupvit, helium, hgnet_v2, hiera, hubert, hunyuan_v1_dense, hunyuan_v1_moe, ibert, idefics, idefics2, idefics3, idefics3_vision, ijepa, imagegpt, informer, instructblip, instructblipvideo, internvl, internvl_vision, jamba, janus, jetmoe, jukebox, kosmos-2, kosmos-2.5, kyutai_speech_to_text, layoutlm, layoutlmv2, layoutlmv3, led, levit, lfm2, lightglue, lilt, llama, llama4, llama4_text, llava, llava_next, llava_next_video, llava_onevision, longformer, longt5, luke, lxmert, m2m_100, mamba, mamba2, marian, markuplm, mask2former, maskformer, maskformer-swin, mbart, mctct, mega, megatron-bert, metaclip_2, mgp-str, mimi, minimax, mistral, mistral3, mixtral, mlcd, mllama, mm-grounding-dino, mobilebert, mobilenet_v1, mobilenet_v2, mobilevit, mobilevitv2, modernbert, modernbert-decoder, moonshine, moshi, mpnet, mpt, mra, mt5, musicgen, musicgen_melody, mvp, nat, nemotron, nezha, nllb-moe, nougat, nystromformer, olmo, olmo2, olmoe, omdet-turbo, oneformer, open-llama, openai-gpt, opt, ovis2, owlv2, owlvit, paligemma, patchtsmixer, patchtst, pegasus, pegasus_x, perceiver, perception_encoder, perception_lm, persimmon, phi, phi3, phi4_multimodal, phimoe, pix2struct, pixtral, plbart, poolformer, pop2piano, prompt_depth_anything, prophetnet, pvt, pvt_v2, qdqbert, qwen2, qwen2_5_omni, qwen2_5_vl, qwen2_5_vl_text, qwen2_audio, qwen2_audio_encoder, qwen2_moe, qwen2_vl, qwen2_vl_text, qwen3, qwen3_moe, rag, realm, recurrent_gemma, reformer, regnet, rembert, resnet, retribert, roberta, roberta-prelayernorm, roc_bert, roformer, rt_detr, rt_detr_resnet, rt_detr_v2, rwkv, sam, sam2, sam2_hiera_det_model, sam2_video, sam2_vision_model, sam_hq, sam_hq_vision_model, sam_vision_model, seamless_m4t, seamless_m4t_v2, seed_oss, segformer, seggpt, sew, sew-d, shieldgemma2, siglip, siglip2, siglip_vision_model, smollm3, smolvlm, smolvlm_vision, speech-encoder-decoder, speech_to_text, speech_to_text_2, speecht5, splinter, squeezebert, stablelm, starcoder2, superglue, superpoint, swiftformer, swin, swin2sr, swinv2, switch_transformers, t5, t5gemma, table-transformer, tapas, textnet, time_series_transformer, timesfm, timesformer, timm_backbone, timm_wrapper, trajectory_transformer, transfo-xl, trocr, tvlt, tvp, udop, umt5, unispeech, unispeech-sat, univnet, upernet, van, video_llava, videomae, vilt, vipllava, vision-encoder-decoder, vision-text-dual-encoder, visual_bert, vit, vit_hybrid, vit_mae, vit_msn, vitdet, vitmatte, vitpose, vitpose_backbone, vits, vivit, vjepa2, voxtral, voxtral_encoder, wav2vec2, wav2vec2-bert, wav2vec2-conformer, wavlm, whisper, xclip, xcodec, xglm, xlm, xlm-prophetnet, xlm-roberta, xlm-roberta-xl, xlnet, xlstm, xmod, yolos, yoso, zamba, zamba2, zoedepth, siglip_visual_tokenizer, aimv2_visual_tokenizer)
+INFO 12-08 12:50:52 [chat_utils.py:538] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+
+Adding requests:   0%|          | 0/530 [00:00<?, ?it/s]
+Adding requests:  50%|█████     | 266/530 [00:00<00:00, 2653.13it/s]
+Adding requests: 100%|██████████| 530/530 [00:00<00:00, 2836.47it/s]
+
+Processed prompts:   0%|          | 0/530 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][1;36m(EngineCore_DP0 pid=6140)[0;0m WARNING 12-08 12:51:02 [cudagraph_dispatcher.py:102] cudagraph dispatching keys are not initialized. No cudagraph will be used.
+
+Processed prompts:   0%|          | 1/530 [00:34<5:04:23, 34.53s/it, est. speed input: 17.52 toks/s, output: 0.14 toks/s]
+Processed prompts:   0%|          | 2/530 [00:34<2:06:28, 14.37s/it, est. speed input: 35.27 toks/s, output: 0.29 toks/s]
+Processed prompts:   1%|          | 5/530 [00:37<41:36,  4.76s/it, est. speed input: 80.98 toks/s, output: 1.22 toks/s]  
+Processed prompts:   2%|▏         | 11/530 [00:37<13:49,  1.60s/it, est. speed input: 176.50 toks/s, output: 5.19 toks/s]
+Processed prompts:   3%|▎         | 17/530 [00:38<07:13,  1.18it/s, est. speed input: 269.30 toks/s, output: 9.24 toks/s]
+Processed prompts:   4%|▍         | 20/530 [00:38<05:36,  1.52it/s, est. speed input: 313.32 toks/s, output: 11.30 toks/s]
+Processed prompts:   4%|▍         | 23/530 [00:39<04:23,  1.92it/s, est. speed input: 356.42 toks/s, output: 13.40 toks/s]
+Processed prompts:   5%|▌         | 28/530 [00:39<02:51,  2.93it/s, est. speed input: 430.51 toks/s, output: 16.51 toks/s]
+Processed prompts:   6%|▌         | 30/530 [00:39<02:33,  3.27it/s, est. speed input: 458.08 toks/s, output: 17.97 toks/s]
+Processed prompts:   7%|▋         | 35/530 [00:40<01:49,  4.53it/s, est. speed input: 528.98 toks/s, output: 20.88 toks/s]
+Processed prompts:   7%|▋         | 37/530 [00:40<02:04,  3.95it/s, est. speed input: 548.63 toks/s, output: 21.43 toks/s]
+Processed prompts:   7%|▋         | 39/530 [00:41<02:14,  3.64it/s, est. speed input: 568.64 toks/s, output: 21.97 toks/s]
+Processed prompts:   8%|▊         | 40/530 [00:43<03:24,  2.40it/s, est. speed input: 564.78 toks/s, output: 22.46 toks/s]
+Processed prompts:   8%|▊         | 44/530 [00:43<02:10,  3.72it/s, est. speed input: 617.21 toks/s, output: 24.69 toks/s]
+Processed prompts:   9%|▊         | 46/530 [00:43<02:10,  3.71it/s, est. speed input: 637.14 toks/s, output: 25.64 toks/s]
+Processed prompts:   9%|▉         | 50/530 [00:44<01:30,  5.28it/s, est. speed input: 688.06 toks/s, output: 27.97 toks/s]
+Processed prompts:  10%|█         | 54/530 [00:44<01:09,  6.86it/s, est. speed input: 738.76 toks/s, output: 30.25 toks/s]
+Processed prompts:  11%|█         | 56/530 [00:44<01:13,  6.43it/s, est. speed input: 759.37 toks/s, output: 31.37 toks/s]
+Processed prompts:  11%|█         | 58/530 [00:45<01:16,  6.16it/s, est. speed input: 780.07 toks/s, output: 32.44 toks/s]
+Processed prompts:  12%|█▏        | 61/530 [00:45<01:09,  6.73it/s, est. speed input: 813.84 toks/s, output: 34.05 toks/s]
+Processed prompts:  12%|█▏        | 64/530 [00:45<01:05,  7.13it/s, est. speed input: 846.69 toks/s, output: 35.13 toks/s]
+Processed prompts:  13%|█▎        | 68/530 [00:46<01:07,  6.80it/s, est. speed input: 887.15 toks/s, output: 36.58 toks/s]
+Processed prompts:  13%|█▎        | 70/530 [00:46<01:07,  6.81it/s, est. speed input: 907.61 toks/s, output: 37.15 toks/s]
+Processed prompts:  14%|█▎        | 72/530 [00:47<01:07,  6.83it/s, est. speed input: 927.59 toks/s, output: 38.17 toks/s]
+Processed prompts:  14%|█▍        | 75/530 [00:47<01:16,  5.92it/s, est. speed input: 953.29 toks/s, output: 38.43 toks/s]
+Processed prompts:  14%|█▍        | 76/530 [00:48<01:24,  5.38it/s, est. speed input: 960.00 toks/s, output: 38.76 toks/s]
+Processed prompts:  15%|█▍        | 77/530 [00:49<02:49,  2.67it/s, est. speed input: 946.15 toks/s, output: 38.25 toks/s]
+Processed prompts:  15%|█▍        | 78/530 [00:49<02:42,  2.79it/s, est. speed input: 952.66 toks/s, output: 38.53 toks/s]
+Processed prompts:  15%|█▌        | 80/530 [00:49<02:08,  3.51it/s, est. speed input: 971.04 toks/s, output: 39.38 toks/s]
+Processed prompts:  16%|█▌        | 84/530 [00:50<01:18,  5.66it/s, est. speed input: 1013.96 toks/s, output: 41.40 toks/s]
+Processed prompts:  16%|█▌        | 85/530 [00:50<01:27,  5.11it/s, est. speed input: 1019.85 toks/s, output: 41.74 toks/s]
+Processed prompts:  16%|█▋        | 87/530 [00:50<01:20,  5.48it/s, est. speed input: 1037.54 toks/s, output: 42.59 toks/s]
+Processed prompts:  17%|█▋        | 91/530 [00:51<01:04,  6.80it/s, est. speed input: 1076.11 toks/s, output: 44.36 toks/s]
+Processed prompts:  17%|█▋        | 92/530 [00:51<01:08,  6.38it/s, est. speed input: 1083.14 toks/s, output: 44.70 toks/s]
+Processed prompts:  18%|█▊        | 95/530 [00:51<01:03,  6.88it/s, est. speed input: 1110.08 toks/s, output: 45.96 toks/s]
+Processed prompts:  18%|█▊        | 97/530 [00:52<01:07,  6.38it/s, est. speed input: 1125.13 toks/s, output: 46.75 toks/s]
+Processed prompts:  19%|█▊        | 99/530 [00:52<01:06,  6.46it/s, est. speed input: 1141.56 toks/s, output: 47.53 toks/s]
+Processed prompts:  19%|█▉        | 101/530 [00:53<01:14,  5.76it/s, est. speed input: 1154.99 toks/s, output: 48.21 toks/s]
+Processed prompts:  19%|█▉        | 102/530 [00:53<01:27,  4.90it/s, est. speed input: 1158.45 toks/s, output: 48.36 toks/s]
+Processed prompts:  19%|█▉        | 103/530 [00:53<01:28,  4.84it/s, est. speed input: 1165.21 toks/s, output: 48.80 toks/s]
+Processed prompts:  20%|██        | 107/530 [00:54<01:12,  5.82it/s, est. speed input: 1197.86 toks/s, output: 50.43 toks/s]
+Processed prompts:  21%|██        | 109/530 [00:55<02:06,  3.32it/s, est. speed input: 1191.75 toks/s, output: 50.29 toks/s]
+Processed prompts:  21%|██        | 110/530 [00:55<02:06,  3.33it/s, est. speed input: 1196.20 toks/s, output: 50.49 toks/s]
+Processed prompts:  21%|██▏       | 113/530 [00:56<01:38,  4.24it/s, est. speed input: 1219.57 toks/s, output: 51.53 toks/s]
+Processed prompts:  22%|██▏       | 114/530 [00:56<01:36,  4.29it/s, est. speed input: 1225.65 toks/s, output: 51.87 toks/s]
+Processed prompts:  22%|██▏       | 118/530 [00:56<01:03,  6.52it/s, est. speed input: 1262.70 toks/s, output: 53.64 toks/s]
+Processed prompts:  23%|██▎       | 123/530 [00:57<00:51,  7.96it/s, est. speed input: 1305.08 toks/s, output: 55.56 toks/s]
+Processed prompts:  23%|██▎       | 124/530 [00:57<00:55,  7.36it/s, est. speed input: 1310.75 toks/s, output: 55.82 toks/s]
+Processed prompts:  24%|██▎       | 125/530 [00:57<01:17,  5.20it/s, est. speed input: 1309.24 toks/s, output: 55.80 toks/s]
+Processed prompts:  24%|██▍       | 127/530 [00:58<01:21,  4.95it/s, est. speed input: 1319.88 toks/s, output: 56.38 toks/s]
+Processed prompts:  25%|██▍       | 132/530 [00:58<00:52,  7.64it/s, est. speed input: 1364.58 toks/s, output: 58.52 toks/s]
+Processed prompts:  25%|██▌       | 134/530 [00:58<00:53,  7.45it/s, est. speed input: 1378.55 toks/s, output: 59.18 toks/s]
+Processed prompts:  26%|██▌       | 137/530 [00:59<00:51,  7.66it/s, est. speed input: 1400.64 toks/s, output: 59.74 toks/s]
+Processed prompts:  26%|██▌       | 138/530 [01:00<01:23,  4.71it/s, est. speed input: 1393.41 toks/s, output: 59.45 toks/s]
+Processed prompts:  27%|██▋       | 141/530 [01:00<01:10,  5.55it/s, est. speed input: 1414.98 toks/s, output: 60.13 toks/s]
+Processed prompts:  27%|██▋       | 143/530 [01:01<01:27,  4.41it/s, est. speed input: 1418.34 toks/s, output: 60.01 toks/s]
+Processed prompts:  27%|██▋       | 145/530 [01:01<01:45,  3.65it/s, est. speed input: 1419.48 toks/s, output: 59.71 toks/s]
+Processed prompts:  28%|██▊       | 146/530 [01:02<01:41,  3.78it/s, est. speed input: 1424.24 toks/s, output: 59.90 toks/s]
+Processed prompts:  28%|██▊       | 147/530 [01:02<01:44,  3.67it/s, est. speed input: 1427.00 toks/s, output: 60.01 toks/s]
+Processed prompts:  28%|██▊       | 149/530 [01:02<01:28,  4.32it/s, est. speed input: 1439.21 toks/s, output: 60.61 toks/s]
+Processed prompts:  28%|██▊       | 150/530 [01:03<01:39,  3.80it/s, est. speed input: 1440.08 toks/s, output: 60.73 toks/s]
+Processed prompts:  28%|██▊       | 151/530 [01:03<01:42,  3.68it/s, est. speed input: 1442.79 toks/s, output: 60.94 toks/s]
+Processed prompts:  29%|██▉       | 154/530 [01:03<01:15,  4.97it/s, est. speed input: 1462.63 toks/s, output: 62.00 toks/s]
+Processed prompts:  30%|███       | 159/530 [01:04<00:54,  6.80it/s, est. speed input: 1498.67 toks/s, output: 63.42 toks/s]
+Processed prompts:  30%|███       | 160/530 [01:04<01:02,  5.94it/s, est. speed input: 1501.05 toks/s, output: 63.56 toks/s]
+Processed prompts:  30%|███       | 161/530 [01:05<01:15,  4.88it/s, est. speed input: 1501.14 toks/s, output: 63.57 toks/s]
+Processed prompts:  31%|███       | 163/530 [01:05<01:09,  5.26it/s, est. speed input: 1512.28 toks/s, output: 64.09 toks/s]
+Processed prompts:  32%|███▏      | 168/530 [01:06<01:02,  5.80it/s, est. speed input: 1540.39 toks/s, output: 65.19 toks/s]
+Processed prompts:  32%|███▏      | 171/530 [01:06<00:56,  6.38it/s, est. speed input: 1559.11 toks/s, output: 66.14 toks/s]
+Processed prompts:  32%|███▏      | 172/530 [01:06<00:58,  6.07it/s, est. speed input: 1563.09 toks/s, output: 66.39 toks/s]
+Processed prompts:  33%|███▎      | 174/530 [01:07<00:57,  6.18it/s, est. speed input: 1574.04 toks/s, output: 67.01 toks/s]
+Processed prompts:  33%|███▎      | 175/530 [01:07<01:14,  4.79it/s, est. speed input: 1572.62 toks/s, output: 66.63 toks/s]
+Processed prompts:  33%|███▎      | 176/530 [01:07<01:14,  4.77it/s, est. speed input: 1576.61 toks/s, output: 66.85 toks/s]
+Processed prompts:  34%|███▎      | 178/530 [01:08<01:11,  4.92it/s, est. speed input: 1585.70 toks/s, output: 66.98 toks/s]
+Processed prompts:  34%|███▍      | 179/530 [01:08<01:53,  3.10it/s, est. speed input: 1575.98 toks/s, output: 66.56 toks/s]
+Processed prompts:  34%|███▍      | 181/530 [01:09<01:30,  3.85it/s, est. speed input: 1586.54 toks/s, output: 67.04 toks/s]
+Processed prompts:  35%|███▍      | 183/530 [01:09<01:22,  4.22it/s, est. speed input: 1595.32 toks/s, output: 67.39 toks/s]
+Processed prompts:  35%|███▍      | 184/530 [01:09<01:20,  4.29it/s, est. speed input: 1599.08 toks/s, output: 67.67 toks/s]
+Processed prompts:  35%|███▌      | 186/530 [01:10<01:14,  4.60it/s, est. speed input: 1607.76 toks/s, output: 68.15 toks/s]
+Processed prompts:  36%|███▌      | 189/530 [01:10<00:59,  5.70it/s, est. speed input: 1625.10 toks/s, output: 68.91 toks/s]
+Processed prompts:  36%|███▌      | 192/530 [01:11<01:00,  5.54it/s, est. speed input: 1637.68 toks/s, output: 69.47 toks/s]
+Processed prompts:  37%|███▋      | 194/530 [01:11<01:01,  5.45it/s, est. speed input: 1646.00 toks/s, output: 69.55 toks/s]
+Processed prompts:  37%|███▋      | 196/530 [01:11<01:01,  5.41it/s, est. speed input: 1654.06 toks/s, output: 69.63 toks/s]
+Processed prompts:  37%|███▋      | 198/530 [01:12<01:05,  5.08it/s, est. speed input: 1660.38 toks/s, output: 70.01 toks/s]
+Processed prompts:  38%|███▊      | 201/530 [01:12<00:59,  5.55it/s, est. speed input: 1674.89 toks/s, output: 70.69 toks/s]
+Processed prompts:  38%|███▊      | 204/530 [01:13<00:48,  6.70it/s, est. speed input: 1693.56 toks/s, output: 71.26 toks/s]
+Processed prompts:  39%|███▊      | 205/530 [01:13<01:16,  4.26it/s, est. speed input: 1684.61 toks/s, output: 70.93 toks/s]
+Processed prompts:  39%|███▉      | 209/530 [01:14<00:51,  6.19it/s, est. speed input: 1710.89 toks/s, output: 71.87 toks/s]
+Processed prompts:  40%|███▉      | 210/530 [01:14<00:57,  5.56it/s, est. speed input: 1712.20 toks/s, output: 71.96 toks/s]
+Processed prompts:  40%|████      | 212/530 [01:14<00:58,  5.47it/s, est. speed input: 1719.71 toks/s, output: 72.29 toks/s]
+Processed prompts:  40%|████      | 213/530 [01:15<01:23,  3.81it/s, est. speed input: 1712.77 toks/s, output: 72.06 toks/s]
+Processed prompts:  40%|████      | 214/530 [01:15<01:19,  3.95it/s, est. speed input: 1715.92 toks/s, output: 72.26 toks/s]
+Processed prompts:  41%|████      | 216/530 [01:16<01:20,  3.88it/s, est. speed input: 1719.68 toks/s, output: 72.14 toks/s]
+Processed prompts:  41%|████      | 217/530 [01:16<01:23,  3.74it/s, est. speed input: 1720.64 toks/s, output: 72.18 toks/s]
+Processed prompts:  41%|████      | 218/530 [01:16<01:19,  3.90it/s, est. speed input: 1723.64 toks/s, output: 72.30 toks/s]
+Processed prompts:  41%|████▏     | 219/530 [01:16<01:16,  4.07it/s, est. speed input: 1726.76 toks/s, output: 72.49 toks/s]
+Processed prompts:  42%|████▏     | 221/530 [01:17<01:03,  4.85it/s, est. speed input: 1735.81 toks/s, output: 72.94 toks/s]
+Processed prompts:  42%|████▏     | 222/530 [01:17<01:04,  4.78it/s, est. speed input: 1738.69 toks/s, output: 73.13 toks/s]
+Processed prompts:  43%|████▎     | 226/530 [01:17<00:39,  7.66it/s, est. speed input: 1763.90 toks/s, output: 74.34 toks/s]
+Processed prompts:  43%|████▎     | 227/530 [01:18<01:10,  4.27it/s, est. speed input: 1754.78 toks/s, output: 74.00 toks/s]
+Processed prompts:  43%|████▎     | 229/530 [01:18<01:06,  4.55it/s, est. speed input: 1761.80 toks/s, output: 74.07 toks/s]
+Processed prompts:  44%|████▍     | 233/530 [01:19<00:47,  6.30it/s, est. speed input: 1784.22 toks/s, output: 75.14 toks/s]
+Processed prompts:  44%|████▍     | 235/530 [01:19<00:49,  5.95it/s, est. speed input: 1790.74 toks/s, output: 75.50 toks/s]
+Processed prompts:  45%|████▍     | 236/530 [01:19<00:55,  5.28it/s, est. speed input: 1791.45 toks/s, output: 75.57 toks/s]
+Processed prompts:  45%|████▍     | 237/530 [01:20<01:12,  4.03it/s, est. speed input: 1787.52 toks/s, output: 75.43 toks/s]
+Processed prompts:  45%|████▌     | 240/530 [01:20<01:03,  4.60it/s, est. speed input: 1798.01 toks/s, output: 75.93 toks/s]
+Processed prompts:  46%|████▌     | 242/530 [01:21<00:57,  5.04it/s, est. speed input: 1806.25 toks/s, output: 76.36 toks/s]
+Processed prompts:  46%|████▌     | 243/530 [01:21<01:02,  4.59it/s, est. speed input: 1806.93 toks/s, output: 76.51 toks/s][1;36m(EngineCore_DP0 pid=6140)[0;0m CUDAGraph supports dynamic shapes by recording a new graph for each distinct input size. Recording too many CUDAGraphs may lead to extra overhead. We have observed 51 distinct sizes. Please consider the following options for better performance: a) padding inputs to a few fixed number of shapes; or b) set torch._inductor.config.triton.cudagraph_skip_dynamic_graphs=True. Set torch._inductor.config.triton.cudagraph_dynamic_shape_warn_limit=None to silence this warning.
+
+Processed prompts:  46%|████▋     | 246/530 [01:22<00:56,  5.07it/s, est. speed input: 1817.98 toks/s, output: 77.13 toks/s]
+Processed prompts:  47%|████▋     | 247/530 [01:22<01:00,  4.64it/s, est. speed input: 1818.70 toks/s, output: 77.16 toks/s]
+Processed prompts:  47%|████▋     | 248/530 [01:22<01:08,  4.12it/s, est. speed input: 1818.36 toks/s, output: 76.89 toks/s]
+Processed prompts:  47%|████▋     | 249/530 [01:23<01:29,  3.14it/s, est. speed input: 1812.73 toks/s, output: 76.72 toks/s]
+Processed prompts:  47%|████▋     | 250/530 [01:23<01:21,  3.42it/s, est. speed input: 1815.35 toks/s, output: 76.82 toks/s]
+Processed prompts:  47%|████▋     | 251/530 [01:23<01:16,  3.66it/s, est. speed input: 1817.89 toks/s, output: 76.96 toks/s]
+Processed prompts:  48%|████▊     | 255/530 [01:24<00:46,  5.97it/s, est. speed input: 1838.59 toks/s, output: 77.95 toks/s]
+Processed prompts:  48%|████▊     | 256/530 [01:24<00:52,  5.18it/s, est. speed input: 1838.93 toks/s, output: 78.03 toks/s]
+Processed prompts:  48%|████▊     | 257/530 [01:24<00:53,  5.07it/s, est. speed input: 1841.48 toks/s, output: 78.22 toks/s]
+Processed prompts:  49%|████▉     | 260/530 [01:24<00:43,  6.18it/s, est. speed input: 1855.09 toks/s, output: 78.85 toks/s]
+Processed prompts:  49%|████▉     | 262/530 [01:25<00:56,  4.70it/s, est. speed input: 1854.88 toks/s, output: 78.58 toks/s]
+Processed prompts:  50%|████▉     | 263/530 [01:25<01:00,  4.39it/s, est. speed input: 1855.46 toks/s, output: 78.65 toks/s]
+Processed prompts:  50%|█████     | 266/530 [01:26<00:51,  5.10it/s, est. speed input: 1866.46 toks/s, output: 79.18 toks/s]
+Processed prompts:  51%|█████     | 269/530 [01:27<00:58,  4.44it/s, est. speed input: 1869.90 toks/s, output: 79.44 toks/s]
+Processed prompts:  51%|█████     | 271/530 [01:27<00:53,  4.86it/s, est. speed input: 1877.31 toks/s, output: 79.86 toks/s]
+Processed prompts:  52%|█████▏    | 275/530 [01:27<00:37,  6.79it/s, est. speed input: 1898.90 toks/s, output: 80.83 toks/s]
+Processed prompts:  52%|█████▏    | 277/530 [01:28<00:40,  6.28it/s, est. speed input: 1903.97 toks/s, output: 81.07 toks/s]
+Processed prompts:  52%|█████▏    | 278/530 [01:28<00:42,  5.99it/s, est. speed input: 1906.30 toks/s, output: 81.16 toks/s]
+Processed prompts:  53%|█████▎    | 279/530 [01:28<00:43,  5.76it/s, est. speed input: 1908.64 toks/s, output: 81.29 toks/s]
+Processed prompts:  53%|█████▎    | 280/530 [01:28<00:52,  4.78it/s, est. speed input: 1907.86 toks/s, output: 81.02 toks/s]
+Processed prompts:  53%|█████▎    | 281/530 [01:29<01:20,  3.09it/s, est. speed input: 1899.06 toks/s, output: 80.70 toks/s]
+Processed prompts:  53%|█████▎    | 282/530 [01:30<01:19,  3.12it/s, est. speed input: 1899.21 toks/s, output: 80.72 toks/s]
+Processed prompts:  54%|█████▎    | 284/530 [01:30<01:06,  3.71it/s, est. speed input: 1904.56 toks/s, output: 80.77 toks/s]
+Processed prompts:  54%|█████▍    | 285/530 [01:30<01:12,  3.38it/s, est. speed input: 1903.10 toks/s, output: 80.72 toks/s]
+Processed prompts:  54%|█████▍    | 286/530 [01:31<01:07,  3.63it/s, est. speed input: 1905.36 toks/s, output: 80.85 toks/s]
+Processed prompts:  55%|█████▍    | 291/530 [01:31<00:42,  5.62it/s, est. speed input: 1925.95 toks/s, output: 81.84 toks/s]
+Processed prompts:  55%|█████▌    | 292/530 [01:32<00:57,  4.11it/s, est. speed input: 1919.91 toks/s, output: 81.64 toks/s]
+Processed prompts:  55%|█████▌    | 294/530 [01:32<00:50,  4.64it/s, est. speed input: 1926.65 toks/s, output: 82.04 toks/s]
+Processed prompts:  56%|█████▌    | 297/530 [01:32<00:41,  5.60it/s, est. speed input: 1938.75 toks/s, output: 82.64 toks/s]
+Processed prompts:  56%|█████▋    | 299/530 [01:33<00:39,  5.84it/s, est. speed input: 1945.58 toks/s, output: 82.99 toks/s]
+Processed prompts:  57%|█████▋    | 300/530 [01:33<00:46,  4.95it/s, est. speed input: 1944.51 toks/s, output: 82.94 toks/s]
+Processed prompts:  57%|█████▋    | 303/530 [01:34<00:41,  5.47it/s, est. speed input: 1954.21 toks/s, output: 83.35 toks/s]
+Processed prompts:  58%|█████▊    | 305/530 [01:34<00:39,  5.71it/s, est. speed input: 1960.56 toks/s, output: 83.69 toks/s]
+Processed prompts:  58%|█████▊    | 307/530 [01:34<00:47,  4.74it/s, est. speed input: 1961.05 toks/s, output: 83.88 toks/s]
+Processed prompts:  58%|█████▊    | 309/530 [01:35<00:42,  5.18it/s, est. speed input: 1967.60 toks/s, output: 84.23 toks/s]
+Processed prompts:  59%|█████▊    | 311/530 [01:35<00:39,  5.56it/s, est. speed input: 1974.15 toks/s, output: 84.55 toks/s]
+Processed prompts:  59%|█████▉    | 312/530 [01:35<00:40,  5.45it/s, est. speed input: 1976.36 toks/s, output: 84.72 toks/s]
+Processed prompts:  59%|█████▉    | 313/530 [01:36<00:49,  4.34it/s, est. speed input: 1973.99 toks/s, output: 84.61 toks/s]
+Processed prompts:  60%|█████▉    | 316/530 [01:36<00:38,  5.59it/s, est. speed input: 1985.48 toks/s, output: 84.66 toks/s]
+Processed prompts:  60%|█████▉    | 317/530 [01:37<00:58,  3.62it/s, est. speed input: 1976.99 toks/s, output: 84.30 toks/s]
+Processed prompts:  60%|██████    | 319/530 [01:37<00:49,  4.31it/s, est. speed input: 1983.44 toks/s, output: 84.59 toks/s]
+Processed prompts:  61%|██████    | 321/530 [01:37<00:45,  4.60it/s, est. speed input: 1988.20 toks/s, output: 84.80 toks/s]
+Processed prompts:  61%|██████    | 322/530 [01:38<00:50,  4.09it/s, est. speed input: 1987.01 toks/s, output: 84.82 toks/s]
+Processed prompts:  61%|██████    | 324/530 [01:38<00:46,  4.47it/s, est. speed input: 1992.00 toks/s, output: 85.14 toks/s]
+Processed prompts:  62%|██████▏   | 326/530 [01:39<00:43,  4.68it/s, est. speed input: 1996.39 toks/s, output: 85.32 toks/s]
+Processed prompts:  62%|██████▏   | 327/530 [01:39<00:46,  4.37it/s, est. speed input: 1996.70 toks/s, output: 85.33 toks/s]
+Processed prompts:  62%|██████▏   | 330/530 [01:39<00:36,  5.54it/s, est. speed input: 2007.50 toks/s, output: 85.79 toks/s]
+Processed prompts:  63%|██████▎   | 332/530 [01:40<00:35,  5.52it/s, est. speed input: 2012.31 toks/s, output: 86.11 toks/s]
+Processed prompts:  63%|██████▎   | 334/530 [01:40<00:36,  5.37it/s, est. speed input: 2016.52 toks/s, output: 86.07 toks/s]
+Processed prompts:  63%|██████▎   | 335/530 [01:40<00:39,  4.88it/s, est. speed input: 2016.67 toks/s, output: 86.10 toks/s]
+Processed prompts:  64%|██████▍   | 338/530 [01:41<00:39,  4.88it/s, est. speed input: 2022.25 toks/s, output: 86.35 toks/s]
+Processed prompts:  64%|██████▍   | 339/530 [01:41<00:47,  4.05it/s, est. speed input: 2019.28 toks/s, output: 86.26 toks/s]
+Processed prompts:  64%|██████▍   | 340/530 [01:42<00:45,  4.18it/s, est. speed input: 2021.02 toks/s, output: 86.37 toks/s]
+Processed prompts:  65%|██████▍   | 342/530 [01:42<00:38,  4.87it/s, est. speed input: 2027.08 toks/s, output: 86.66 toks/s]
+Processed prompts:  65%|██████▍   | 344/530 [01:43<00:48,  3.86it/s, est. speed input: 2024.46 toks/s, output: 86.55 toks/s]
+Processed prompts:  65%|██████▌   | 346/530 [01:43<00:43,  4.21it/s, est. speed input: 2028.54 toks/s, output: 86.77 toks/s]
+Processed prompts:  66%|██████▌   | 348/530 [01:43<00:38,  4.77it/s, est. speed input: 2034.50 toks/s, output: 86.86 toks/s]
+Processed prompts:  66%|██████▌   | 349/530 [01:43<00:37,  4.78it/s, est. speed input: 2036.26 toks/s, output: 86.96 toks/s]
+Processed prompts:  66%|██████▌   | 350/530 [01:44<00:37,  4.79it/s, est. speed input: 2038.12 toks/s, output: 87.07 toks/s]
+Processed prompts:  66%|██████▌   | 351/530 [01:44<00:37,  4.80it/s, est. speed input: 2039.81 toks/s, output: 86.94 toks/s]
+Processed prompts:  66%|██████▋   | 352/530 [01:44<00:36,  4.82it/s, est. speed input: 2041.63 toks/s, output: 86.82 toks/s]
+Processed prompts:  67%|██████▋   | 353/530 [01:44<00:40,  4.37it/s, est. speed input: 2041.76 toks/s, output: 86.85 toks/s]
+Processed prompts:  67%|██████▋   | 355/530 [01:45<00:34,  5.11it/s, est. speed input: 2047.33 toks/s, output: 87.09 toks/s]
+Processed prompts:  67%|██████▋   | 356/530 [01:45<00:34,  4.97it/s, est. speed input: 2048.82 toks/s, output: 87.18 toks/s]
+Processed prompts:  67%|██████▋   | 357/530 [01:45<00:41,  4.12it/s, est. speed input: 2047.50 toks/s, output: 87.14 toks/s]
+Processed prompts:  68%|██████▊   | 361/530 [01:46<00:31,  5.44it/s, est. speed input: 2059.40 toks/s, output: 87.51 toks/s]
+Processed prompts:  69%|██████▊   | 364/530 [01:46<00:26,  6.23it/s, est. speed input: 2069.39 toks/s, output: 88.07 toks/s]
+Processed prompts:  69%|██████▉   | 366/530 [01:46<00:25,  6.36it/s, est. speed input: 2075.07 toks/s, output: 88.37 toks/s]
+Processed prompts:  70%|██████▉   | 369/530 [01:47<00:24,  6.50it/s, est. speed input: 2083.50 toks/s, output: 88.82 toks/s]
+Processed prompts:  71%|███████   | 374/530 [01:47<00:20,  7.69it/s, est. speed input: 2101.81 toks/s, output: 89.66 toks/s]
+Processed prompts:  71%|███████   | 376/530 [01:48<00:20,  7.52it/s, est. speed input: 2107.30 toks/s, output: 89.88 toks/s]
+Processed prompts:  71%|███████   | 377/530 [01:48<00:30,  5.02it/s, est. speed input: 2100.47 toks/s, output: 89.62 toks/s]
+Processed prompts:  71%|███████▏  | 378/530 [01:49<00:33,  4.47it/s, est. speed input: 2099.19 toks/s, output: 89.60 toks/s]
+Processed prompts:  72%|███████▏  | 379/530 [01:49<00:45,  3.34it/s, est. speed input: 2092.53 toks/s, output: 89.36 toks/s]
+Processed prompts:  72%|███████▏  | 380/530 [01:50<00:44,  3.38it/s, est. speed input: 2092.61 toks/s, output: 89.40 toks/s]
+Processed prompts:  72%|███████▏  | 382/530 [01:50<00:35,  4.17it/s, est. speed input: 2098.05 toks/s, output: 89.69 toks/s]
+Processed prompts:  72%|███████▏  | 384/530 [01:50<00:33,  4.31it/s, est. speed input: 2100.68 toks/s, output: 89.84 toks/s]
+Processed prompts:  73%|███████▎  | 385/530 [01:51<00:37,  3.87it/s, est. speed input: 2099.16 toks/s, output: 89.78 toks/s]
+Processed prompts:  73%|███████▎  | 386/530 [01:51<00:35,  4.05it/s, est. speed input: 2100.66 toks/s, output: 89.85 toks/s]
+Processed prompts:  73%|███████▎  | 387/530 [01:51<00:33,  4.21it/s, est. speed input: 2102.10 toks/s, output: 89.94 toks/s]
+Processed prompts:  73%|███████▎  | 389/530 [01:52<00:32,  4.37it/s, est. speed input: 2104.75 toks/s, output: 90.09 toks/s]
+Processed prompts:  74%|███████▍  | 391/530 [01:52<00:34,  3.98it/s, est. speed input: 2104.58 toks/s, output: 90.08 toks/s]
+Processed prompts:  74%|███████▍  | 393/530 [01:52<00:29,  4.65it/s, est. speed input: 2109.71 toks/s, output: 90.31 toks/s]
+Processed prompts:  74%|███████▍  | 394/530 [01:53<00:29,  4.66it/s, est. speed input: 2111.06 toks/s, output: 90.42 toks/s]
+Processed prompts:  75%|███████▌  | 399/530 [01:53<00:20,  6.51it/s, est. speed input: 2127.40 toks/s, output: 91.20 toks/s]
+Processed prompts:  75%|███████▌  | 400/530 [01:53<00:20,  6.19it/s, est. speed input: 2128.87 toks/s, output: 91.30 toks/s]
+Processed prompts:  76%|███████▌  | 401/530 [01:54<00:34,  3.72it/s, est. speed input: 2119.45 toks/s, output: 90.95 toks/s]
+Processed prompts:  76%|███████▌  | 403/530 [01:55<00:32,  3.94it/s, est. speed input: 2121.77 toks/s, output: 91.17 toks/s]
+Processed prompts:  76%|███████▋  | 405/530 [01:55<00:27,  4.51it/s, est. speed input: 2126.69 toks/s, output: 91.55 toks/s]
+Processed prompts:  77%|███████▋  | 407/530 [01:55<00:26,  4.73it/s, est. speed input: 2130.24 toks/s, output: 91.85 toks/s]
+Processed prompts:  77%|███████▋  | 409/530 [01:56<00:25,  4.67it/s, est. speed input: 2132.63 toks/s, output: 92.08 toks/s]
+Processed prompts:  77%|███████▋  | 410/530 [01:57<00:38,  3.13it/s, est. speed input: 2123.24 toks/s, output: 91.75 toks/s]
+Processed prompts:  78%|███████▊  | 411/530 [01:57<00:44,  2.68it/s, est. speed input: 2117.84 toks/s, output: 91.58 toks/s]
+Processed prompts:  78%|███████▊  | 412/530 [01:57<00:39,  2.97it/s, est. speed input: 2119.22 toks/s, output: 91.70 toks/s]
+Processed prompts:  78%|███████▊  | 413/530 [01:58<00:40,  2.92it/s, est. speed input: 2117.87 toks/s, output: 91.73 toks/s]
+Processed prompts:  78%|███████▊  | 415/530 [01:58<00:30,  3.80it/s, est. speed input: 2122.79 toks/s, output: 92.09 toks/s]
+Processed prompts:  79%|███████▉  | 418/530 [01:59<00:26,  4.24it/s, est. speed input: 2127.18 toks/s, output: 92.46 toks/s]
+Processed prompts:  79%|███████▉  | 420/530 [01:59<00:24,  4.56it/s, est. speed input: 2130.91 toks/s, output: 92.78 toks/s]
+Processed prompts:  79%|███████▉  | 421/530 [01:59<00:23,  4.59it/s, est. speed input: 2132.21 toks/s, output: 92.87 toks/s]
+Processed prompts:  80%|███████▉  | 422/530 [01:59<00:23,  4.61it/s, est. speed input: 2133.52 toks/s, output: 93.01 toks/s]
+Processed prompts:  80%|████████  | 425/530 [02:00<00:16,  6.32it/s, est. speed input: 2143.87 toks/s, output: 93.65 toks/s]
+Processed prompts:  80%|████████  | 426/530 [02:00<00:17,  5.93it/s, est. speed input: 2145.09 toks/s, output: 93.77 toks/s]
+Processed prompts:  81%|████████  | 427/530 [02:00<00:18,  5.63it/s, est. speed input: 2146.34 toks/s, output: 93.89 toks/s]
+Processed prompts:  81%|████████  | 430/530 [02:00<00:15,  6.53it/s, est. speed input: 2154.72 toks/s, output: 94.43 toks/s]
+Processed prompts:  82%|████████▏ | 432/530 [02:01<00:19,  5.07it/s, est. speed input: 2154.23 toks/s, output: 94.55 toks/s]
+Processed prompts:  82%|████████▏ | 433/530 [02:02<00:23,  4.16it/s, est. speed input: 2151.49 toks/s, output: 94.48 toks/s]
+Processed prompts:  82%|████████▏ | 434/530 [02:02<00:25,  3.77it/s, est. speed input: 2150.05 toks/s, output: 94.48 toks/s]
+Processed prompts:  82%|████████▏ | 435/530 [02:02<00:24,  3.96it/s, est. speed input: 2151.28 toks/s, output: 94.57 toks/s]
+Processed prompts:  82%|████████▏ | 436/530 [02:02<00:22,  4.12it/s, est. speed input: 2152.55 toks/s, output: 94.67 toks/s]
+Processed prompts:  83%|████████▎ | 438/530 [02:03<00:18,  4.88it/s, est. speed input: 2157.14 toks/s, output: 94.99 toks/s]
+Processed prompts:  83%|████████▎ | 439/530 [02:03<00:20,  4.40it/s, est. speed input: 2156.77 toks/s, output: 95.05 toks/s]
+Processed prompts:  83%|████████▎ | 442/530 [02:04<00:30,  2.93it/s, est. speed input: 2147.56 toks/s, output: 94.79 toks/s]
+Processed prompts:  84%|████████▎ | 443/530 [02:04<00:27,  3.15it/s, est. speed input: 2148.79 toks/s, output: 94.91 toks/s]
+Processed prompts:  84%|████████▍ | 444/530 [02:05<00:32,  2.66it/s, est. speed input: 2143.45 toks/s, output: 94.74 toks/s]
+Processed prompts:  84%|████████▍ | 447/530 [02:06<00:22,  3.71it/s, est. speed input: 2150.09 toks/s, output: 95.18 toks/s]
+Processed prompts:  85%|████████▍ | 449/530 [02:06<00:20,  3.88it/s, est. speed input: 2151.83 toks/s, output: 95.35 toks/s]
+Processed prompts:  85%|████████▍ | 450/530 [02:06<00:20,  3.99it/s, est. speed input: 2152.91 toks/s, output: 95.46 toks/s]
+Processed prompts:  85%|████████▌ | 452/530 [02:07<00:17,  4.39it/s, est. speed input: 2156.29 toks/s, output: 95.70 toks/s]
+Processed prompts:  85%|████████▌ | 453/530 [02:07<00:17,  4.46it/s, est. speed input: 2157.54 toks/s, output: 95.80 toks/s]
+Processed prompts:  86%|████████▌ | 454/530 [02:07<00:19,  3.94it/s, est. speed input: 2156.25 toks/s, output: 95.80 toks/s]
+Processed prompts:  86%|████████▌ | 456/530 [02:08<00:18,  3.90it/s, est. speed input: 2156.97 toks/s, output: 95.96 toks/s]
+Processed prompts:  87%|████████▋ | 460/530 [02:08<00:11,  6.11it/s, est. speed input: 2170.54 toks/s, output: 96.77 toks/s]
+Processed prompts:  87%|████████▋ | 461/530 [02:08<00:11,  5.83it/s, est. speed input: 2171.66 toks/s, output: 96.89 toks/s]
+Processed prompts:  87%|████████▋ | 462/530 [02:09<00:16,  4.21it/s, est. speed input: 2167.46 toks/s, output: 96.77 toks/s]
+Processed prompts:  87%|████████▋ | 463/530 [02:09<00:17,  3.78it/s, est. speed input: 2166.01 toks/s, output: 96.79 toks/s]
+Processed prompts:  88%|████████▊ | 464/530 [02:09<00:18,  3.49it/s, est. speed input: 2164.62 toks/s, output: 96.76 toks/s]
+Processed prompts:  88%|████████▊ | 465/530 [02:10<00:18,  3.44it/s, est. speed input: 2164.24 toks/s, output: 96.81 toks/s]
+Processed prompts:  88%|████████▊ | 468/530 [02:10<00:11,  5.29it/s, est. speed input: 2173.56 toks/s, output: 97.36 toks/s]
+Processed prompts:  88%|████████▊ | 469/530 [02:10<00:11,  5.13it/s, est. speed input: 2174.60 toks/s, output: 97.50 toks/s]
+Processed prompts:  89%|████████▊ | 470/530 [02:10<00:11,  5.02it/s, est. speed input: 2175.64 toks/s, output: 97.59 toks/s]
+Processed prompts:  89%|████████▉ | 471/530 [02:11<00:11,  4.95it/s, est. speed input: 2176.79 toks/s, output: 97.71 toks/s]
+Processed prompts:  89%|████████▉ | 472/530 [02:11<00:11,  4.86it/s, est. speed input: 2177.86 toks/s, output: 97.82 toks/s]
+Processed prompts:  89%|████████▉ | 473/530 [02:11<00:14,  4.07it/s, est. speed input: 2176.64 toks/s, output: 97.84 toks/s]
+Processed prompts:  90%|████████▉ | 475/530 [02:12<00:12,  4.51it/s, est. speed input: 2179.47 toks/s, output: 97.63 toks/s]
+Processed prompts:  90%|████████▉ | 476/530 [02:12<00:11,  4.56it/s, est. speed input: 2180.53 toks/s, output: 97.51 toks/s]
+Processed prompts:  90%|█████████ | 477/530 [02:12<00:11,  4.59it/s, est. speed input: 2181.53 toks/s, output: 97.40 toks/s]
+Processed prompts:  90%|█████████ | 478/530 [02:12<00:11,  4.63it/s, est. speed input: 2182.59 toks/s, output: 97.46 toks/s]
+Processed prompts:  90%|█████████ | 479/530 [02:13<00:11,  4.62it/s, est. speed input: 2183.58 toks/s, output: 97.55 toks/s]
+Processed prompts:  91%|█████████ | 482/530 [02:13<00:08,  5.47it/s, est. speed input: 2189.54 toks/s, output: 97.33 toks/s]
+Processed prompts:  91%|█████████ | 483/530 [02:13<00:08,  5.25it/s, est. speed input: 2190.44 toks/s, output: 97.21 toks/s]
+Processed prompts:  91%|█████████▏| 484/530 [02:13<00:09,  5.06it/s, est. speed input: 2191.34 toks/s, output: 97.08 toks/s]
+Processed prompts:  92%|█████████▏| 485/530 [02:14<00:10,  4.44it/s, est. speed input: 2190.72 toks/s, output: 96.89 toks/s]
+Processed prompts:  92%|█████████▏| 486/530 [02:14<00:09,  4.44it/s, est. speed input: 2191.59 toks/s, output: 96.98 toks/s]
+Processed prompts:  92%|█████████▏| 489/530 [02:14<00:06,  6.14it/s, est. speed input: 2199.85 toks/s, output: 97.33 toks/s]
+Processed prompts:  93%|█████████▎| 491/530 [02:15<00:06,  5.70it/s, est. speed input: 2202.23 toks/s, output: 97.31 toks/s]
+Processed prompts:  93%|█████████▎| 493/530 [02:15<00:06,  5.87it/s, est. speed input: 2205.97 toks/s, output: 97.40 toks/s]
+Processed prompts:  94%|█████████▎| 496/530 [02:15<00:04,  6.97it/s, est. speed input: 2214.24 toks/s, output: 97.50 toks/s]
+Processed prompts:  94%|█████████▍| 497/530 [02:16<00:05,  6.35it/s, est. speed input: 2215.03 toks/s, output: 97.62 toks/s]
+Processed prompts:  94%|█████████▍| 499/530 [02:16<00:04,  6.35it/s, est. speed input: 2218.85 toks/s, output: 97.73 toks/s]
+Processed prompts:  95%|█████████▍| 501/530 [02:16<00:05,  5.75it/s, est. speed input: 2220.91 toks/s, output: 97.96 toks/s]
+Processed prompts:  95%|█████████▌| 505/530 [02:16<00:02,  9.00it/s, est. speed input: 2235.82 toks/s, output: 98.25 toks/s]
+Processed prompts:  96%|█████████▌| 509/530 [02:17<00:01, 12.20it/s, est. speed input: 2251.04 toks/s, output: 98.96 toks/s]
+Processed prompts:  97%|█████████▋| 512/530 [02:17<00:01, 13.78it/s, est. speed input: 2261.69 toks/s, output: 99.20 toks/s]
+Processed prompts:  97%|█████████▋| 516/530 [02:17<00:00, 16.75it/s, est. speed input: 2277.02 toks/s, output: 100.14 toks/s]
+Processed prompts:  98%|█████████▊| 518/530 [02:18<00:01,  8.28it/s, est. speed input: 2274.13 toks/s, output: 100.10 toks/s]
+Processed prompts:  98%|█████████▊| 520/530 [02:18<00:01,  8.15it/s, est. speed input: 2278.70 toks/s, output: 100.43 toks/s]
+Processed prompts:  98%|█████████▊| 522/530 [02:18<00:00,  9.28it/s, est. speed input: 2285.37 toks/s, output: 100.69 toks/s]
+Processed prompts:  99%|█████████▉| 524/530 [02:18<00:00,  8.98it/s, est. speed input: 2290.15 toks/s, output: 101.08 toks/s]
+Processed prompts:  99%|█████████▉| 526/530 [02:19<00:00,  7.16it/s, est. speed input: 2291.60 toks/s, output: 101.11 toks/s]
+Processed prompts:  99%|█████████▉| 527/530 [02:19<00:00,  7.32it/s, est. speed input: 2293.91 toks/s, output: 101.20 toks/s]
+Processed prompts: 100%|█████████▉| 528/530 [02:19<00:00,  7.54it/s, est. speed input: 2296.28 toks/s, output: 101.30 toks/s]
+Processed prompts: 100%|██████████| 530/530 [02:19<00:00,  7.54it/s, est. speed input: 2304.80 toks/s, output: 101.67 toks/s]
+Processed prompts: 100%|██████████| 530/530 [02:19<00:00,  3.80it/s, est. speed input: 2304.80 toks/s, output: 101.67 toks/s]
+
+Adding requests:   0%|          | 0/470 [00:00<?, ?it/s]
+Adding requests:  61%|██████    | 286/470 [00:00<00:00, 2856.77it/s]
+Adding requests: 100%|██████████| 470/470 [00:00<00:00, 2896.63it/s]
+
+Processed prompts:   0%|          | 0/470 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+Processed prompts:   0%|          | 1/470 [00:10<1:24:21, 10.79s/it, est. speed input: 67.37 toks/s, output: 0.28 toks/s]
+Processed prompts:   0%|          | 2/470 [00:11<37:05,  4.75s/it, est. speed input: 128.80 toks/s, output: 0.53 toks/s] 
+Processed prompts:   7%|▋         | 33/470 [00:14<02:04,  3.51it/s, est. speed input: 1618.80 toks/s, output: 6.67 toks/s]
+Processed prompts:   7%|▋         | 34/470 [00:15<02:09,  3.38it/s, est. speed input: 1609.40 toks/s, output: 6.63 toks/s]
+Processed prompts:  14%|█▍        | 65/470 [00:18<01:11,  5.66it/s, est. speed input: 2497.04 toks/s, output: 10.32 toks/s]
+Processed prompts:  14%|█▍        | 66/470 [00:19<01:13,  5.49it/s, est. speed input: 2486.90 toks/s, output: 10.28 toks/s]
+Processed prompts:  21%|██        | 97/470 [00:23<00:55,  6.68it/s, est. speed input: 3040.41 toks/s, output: 12.59 toks/s]
+Processed prompts:  21%|██        | 98/470 [00:23<00:59,  6.23it/s, est. speed input: 2997.02 toks/s, output: 12.41 toks/s]
+Processed prompts:  27%|██▋       | 129/470 [00:27<00:48,  7.04it/s, est. speed input: 3390.18 toks/s, output: 14.03 toks/s]
+Processed prompts:  28%|██▊       | 130/470 [00:28<00:56,  6.03it/s, est. speed input: 3281.05 toks/s, output: 13.57 toks/s]
+Processed prompts:  34%|███▍      | 161/470 [00:32<00:44,  6.90it/s, est. speed input: 3585.45 toks/s, output: 14.81 toks/s]
+Processed prompts:  34%|███▍      | 162/470 [00:32<00:46,  6.65it/s, est. speed input: 3565.82 toks/s, output: 14.73 toks/s]
+Processed prompts:  41%|████      | 193/470 [00:36<00:38,  7.27it/s, est. speed input: 3798.49 toks/s, output: 15.70 toks/s]
+Processed prompts:  41%|████▏     | 194/470 [00:37<00:40,  6.74it/s, est. speed input: 3755.81 toks/s, output: 15.53 toks/s]
+Processed prompts:  48%|████▊     | 225/470 [00:41<00:33,  7.33it/s, est. speed input: 3949.85 toks/s, output: 16.33 toks/s]
+Processed prompts:  48%|████▊     | 226/470 [00:41<00:35,  6.94it/s, est. speed input: 3921.83 toks/s, output: 16.21 toks/s]
+Processed prompts:  55%|█████▍    | 257/470 [00:45<00:28,  7.42it/s, est. speed input: 4077.65 toks/s, output: 16.87 toks/s]
+Processed prompts:  55%|█████▍    | 258/470 [00:46<00:30,  7.01it/s, est. speed input: 4051.35 toks/s, output: 16.76 toks/s]
+Processed prompts:  61%|██████▏   | 289/470 [00:50<00:24,  7.46it/s, est. speed input: 4188.62 toks/s, output: 17.31 toks/s]
+Processed prompts:  62%|██████▏   | 290/470 [00:50<00:25,  7.11it/s, est. speed input: 4167.18 toks/s, output: 17.23 toks/s]
+Processed prompts:  68%|██████▊   | 321/470 [00:54<00:19,  7.52it/s, est. speed input: 4282.31 toks/s, output: 17.71 toks/s]
+Processed prompts:  69%|██████▊   | 322/470 [00:54<00:20,  7.24it/s, est. speed input: 4267.42 toks/s, output: 17.64 toks/s]
+Processed prompts:  75%|███████▌  | 353/470 [01:00<00:19,  5.96it/s, est. speed input: 4206.93 toks/s, output: 17.40 toks/s]
+Processed prompts:  75%|███████▌  | 354/470 [01:01<00:20,  5.64it/s, est. speed input: 4178.88 toks/s, output: 17.28 toks/s][1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [dump_input.py:69] Dumping input data for V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-3B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-3B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=True, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-3B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":null,"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":0,"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":0,"local_cache_dir":null}, 
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [dump_input.py:76] Dumping scheduler output for model execution: SchedulerOutput(scheduled_new_reqs=[NewRequestData(req_id=915,prompt_token_ids_len=1030,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1686, 1687, 1706, 1764, 4908, 4909, 4910, 4911, 4912, 4913, 4914, 4915, 4916, 4917, 4918, 4919, 4920, 4921, 4922, 4923, 4924, 4925, 4926, 4927, 4928, 4929, 4930, 4931, 4932],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=916,prompt_token_ids_len=801,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1689, 1690, 1691, 1761, 4933, 4934, 4935, 4936, 4937, 4938, 4939, 4940, 4941, 4942, 4943],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=917,prompt_token_ids_len=829,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1692, 1693, 1708, 1765, 4944, 4945, 4946, 4947, 4948, 4949, 4950, 4951, 4952, 4953, 4954, 4955],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=918,prompt_token_ids_len=829,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1694, 1695, 1696, 1739, 4956, 4957, 4958, 4959, 4960, 4961, 4962, 4963, 4964, 4965, 4966, 4967],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=919,prompt_token_ids_len=815,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1697, 1698, 1699, 1762, 4968, 4969, 4970, 4971, 4972, 4973, 4974, 4975, 4976, 4977, 4978],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=920,prompt_token_ids_len=801,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1700, 1701, 1702, 1755, 4979, 4980, 4981, 4982, 4983, 4984, 4985, 4986, 4987, 4988, 4989],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=921,prompt_token_ids_len=761,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1703, 1704, 1716, 4990, 4991, 4992, 4993, 4994, 4995, 4996, 4997, 4998],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=922,prompt_token_ids_len=850,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1709, 1710, 1730, 4999, 5000, 5001, 5002, 5003, 5004, 5005, 5006, 5007, 5008, 5009, 5010, 5011, 5012, 5013],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=923,prompt_token_ids_len=792,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1712, 1713, 1722, 5014, 5015, 5016, 5017, 5018, 5019, 5020, 5021, 5022, 5023, 5024],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=924,prompt_token_ids_len=804,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1723, 1724, 1756, 5025, 5026, 5027, 5028, 5029, 5030, 5031, 5032, 5033, 5034, 5035, 5036],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=925,prompt_token_ids_len=830,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1725, 1726, 1747, 5037, 5038, 5039, 5040, 5041, 5042, 5043, 5044, 5045, 5046, 5047, 5048, 5049],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=926,prompt_token_ids_len=825,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1732, 1733, 1757, 5050, 5051, 5052, 5053, 5054, 5055, 5056, 5057, 5058, 5059, 5060, 5061, 5062],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=927,prompt_token_ids_len=833,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1734, 1735, 1736, 1784, 5063, 5064, 5065, 5066, 5067, 5068, 5069, 5070, 5071, 5072, 5073, 5074, 5075],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=928,prompt_token_ids_len=780,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1740, 1741, 1742, 1781, 5076, 5077, 5078, 5079, 5080, 5081, 5082, 5083, 5084],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=929,prompt_token_ids_len=839,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1743, 1744, 1745, 1799, 5085, 5086, 5087, 5088, 5089, 5090, 5091, 5092, 5093, 5094, 5095, 5096, 5097],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=930,prompt_token_ids_len=768,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1748, 1749, 1771, 5098, 5099, 5100, 5101, 5102, 5103, 5104, 5105, 5106],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=931,prompt_token_ids_len=867,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1750, 1751, 1752, 1800, 5107, 5108, 5109, 5110, 5111, 5112, 5113, 5114, 5115, 5116, 5117, 5118, 5119, 5120, 5121],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=932,prompt_token_ids_len=748,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1758, 1759, 1767, 5122, 5123, 5124, 5125, 5126, 5127, 5128, 5129],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=933,prompt_token_ids_len=836,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1768, 1769, 1770, 1838, 5130, 5131, 5132, 5133, 5134, 5135, 5136, 5137, 5138, 5139, 5140, 5141, 5142],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=934,prompt_token_ids_len=777,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1773, 1774, 1775, 5143, 5144, 5145, 5146, 5147, 5148, 5149, 5150, 5151, 5152],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=935,prompt_token_ids_len=831,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1776, 1777, 1801, 5153, 5154, 5155, 5156, 5157, 5158, 5159, 5160, 5161, 5162, 5163, 5164, 5165],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=936,prompt_token_ids_len=817,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1785, 1786, 1787, 1867, 5166, 5167, 5168, 5169, 5170, 5171, 5172, 5173, 5174, 5175, 5176, 5177],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=937,prompt_token_ids_len=806,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1788, 1789, 1803, 5178, 5179, 5180, 5181, 5182, 5183, 5184, 5185, 5186, 5187, 5188, 5189],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=938,prompt_token_ids_len=826,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1790, 1791, 1792, 1863, 5190, 5191, 5192, 5193, 5194, 5195, 5196, 5197, 5198, 5199, 5200, 5201],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=939,prompt_token_ids_len=787,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1793, 1794, 1795, 1868, 5202, 5203, 5204, 5205, 5206, 5207, 5208, 5209, 5210, 5211],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=940,prompt_token_ids_len=835,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1796, 1797, 1809, 5212, 5213, 5214, 5215, 5216, 5217, 5218, 5219, 5220, 5221, 5222, 5223, 5224, 5225],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=941,prompt_token_ids_len=798,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1804, 1805, 1806, 1856, 5226, 5227, 5228, 5229, 5230, 5231, 5232, 5233, 5234, 5235],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=942,prompt_token_ids_len=851,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1807, 1808, 1810, 5236, 5237, 5238, 5239, 5240, 5241, 5242, 5243, 5244, 5245, 5246, 5247, 5248, 5249, 5250],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=943,prompt_token_ids_len=841,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1811, 1812, 1832, 5251, 5252, 5253, 5254, 5255, 5256, 5257, 5258, 5259, 5260, 5261, 5262, 5263, 5264],),num_computed_tokens=624,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=944,prompt_token_ids_len=821,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1817, 1818, 1819, 1890, 5265, 5266, 5267, 5268, 5269, 5270, 5271, 5272, 5273, 5274, 5275, 5276],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None)), NewRequestData(req_id=945,prompt_token_ids_len=784,mm_kwargs=[],mm_hashes=[],mm_positions=[],sampling_params=SamplingParams(n=1, presence_penalty=0.0, frequency_penalty=0.0, repetition_penalty=1.0, temperature=0.0, top_p=1.0, top_k=0, min_p=0.0, seed=None, stop=[], stop_token_ids=[151643], bad_words=[], include_stop_str_in_output=False, ignore_eos=False, max_tokens=256, min_tokens=0, logprobs=None, prompt_logprobs=None, skip_special_tokens=True, spaces_between_special_tokens=True, truncate_prompt_tokens=None, guided_decoding=None, extra_args=None),block_ids=([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 1820, 1821, 1833, 1901, 5277, 5278, 5279, 5280, 5281, 5282, 5283, 5284, 5285],),num_computed_tokens=640,lora_request=LoRARequest(lora_name='adapter', lora_int_id=1, lora_path='/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/models/router_lora_v1', lora_local_path=None, long_lora_max_len=None, base_model_name=None, tensorizer_config_dict=None))], scheduled_cached_reqs=CachedRequestData(req_ids=['914'], resumed_from_preemption=[false], new_token_ids=[], new_block_ids=[null], num_computed_tokens=[803]), num_scheduled_tokens={915: 390, 938: 186, 926: 201, 931: 227, 945: 144, 932: 124, 916: 161, 935: 207, 934: 153, 925: 206, 940: 211, 943: 217, 937: 182, 936: 177, 929: 199, 921: 137, 930: 144, 941: 158, 917: 189, 922: 226, 918: 189, 919: 175, 928: 140, 939: 147, 924: 180, 933: 196, 942: 227, 914: 1, 920: 161, 944: 181, 927: 193, 923: 168}, total_num_scheduled_tokens=5797, scheduled_spec_decode_tokens={}, scheduled_encoder_inputs={}, num_common_prefix_blocks=[36], finished_req_ids=['885', '911', '913', '908', '886', '895', '909', '897', '900', '892', '894', '907', '905', '890', '896', '901', '887', '902', '891', '889', '899', '884', '906', '910', '893', '883', '888', '904', '898', '912', '903'], free_encoder_mm_hashes=[], structured_output_request_ids={}, grammar_bitmask=null, kv_connector_metadata=null)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720] EngineCore encountered a fatal error.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720] Traceback (most recent call last):
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 711, in run_engine_core
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     engine_core.run_busy_loop()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 738, in run_busy_loop
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     self._process_engine_step()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 764, in _process_engine_step
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     outputs, model_executed = self.step_fn()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                               ~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 292, in step
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     model_output = self.execute_model_with_error_logging(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         self.model_executor.execute_model,  # type: ignore
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 278, in execute_model_with_error_logging
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     raise err
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 269, in execute_model_with_error_logging
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return model_fn(scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/executor/abstract.py", line 93, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     output = self.collective_rpc("execute_model",
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                                  args=(scheduler_output, ))
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/executor/uniproc_executor.py", line 58, in collective_rpc
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     answer = run_method(self.driver_worker, method, args, kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/utils/__init__.py", line 3060, in run_method
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_worker.py", line 436, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     output = self.model_runner.execute_model(scheduler_output,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                                              intermediate_tensors)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 2026, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     max_query_len) = self._prepare_inputs(scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 1084, in _prepare_inputs
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     attn_metadata_i = builder.build(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         common_prefix_len=common_prefix_len,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         common_attn_metadata=common_attn_metadata,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         **extra_attn_metadata_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 578, in build
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     out = FlexAttentionMetadata(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         causal=common_attn_metadata.causal,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ...<21 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         kv_block_size=self.kv_block_size,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "<string>", line 32, in __init__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 511, in __post_init__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     self.block_mask = self.build_block_mask()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                       ~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 481, in build_block_mask
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return create_block_mask_compiled(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         mask_mod,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ...<5 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         BLOCK_SIZE=(self.q_block_size, self.kv_block_size),
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py", line 736, in compile_wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return fn(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/nn/attention/flex_attention.py", line 832, in create_block_mask
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     def create_block_mask(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py", line 929, in _fn
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return fn(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/aot_autograd.py", line 1241, in forward
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return compiled_fn(full_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 384, in runtime_wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     all_outs = call_func_at_runtime_with_args(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         compiled_fn, args, disable_amp=disable_amp, steal_args=True
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/utils.py", line 126, in call_func_at_runtime_with_args
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     out = normalize_as_list(f(args))
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                             ~^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 750, in inner_fn
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     outs = compiled_fn(args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 556, in wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return compiled_fn(runtime_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/output_code.py", line 584, in __call__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return self.current_callable(inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/compile_fx.py", line 1655, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return compiled_fn(new_inputs)  # type: ignore[arg-type]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 403, in deferred_cudagraphify
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     fn, out = cudagraphify(model, inputs, new_static_input_idxs, *args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 462, in cudagraphify
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return manager.add_function(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]            ~~~~~~~~~~~~~~~~~~~~^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         model,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         ^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ...<7 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         compile_id,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]         ^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     ^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2316, in add_function
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return fn, fn(inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]                ~~^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2012, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     out = self._run(new_inputs, function_id)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2116, in _run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return self.run_eager(new_inputs, function_id)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2277, in run_eager
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     return node.run(new_inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]            ~~~~~~~~^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 685, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     out = self.wrapped_function.model(new_inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]   File "/tmp/torchinductor_root/ir/ciryrfz4r3mtrey7nut43vp5376pwbjo2wtrgfwru62lzw4mkjxp.py", line 488, in call
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720]     buf0 = empty_strided_cuda((1, 1, 128*((127 + s12) // 128), 150144), (19218432*((127 + s12) // 128), 19218432*((127 + s12) // 128), 150144, 1), torch.bool)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m ERROR 12-08 12:54:16 [core.py:720] torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 844.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 672.81 MiB is free. Including non-PyTorch memory, this process has 13.90 GiB memory in use. Of the allocated memory 12.95 GiB is allocated by PyTorch, with 1.91 GiB allocated in private pools (e.g., CUDA Graphs), and 750.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m Process EngineCore_DP0:
+[1;36m(EngineCore_DP0 pid=6140)[0;0m Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/kaggle/e2e_gen.py", line 161, in <module>
+    main()
+    ~~~~^^
+  File "/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/kaggle/e2e_gen.py", line 91, in main
+    states = agent.run([q["question"] for q in qs], chat_fn)
+  File "/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/src/agent.py", line 109, in run
+    for s, text in zip(active, chat_fn([s["messages"] for s in active])):
+                               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/kaggle/e2e_gen.py", line 84, in chat_fn
+    outs, sec, tin, tout = chat(convs, params, tools=TOOLS)
+                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/kaggle/input/datasets/yoodeoksu/python-code/drug-agent/kaggle/e2e_gen.py", line 74, in chat
+    outs = llm.chat(convs, params, use_tqdm=True, lora_request=lora, **kw)
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/llm.py", line 885, in chat
+    return self.generate(
+           ~~~~~~~~~~~~~^
+        prompts,
+        ^^^^^^^^
+    ...<2 lines>...
+        lora_request=lora_request,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/llm.py", line 396, in generate
+    outputs = self._run_engine(use_tqdm=use_tqdm)
+  File "/usr/local/lib/python3.13/dist-packages/vllm/entrypoints/llm.py", line 1550, in _run_engine
+    step_outputs = self.llm_engine.step()
+  File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/llm_engine.py", line 248, in step
+    outputs = self.engine_core.get_output()
+  File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core_client.py", line 670, in get_output
+    raise self._format_exception(outputs) from None
+vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause.
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     self.run()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/lib/python3.13/multiprocessing/process.py", line 108, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     self._target(*self._args, **self._kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 722, in run_engine_core
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     raise e
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 711, in run_engine_core
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     engine_core.run_busy_loop()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 738, in run_busy_loop
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     self._process_engine_step()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 764, in _process_engine_step
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     outputs, model_executed = self.step_fn()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                               ~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 292, in step
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     model_output = self.execute_model_with_error_logging(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         self.model_executor.execute_model,  # type: ignore
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 278, in execute_model_with_error_logging
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     raise err
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 269, in execute_model_with_error_logging
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return model_fn(scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/executor/abstract.py", line 93, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     output = self.collective_rpc("execute_model",
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                                  args=(scheduler_output, ))
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/executor/uniproc_executor.py", line 58, in collective_rpc
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     answer = run_method(self.driver_worker, method, args, kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/utils/__init__.py", line 3060, in run_method
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_worker.py", line 436, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     output = self.model_runner.execute_model(scheduler_output,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                                              intermediate_tensors)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return func(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 2026, in execute_model
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     max_query_len) = self._prepare_inputs(scheduler_output)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                      ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 1084, in _prepare_inputs
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     attn_metadata_i = builder.build(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         common_prefix_len=common_prefix_len,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         common_attn_metadata=common_attn_metadata,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         **extra_attn_metadata_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 578, in build
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     out = FlexAttentionMetadata(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         causal=common_attn_metadata.causal,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ...<21 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         kv_block_size=self.kv_block_size,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "<string>", line 32, in __init__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 511, in __post_init__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     self.block_mask = self.build_block_mask()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                       ~~~~~~~~~~~~~~~~~~~~~^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/attention/backends/flex_attention.py", line 481, in build_block_mask
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return create_block_mask_compiled(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         mask_mod,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ...<5 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         BLOCK_SIZE=(self.q_block_size, self.kv_block_size),
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py", line 736, in compile_wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return fn(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/nn/attention/flex_attention.py", line 832, in create_block_mask
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     def create_block_mask(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_dynamo/eval_frame.py", line 929, in _fn
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return fn(*args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/aot_autograd.py", line 1241, in forward
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return compiled_fn(full_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 384, in runtime_wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     all_outs = call_func_at_runtime_with_args(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         compiled_fn, args, disable_amp=disable_amp, steal_args=True
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/utils.py", line 126, in call_func_at_runtime_with_args
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     out = normalize_as_list(f(args))
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                             ~^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 750, in inner_fn
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     outs = compiled_fn(args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py", line 556, in wrapper
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return compiled_fn(runtime_args)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/output_code.py", line 584, in __call__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return self.current_callable(inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/compile_fx.py", line 1655, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return compiled_fn(new_inputs)  # type: ignore[arg-type]
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 403, in deferred_cudagraphify
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     fn, out = cudagraphify(model, inputs, new_static_input_idxs, *args, **kwargs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 462, in cudagraphify
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return manager.add_function(
+[1;36m(EngineCore_DP0 pid=6140)[0;0m            ~~~~~~~~~~~~~~~~~~~~^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         model,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         ^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ...<7 lines>...
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         compile_id,
+[1;36m(EngineCore_DP0 pid=6140)[0;0m         ^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     )
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     ^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2316, in add_function
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return fn, fn(inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m                ~~^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2012, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     out = self._run(new_inputs, function_id)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2116, in _run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return self.run_eager(new_inputs, function_id)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 2277, in run_eager
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return node.run(new_inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m            ~~~~~~~~^^^^^^^^^^^^
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_inductor/cudagraph_trees.py", line 685, in run
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     out = self.wrapped_function.model(new_inputs)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/tmp/torchinductor_root/ir/ciryrfz4r3mtrey7nut43vp5376pwbjo2wtrgfwru62lzw4mkjxp.py", line 488, in call
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     buf0 = empty_strided_cuda((1, 1, 128*((127 + s12) // 128), 150144), (19218432*((127 + s12) // 128), 19218432*((127 + s12) // 128), 150144, 1), torch.bool)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 844.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 672.81 MiB is free. Including non-PyTorch memory, this process has 13.90 GiB memory in use. Of the allocated memory 12.95 GiB is allocated by PyTorch, with 1.91 GiB allocated in private pools (e.g., CUDA Graphs), and 750.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[1;36m(EngineCore_DP0 pid=6140)[0;0m Exception ignored in atexit callback <bound method finalize._exitfunc of <class 'weakref.finalize'>>:
+[1;36m(EngineCore_DP0 pid=6140)[0;0m Traceback (most recent call last):
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/lib/python3.13/weakref.py", line 666, in _exitfunc
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     f()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/lib/python3.13/weakref.py", line 590, in __call__
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     return info.func(*info.args, **(info.kwargs or {}))
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/library.py", line 479, in _del_library
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     handle.destroy()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/torch/_library/utils.py", line 41, in destroy
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     def destroy(self) -> None:
+[1;36m(EngineCore_DP0 pid=6140)[0;0m   File "/usr/local/lib/python3.13/dist-packages/vllm/v1/engine/core.py", line 689, in signal_handler
+[1;36m(EngineCore_DP0 pid=6140)[0;0m     raise SystemExit()
+[1;36m(EngineCore_DP0 pid=6140)[0;0m SystemExit: 
+[rank0]:[W1208 12:54:16.352249997 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+
+Processed prompts:  82%|████████▏ | 384/470 [01:03<00:14,  6.08it/s, est. speed input: 4567.32 toks/s, output: 18.74 toks/s]

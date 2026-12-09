@@ -1,0 +1,17 @@
+{
+  "stage": "route",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "models/router_lora_v1",
+  "tag": "3brouter",
+  "source": "oracle",
+  "n": 530,
+  "load_sec": 51.7,
+  "modes": {
+    "route": {
+      "sec": 337.4,
+      "in_tok": 669355,
+      "out_tok": 15582,
+      "rounds": 2
+    }
+  }
+}

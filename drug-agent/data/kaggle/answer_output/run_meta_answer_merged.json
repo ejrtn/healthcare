@@ -1,0 +1,18 @@
+{
+  "model": "/kaggle/working/answer_merged",
+  "prompt_ver": "v4",
+  "vllm": "0.10.2",
+  "torch": "2.8.0+cu128",
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "load_sec": 70.8,
+  "temperature": 0.0,
+  "tasks": {
+    "answer_eval": {
+      "n": 330,
+      "sec": 1072.4
+    }
+  }
+}

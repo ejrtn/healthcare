@@ -1,0 +1,33 @@
+{
+  "stage": "answer",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "",
+  "tag": "3b",
+  "source": "oracle",
+  "n": 530,
+  "load_sec": 103.9,
+  "modes": {
+    "B": {
+      "sec": 297.5,
+      "calls": 460,
+      "in_tok": 549773,
+      "out_tok": 4660
+    },
+    "C": {
+      "pass1": {
+        "sec": 393.1,
+        "calls": 460,
+        "in_tok": 548853,
+        "out_tok": 8664
+      },
+      "pass2": {
+        "sec": 86.3,
+        "calls": 345,
+        "in_tok": 170381,
+        "out_tok": 2816
+      },
+      "sec": 479.4
+    }
+  },
+  "prev": "data/kaggle/e2e_run1/e2e_ans_3b_oracle.jsonl"
+}

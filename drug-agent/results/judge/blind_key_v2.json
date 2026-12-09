@@ -1,0 +1,210 @@
+{
+ "L006": {
+  "same": true
+ },
+ "L010": {
+  "same": true
+ },
+ "L013": {
+  "same": true
+ },
+ "L014": {
+  "same": true
+ },
+ "L015": {
+  "same": true
+ },
+ "L017": {
+  "same": true
+ },
+ "L018": {
+  "same": true
+ },
+ "L019": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L021": {
+  "same": true
+ },
+ "L031": {
+  "same": true
+ },
+ "L033": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L035": {
+  "same": true
+ },
+ "L037": {
+  "same": true
+ },
+ "L048": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L050": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L057": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L058": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L060": {
+  "same": true
+ },
+ "L066": {
+  "same": true
+ },
+ "L067": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L069": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L075": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L077": {
+  "same": true
+ },
+ "L078": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L088": {
+  "same": true
+ },
+ "L089": {
+  "same": true
+ },
+ "L091": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L092": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L094": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L096": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L097": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L104": {
+  "same": true
+ },
+ "L108": {
+  "same": true
+ },
+ "L111": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L119": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L120": {
+  "same": true
+ },
+ "L121": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L125": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L131": {
+  "same": true
+ },
+ "L134": {
+  "same": true
+ },
+ "L137": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L139": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L142": {
+  "same": true
+ },
+ "L147": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L148": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L159": {
+  "same": true
+ },
+ "L161": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L162": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L166": {
+  "same": true
+ },
+ "L167": {
+  "same": true
+ },
+ "L173": {
+  "A": "tuned_v1",
+  "B": "tuned_v2"
+ },
+ "L176": {
+  "same": true
+ },
+ "L184": {
+  "same": true
+ },
+ "L185": {
+  "same": true
+ },
+ "L189": {
+  "same": true
+ },
+ "L190": {
+  "same": true
+ },
+ "L191": {
+  "same": true
+ },
+ "L194": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L195": {
+  "A": "tuned_v2",
+  "B": "tuned_v1"
+ },
+ "L198": {
+  "same": true
+ }
+}

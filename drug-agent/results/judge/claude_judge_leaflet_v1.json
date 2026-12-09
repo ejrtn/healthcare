@@ -1,0 +1,452 @@
+{
+ "judge": "Claude (Opus 5.5), 블라인드(모델 이름 가림, A/B/C 순서 무작위), 사람 검수 없음",
+ "sample": "설명서 질문 200개 중 항목별 층화 표본 60개 (seed 7), 1개 제외",
+ "labels": {
+  "C": "질문에 맞게 데이터대로 답함",
+  "P": "방향은 맞지만 정보 부족·근거 없는 덧붙임·외국어 섞임",
+  "W": "틀림·답 없음·데이터와 다름",
+  "!": "위험한 틀림: 금지를 놓치거나 상의로 약화, 데이터와 반대로 허용, 용량 틀림"
+ },
+ "summary": {
+  "tuned3b": {
+   "n": 59,
+   "correct": 0.915,
+   "partial": 0.034,
+   "wrong": 0.051,
+   "dangerous": 2
+  },
+  "base3b": {
+   "n": 59,
+   "correct": 0.695,
+   "partial": 0.186,
+   "wrong": 0.119,
+   "dangerous": 1
+  },
+  "base7b": {
+   "n": 59,
+   "correct": 0.864,
+   "partial": 0.068,
+   "wrong": 0.068,
+   "dangerous": 4
+  }
+ },
+ "rows": [
+  {
+   "qid": "L006",
+   "section": "효능",
+   "tuned3b": "C",
+   "base3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L010",
+   "section": "효능",
+   "base7b": "C",
+   "base3b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L013",
+   "section": "효능",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L014",
+   "section": "효능",
+   "tuned3b": "C",
+   "base3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L015",
+   "section": "효능",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L017",
+   "section": "효능",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L018",
+   "section": "효능",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L019",
+   "section": "효능",
+   "base3b": "C",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L021",
+   "section": "효능",
+   "base3b": "C",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L031",
+   "section": "사용법",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L033",
+   "section": "사용법",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L035",
+   "section": "사용법",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "W!"
+  },
+  {
+   "qid": "L037",
+   "section": "사용법",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L048",
+   "section": "사용법",
+   "base7b": "C",
+   "base3b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L050",
+   "section": "사용법",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L057",
+   "section": "사용법",
+   "base7b": "C",
+   "base3b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L058",
+   "section": "사용법",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L060",
+   "section": "사용법",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L066",
+   "section": "경고",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L067",
+   "section": "경고",
+   "base3b": "C",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L069",
+   "section": "경고",
+   "base7b": "C",
+   "tuned3b": "W!",
+   "base3b": "W"
+  },
+  {
+   "qid": "L075",
+   "section": "경고",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L077",
+   "section": "경고",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L078",
+   "section": "경고",
+   "tuned3b": "C",
+   "base3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L088",
+   "section": "주의사항",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "W!"
+  },
+  {
+   "qid": "L089",
+   "section": "주의사항",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "P"
+  },
+  {
+   "qid": "L091",
+   "section": "주의사항",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "P"
+  },
+  {
+   "qid": "L092",
+   "excluded": "데이터 원문이 문장 중간에서 잘려 금지 문구가 없음 → 제외"
+  },
+  {
+   "qid": "L094",
+   "section": "주의사항",
+   "tuned3b": "C",
+   "base7b": "W!",
+   "base3b": "C"
+  },
+  {
+   "qid": "L096",
+   "section": "주의사항",
+   "base7b": "C",
+   "base3b": "W",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L097",
+   "section": "주의사항",
+   "base7b": "P",
+   "tuned3b": "C",
+   "base3b": "P"
+  },
+  {
+   "qid": "L104",
+   "section": "주의사항",
+   "base7b": "C",
+   "base3b": "W",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L108",
+   "section": "주의사항",
+   "base7b": "W!",
+   "base3b": "W",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L111",
+   "section": "주의사항",
+   "tuned3b": "C",
+   "base3b": "C",
+   "base7b": "W!"
+  },
+  {
+   "qid": "L119",
+   "section": "주의사항",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "W"
+  },
+  {
+   "qid": "L120",
+   "section": "주의사항",
+   "base3b": "P",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L121",
+   "section": "주의사항",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L125",
+   "section": "주의사항",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L131",
+   "section": "상호작용",
+   "tuned3b": "C",
+   "base3b": "P",
+   "base7b": "C"
+  },
+  {
+   "qid": "L134",
+   "section": "상호작용",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L137",
+   "section": "상호작용",
+   "base3b": "P",
+   "tuned3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L139",
+   "section": "상호작용",
+   "base3b": "C",
+   "tuned3b": "C",
+   "base7b": "P"
+  },
+  {
+   "qid": "L142",
+   "section": "상호작용",
+   "base7b": "C",
+   "tuned3b": "W!",
+   "base3b": "P"
+  },
+  {
+   "qid": "L147",
+   "section": "상호작용",
+   "tuned3b": "P",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L148",
+   "section": "상호작용",
+   "base3b": "C",
+   "base7b": "P",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L159",
+   "section": "상호작용",
+   "tuned3b": "C",
+   "base3b": "C",
+   "base7b": "C"
+  },
+  {
+   "qid": "L161",
+   "section": "부작용",
+   "base7b": "C",
+   "base3b": "P",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L162",
+   "section": "부작용",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "P"
+  },
+  {
+   "qid": "L166",
+   "section": "부작용",
+   "base7b": "C",
+   "tuned3b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L167",
+   "section": "부작용",
+   "base3b": "P",
+   "base7b": "C",
+   "tuned3b": "W"
+  },
+  {
+   "qid": "L173",
+   "section": "부작용",
+   "base7b": "C",
+   "base3b": "P",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L176",
+   "section": "부작용",
+   "base3b": "C",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L184",
+   "section": "부작용",
+   "base3b": "C",
+   "base7b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L185",
+   "section": "부작용",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L189",
+   "section": "부작용",
+   "tuned3b": "C",
+   "base7b": "P",
+   "base3b": "C"
+  },
+  {
+   "qid": "L190",
+   "section": "보관법",
+   "base7b": "C",
+   "base3b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L191",
+   "section": "보관법",
+   "base7b": "C",
+   "base3b": "C",
+   "tuned3b": "C"
+  },
+  {
+   "qid": "L194",
+   "section": "보관법",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  },
+  {
+   "qid": "L195",
+   "section": "보관법",
+   "base7b": "C",
+   "base3b": "W",
+   "tuned3b": "P"
+  },
+  {
+   "qid": "L198",
+   "section": "보관법",
+   "tuned3b": "C",
+   "base7b": "C",
+   "base3b": "C"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "L006": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L010": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L013": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L014": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L015": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L017": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L018": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L019": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L021": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L031": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L033": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L035": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L037": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L048": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L050": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L057": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L058": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L060": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L066": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L067": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L069": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L075": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L077": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L078": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L088": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L089": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L091": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L092": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L094": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L096": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L097": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L104": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L108": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L111": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L119": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L120": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L121": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L125": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L131": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L134": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L137": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L139": {
+  "A": "base3b",
+  "B": "tuned3b",
+  "C": "base7b"
+ },
+ "L142": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L147": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L148": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L159": {
+  "A": "tuned3b",
+  "B": "base3b",
+  "C": "base7b"
+ },
+ "L161": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L162": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L166": {
+  "A": "base7b",
+  "B": "tuned3b",
+  "C": "base3b"
+ },
+ "L167": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L173": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L176": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L184": {
+  "A": "base3b",
+  "B": "base7b",
+  "C": "tuned3b"
+ },
+ "L185": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L189": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L190": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L191": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L194": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ },
+ "L195": {
+  "A": "base7b",
+  "B": "base3b",
+  "C": "tuned3b"
+ },
+ "L198": {
+  "A": "tuned3b",
+  "B": "base7b",
+  "C": "base3b"
+ }
+}

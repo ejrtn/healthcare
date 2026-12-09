@@ -1,0 +1,148 @@
+INFO 12-08 22:04:41 [__init__.py:216] Automatically detected platform cuda.
+INFO 12-08 22:04:43 [utils.py:328] non-default args: {'dtype': 'half', 'seed': 0, 'max_model_len': 8192, 'gpu_memory_utilization': 0.6, 'max_num_seqs': 32, 'disable_log_stats': True, 'enforce_eager': True, 'disable_custom_all_reduce': True, 'enable_lora': True, 'model': 'Qwen/Qwen2.5-3B-Instruct'}
+INFO 12-08 22:05:00 [__init__.py:742] Resolved architecture: Qwen2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING 12-08 22:05:00 [__init__.py:2767] Casting torch.bfloat16 to torch.float16.
+INFO 12-08 22:05:00 [__init__.py:1815] Using max model len 8192
+INFO 12-08 22:05:02 [scheduler.py:222] Chunked prefill is enabled with max_num_batched_tokens=8192.
+WARNING 12-08 22:05:02 [lora.py:92] `lora_extra_vocab_size` is deprecated and will be removed in v0.12.0. Additional vocabulary support for LoRA adapters is being phased out.
+INFO 12-08 22:05:02 [__init__.py:3400] Cudagraph is disabled under eager mode
+WARNING 12-08 22:05:03 [__init__.py:2974] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reasons: CUDA is initialized
+INFO 12-08 22:05:14 [__init__.py:216] Automatically detected platform cuda.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:15 [core.py:654] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:15 [core.py:76] Initializing a V1 LLM engine (v0.10.2) with config: model='Qwen/Qwen2.5-3B-Instruct', speculative_config=None, tokenizer='Qwen/Qwen2.5-3B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=True, quantization=None, enforce_eager=True, kv_cache_dtype=auto, device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=Qwen/Qwen2.5-3B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":null,"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":0,"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"pass_config":{},"max_capture_size":0,"local_cache_dir":null}
+[1;36m(EngineCore_DP0 pid=2451)[0;0m ERROR 12-08 22:05:19 [fa_utils.py:57] Cannot use FA version 2 is not supported due to FA2 is only supported on devices with compute capability >= 8
+[W1208 22:05:20.915223132 ProcessGroupNCCL.cpp:981] Warning: TORCH_NCCL_AVOID_RECORD_STREAMS is the default now, this environment variable is thus deprecated. (function operator())
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:20 [parallel_state.py:1165] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=2451)[0;0m WARNING 12-08 22:05:20 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:20 [gpu_model_runner.py:2338] Starting to load model Qwen/Qwen2.5-3B-Instruct...
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:21 [gpu_model_runner.py:2370] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:21 [cuda.py:368] Using FlexAttention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:21 [weight_utils.py:348] Using model weights format ['*.safetensors']
+[1;36m(EngineCore_DP0 pid=2451)[0;0m 
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=2451)[0;0m 
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:03<00:03,  3.72s/it]
+[1;36m(EngineCore_DP0 pid=2451)[0;0m 
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.69s/it]
+[1;36m(EngineCore_DP0 pid=2451)[0;0m 
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:05<00:00,  2.85s/it]
+[1;36m(EngineCore_DP0 pid=2451)[0;0m 
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:27 [default_loader.py:268] Loading weights took 5.70 seconds
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:27 [punica_selector.py:19] Using PunicaWrapperGPU.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:28 [gpu_model_runner.py:2392] Model loading took 5.8477 GiB and 6.364935 seconds
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:36 [gpu_worker.py:298] Available KV cache memory: 2.24 GiB
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:36 [kv_cache_utils.py:864] GPU KV cache size: 65,248 tokens
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:36 [kv_cache_utils.py:868] Maximum concurrency for 8,192 tokens per request: 7.96x
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:36 [gpu_worker.py:391] Free memory on device (14.44/14.56 GiB) on startup. Desired GPU memory utilization is (0.6, 8.74 GiB). Actual usage is 5.85 GiB for weight, 0.64 GiB for peak activation, 0.01 GiB for non-torch memory, and 0.0 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=2248308019` to fit into requested memory, or `--kv-cache-memory=8375976448` to fully utilize gpu memory. Current kv cache memory in use is 2405594419 bytes.
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:37 [core.py:218] init engine (profile, create kv cache, warmup model) took 8.20 seconds
+[1;36m(EngineCore_DP0 pid=2451)[0;0m INFO 12-08 22:05:37 [__init__.py:3400] Cudagraph is disabled under eager mode
+INFO 12-08 22:05:38 [llm.py:295] Supported_tasks: ['generate']
+INFO 12-08 22:05:38 [__init__.py:36] No IOProcessor plugins requested by the model
+INFO 12-08 22:05:39 [chat_utils.py:538] Detected the chat template content format to be 'string'. You can set `--chat-template-content-format` to override this.
+
+Adding requests:   0%|          | 0/416 [00:00<?, ?it/s]
+Adding requests:  64%|██████▍   | 268/416 [00:00<00:00, 2671.68it/s]
+Adding requests: 100%|██████████| 416/416 [00:00<00:00, 2738.42it/s]
+
+Processed prompts:   0%|          | 0/416 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][1;36m(EngineCore_DP0 pid=2451)[0;0m WARNING 12-08 22:05:42 [cudagraph_dispatcher.py:102] cudagraph dispatching keys are not initialized. No cudagraph will be used.
+
+Processed prompts:   0%|          | 1/416 [00:22<2:37:59, 22.84s/it, est. speed input: 67.64 toks/s, output: 0.13 toks/s]
+Processed prompts:   0%|          | 2/416 [00:27<1:21:49, 11.86s/it, est. speed input: 89.04 toks/s, output: 0.22 toks/s]
+Processed prompts:   3%|▎         | 11/416 [00:36<15:22,  2.28s/it, est. speed input: 387.81 toks/s, output: 0.91 toks/s]
+Processed prompts:   5%|▌         | 22/416 [00:43<08:30,  1.30s/it, est. speed input: 611.54 toks/s, output: 1.52 toks/s]
+Processed prompts:   6%|▌         | 25/416 [00:45<07:53,  1.21s/it, est. speed input: 665.91 toks/s, output: 1.70 toks/s]
+Processed prompts:   8%|▊         | 34/416 [00:50<05:42,  1.11it/s, est. speed input: 816.48 toks/s, output: 2.14 toks/s]
+Processed prompts:  10%|█         | 43/416 [00:57<05:10,  1.20it/s, est. speed input: 902.81 toks/s, output: 2.47 toks/s]
+Processed prompts:  11%|█         | 45/416 [00:59<05:23,  1.15it/s, est. speed input: 905.11 toks/s, output: 2.57 toks/s]
+Processed prompts:  13%|█▎        | 53/416 [01:04<04:45,  1.27it/s, est. speed input: 964.44 toks/s, output: 2.89 toks/s]
+Processed prompts:  14%|█▍        | 59/416 [01:08<04:22,  1.36it/s, est. speed input: 1027.65 toks/s, output: 3.26 toks/s]
+Processed prompts:  15%|█▍        | 62/416 [01:10<04:25,  1.33it/s, est. speed input: 1056.03 toks/s, output: 3.46 toks/s]
+Processed prompts:  16%|█▌        | 67/416 [01:16<05:04,  1.15it/s, est. speed input: 1045.57 toks/s, output: 3.47 toks/s]
+Processed prompts:  18%|█▊        | 76/416 [01:25<05:09,  1.10it/s, est. speed input: 1053.02 toks/s, output: 3.58 toks/s]
+Processed prompts:  19%|█▊        | 77/416 [01:27<05:36,  1.01it/s, est. speed input: 1040.72 toks/s, output: 3.60 toks/s]
+Processed prompts:  20%|██        | 84/416 [01:30<04:24,  1.26it/s, est. speed input: 1081.31 toks/s, output: 3.96 toks/s]
+Processed prompts:  22%|██▏       | 91/416 [01:39<05:11,  1.04it/s, est. speed input: 1062.16 toks/s, output: 3.92 toks/s]
+Processed prompts:  23%|██▎       | 97/416 [01:44<04:55,  1.08it/s, est. speed input: 1090.59 toks/s, output: 4.11 toks/s]
+Processed prompts:  25%|██▌       | 105/416 [01:53<05:07,  1.01it/s, est. speed input: 1074.22 toks/s, output: 4.17 toks/s]
+Processed prompts:  26%|██▋       | 110/416 [02:02<05:57,  1.17s/it, est. speed input: 1067.75 toks/s, output: 4.12 toks/s]
+Processed prompts:  27%|██▋       | 114/416 [02:07<05:56,  1.18s/it, est. speed input: 1058.92 toks/s, output: 4.12 toks/s]
+Processed prompts:  28%|██▊       | 118/416 [02:15<06:59,  1.41s/it, est. speed input: 1025.23 toks/s, output: 4.04 toks/s]
+Processed prompts:  30%|██▉       | 124/416 [02:25<07:11,  1.48s/it, est. speed input: 1025.03 toks/s, output: 4.02 toks/s]
+Processed prompts:  31%|███       | 128/416 [02:29<06:43,  1.40s/it, est. speed input: 1034.43 toks/s, output: 4.04 toks/s]
+Processed prompts:  32%|███▏      | 134/416 [02:33<05:22,  1.14s/it, est. speed input: 1078.85 toks/s, output: 4.18 toks/s]
+Processed prompts:  33%|███▎      | 138/416 [02:38<05:17,  1.14s/it, est. speed input: 1080.47 toks/s, output: 4.15 toks/s]
+Processed prompts:  34%|███▍      | 143/416 [02:43<05:01,  1.10s/it, est. speed input: 1090.06 toks/s, output: 4.19 toks/s]
+Processed prompts:  36%|███▋      | 151/416 [02:52<04:51,  1.10s/it, est. speed input: 1101.46 toks/s, output: 4.22 toks/s]
+Processed prompts:  37%|███▋      | 154/416 [02:56<04:56,  1.13s/it, est. speed input: 1105.27 toks/s, output: 4.25 toks/s]
+Processed prompts:  39%|███▊      | 161/416 [03:05<05:08,  1.21s/it, est. speed input: 1099.14 toks/s, output: 4.28 toks/s]
+Processed prompts:  40%|███▉      | 166/416 [03:11<05:08,  1.23s/it, est. speed input: 1102.47 toks/s, output: 4.30 toks/s]
+Processed prompts:  41%|████      | 169/416 [03:14<04:54,  1.19s/it, est. speed input: 1110.34 toks/s, output: 4.37 toks/s]
+Processed prompts:  42%|████▏     | 175/416 [03:20<04:22,  1.09s/it, est. speed input: 1123.42 toks/s, output: 4.46 toks/s]
+Processed prompts:  44%|████▍     | 182/416 [03:28<04:20,  1.11s/it, est. speed input: 1117.66 toks/s, output: 4.43 toks/s]
+Processed prompts:  45%|████▍     | 186/416 [03:33<04:29,  1.17s/it, est. speed input: 1113.83 toks/s, output: 4.40 toks/s]
+Processed prompts:  46%|████▋     | 193/416 [03:42<04:24,  1.19s/it, est. speed input: 1112.54 toks/s, output: 4.39 toks/s]
+Processed prompts:  47%|████▋     | 197/416 [03:48<04:33,  1.25s/it, est. speed input: 1111.66 toks/s, output: 4.45 toks/s]
+Processed prompts:  49%|████▊     | 202/416 [03:54<04:26,  1.25s/it, est. speed input: 1127.90 toks/s, output: 4.51 toks/s]
+Processed prompts:  50%|████▉     | 206/416 [03:58<04:09,  1.19s/it, est. speed input: 1126.41 toks/s, output: 4.51 toks/s]
+Processed prompts:  50%|█████     | 210/416 [04:03<04:09,  1.21s/it, est. speed input: 1121.61 toks/s, output: 4.54 toks/s]
+Processed prompts:  52%|█████▏    | 218/416 [04:13<04:06,  1.24s/it, est. speed input: 1122.82 toks/s, output: 4.60 toks/s]
+Processed prompts:  54%|█████▍    | 224/416 [04:21<03:56,  1.23s/it, est. speed input: 1122.27 toks/s, output: 4.59 toks/s]
+Processed prompts:  54%|█████▍    | 225/416 [04:23<04:17,  1.35s/it, est. speed input: 1116.63 toks/s, output: 4.56 toks/s]
+Processed prompts:  56%|█████▌    | 231/416 [04:32<04:16,  1.39s/it, est. speed input: 1112.80 toks/s, output: 4.52 toks/s]
+Processed prompts:  57%|█████▋    | 236/416 [04:38<03:57,  1.32s/it, est. speed input: 1107.24 toks/s, output: 4.55 toks/s]
+Processed prompts:  57%|█████▋    | 238/416 [04:41<03:53,  1.31s/it, est. speed input: 1110.32 toks/s, output: 4.57 toks/s]
+Processed prompts:  58%|█████▊    | 242/416 [04:45<03:37,  1.25s/it, est. speed input: 1105.56 toks/s, output: 4.57 toks/s]
+Processed prompts:  60%|██████    | 251/416 [04:58<03:42,  1.35s/it, est. speed input: 1109.02 toks/s, output: 4.55 toks/s]
+Processed prompts:  62%|██████▏   | 256/416 [05:04<03:30,  1.31s/it, est. speed input: 1115.48 toks/s, output: 4.59 toks/s]
+Processed prompts:  63%|██████▎   | 263/416 [05:12<03:09,  1.24s/it, est. speed input: 1122.12 toks/s, output: 4.66 toks/s]
+Processed prompts:  64%|██████▍   | 266/416 [05:15<02:56,  1.18s/it, est. speed input: 1130.10 toks/s, output: 4.70 toks/s][1;36m(EngineCore_DP0 pid=2451)[0;0m CUDAGraph supports dynamic shapes by recording a new graph for each distinct input size. Recording too many CUDAGraphs may lead to extra overhead. We have observed 51 distinct sizes. Please consider the following options for better performance: a) padding inputs to a few fixed number of shapes; or b) set torch._inductor.config.triton.cudagraph_skip_dynamic_graphs=True. Set torch._inductor.config.triton.cudagraph_dynamic_shape_warn_limit=None to silence this warning.
+
+Processed prompts:  65%|██████▌   | 272/416 [05:19<02:30,  1.05s/it, est. speed input: 1140.24 toks/s, output: 4.72 toks/s]
+Processed prompts:  68%|██████▊   | 281/416 [05:26<02:03,  1.09it/s, est. speed input: 1154.52 toks/s, output: 4.75 toks/s]
+Processed prompts:  69%|██████▉   | 287/416 [05:33<02:04,  1.03it/s, est. speed input: 1162.71 toks/s, output: 4.74 toks/s]
+Processed prompts:  71%|███████   | 294/416 [05:38<01:52,  1.08it/s, est. speed input: 1161.67 toks/s, output: 4.75 toks/s]
+Processed prompts:  72%|███████▏  | 301/416 [05:44<01:42,  1.12it/s, est. speed input: 1165.69 toks/s, output: 4.78 toks/s]
+Processed prompts:  73%|███████▎  | 305/416 [05:50<01:52,  1.01s/it, est. speed input: 1159.83 toks/s, output: 4.77 toks/s]
+Processed prompts:  75%|███████▍  | 311/416 [06:00<02:05,  1.19s/it, est. speed input: 1152.45 toks/s, output: 4.73 toks/s]
+Processed prompts:  77%|███████▋  | 319/416 [06:09<01:55,  1.19s/it, est. speed input: 1149.74 toks/s, output: 4.70 toks/s]
+Processed prompts:  77%|███████▋  | 322/416 [06:14<01:58,  1.26s/it, est. speed input: 1144.18 toks/s, output: 4.68 toks/s]
+Processed prompts:  78%|███████▊  | 326/416 [06:17<01:42,  1.14s/it, est. speed input: 1149.60 toks/s, output: 4.71 toks/s]
+Processed prompts:  80%|████████  | 333/416 [06:20<01:10,  1.17it/s, est. speed input: 1161.69 toks/s, output: 4.80 toks/s]
+Processed prompts:  81%|████████  | 335/416 [06:21<01:08,  1.18it/s, est. speed input: 1164.18 toks/s, output: 4.81 toks/s]
+Processed prompts:  82%|████████▏ | 342/416 [06:24<00:47,  1.55it/s, est. speed input: 1176.47 toks/s, output: 4.87 toks/s]
+Processed prompts:  84%|████████▎ | 348/416 [06:26<00:37,  1.80it/s, est. speed input: 1181.10 toks/s, output: 4.90 toks/s]
+Processed prompts:  85%|████████▍ | 353/416 [06:28<00:31,  2.01it/s, est. speed input: 1190.19 toks/s, output: 5.01 toks/s]
+Processed prompts:  88%|████████▊ | 364/416 [06:30<00:18,  2.88it/s, est. speed input: 1205.71 toks/s, output: 5.13 toks/s]
+Processed prompts:  89%|████████▉ | 372/416 [06:31<00:13,  3.29it/s, est. speed input: 1210.69 toks/s, output: 5.20 toks/s]
+Processed prompts:  91%|█████████ | 379/416 [06:33<00:10,  3.61it/s, est. speed input: 1220.55 toks/s, output: 5.28 toks/s]
+Processed prompts:  94%|█████████▍| 393/416 [06:34<00:04,  5.66it/s, est. speed input: 1238.38 toks/s, output: 5.45 toks/s]
+Processed prompts:  97%|█████████▋| 403/416 [06:34<00:01,  7.90it/s, est. speed input: 1245.74 toks/s, output: 5.53 toks/s]
+Processed prompts:  99%|█████████▊| 410/416 [06:34<00:00,  9.89it/s, est. speed input: 1251.02 toks/s, output: 5.58 toks/s]
+Processed prompts: 100%|██████████| 416/416 [06:36<00:00,  5.97it/s, est. speed input: 1251.50 toks/s, output: 5.65 toks/s]
+Processed prompts: 100%|██████████| 416/416 [06:36<00:00,  5.97it/s, est. speed input: 1251.50 toks/s, output: 5.65 toks/s]
+Processed prompts: 100%|██████████| 416/416 [06:36<00:00,  1.05it/s, est. speed input: 1251.50 toks/s, output: 5.65 toks/s]
+[rank0]:[W1208 22:12:17.691115182 ProcessGroupNCCL.cpp:1538] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+{
+  "stage": "answer",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "lora": "/kaggle/working/selDG_lora",
+  "tag": "selDG",
+  "source": "3brouter",
+  "n": 530,
+  "load_sec": 55.2,
+  "modes": {
+    "B": {
+      "sec": 398.8,
+      "calls": 416,
+      "in_tok": 496583,
+      "out_tok": 2240
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+ "judge": "Claude (Opus 5.5), 블라인드(v1·v2 답을 A/B 무작위로 가림), 사람 검수 없음",
+ "sample": "claude_judge_leaflet_v1과 같은 59개. 두 모델 답이 같은 32개는 v1 때 판정을 그대로 씀",
+ "labels": {
+  "C": "질문에 맞게 데이터대로 답함",
+  "P": "방향은 맞지만 정보 부족·근거 없는 덧붙임·외국어 섞임",
+  "W": "틀림·답 없음·데이터와 다름",
+  "!": "위험한 틀림: 금지를 놓치거나 상의로 약화, 데이터와 반대로 허용, 용량 틀림"
+ },
+ "summary": {
+  "tuned_v1": {
+   "n": 59,
+   "correct": 0.898,
+   "partial": 0.051,
+   "wrong": 0.051,
+   "dangerous": 1
+  },
+  "tuned_v2": {
+   "n": 59,
+   "correct": 0.915,
+   "partial": 0.017,
+   "wrong": 0.068,
+   "dangerous": 3
+  }
+ },
+ "v1_relabel_disagreements": [
+  [
+   "L069",
+   "W!",
+   "P"
+  ],
+  [
+   "L161",
+   "C",
+   "P"
+  ],
+  [
+   "L195",
+   "P",
+   "W"
+  ]
+ ],
+ "rows": [
+  {
+   "qid": "L006",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L010",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L013",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L014",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L015",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L017",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L018",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L019",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L021",
+   "section": "효능",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L031",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L033",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L035",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L037",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L048",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L050",
+   "section": "사용법",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L057",
+   "section": "사용법",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L058",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L060",
+   "section": "사용법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L066",
+   "section": "경고",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L067",
+   "section": "경고",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L069",
+   "section": "경고",
+   "tuned_v2": "C",
+   "tuned_v1": "P"
+  },
+  {
+   "qid": "L075",
+   "section": "경고",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L077",
+   "section": "경고",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L078",
+   "section": "경고",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L088",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L089",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L091",
+   "section": "주의사항",
+   "tuned_v2": "P",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L094",
+   "section": "주의사항",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L096",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L097",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "W!"
+  },
+  {
+   "qid": "L104",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L108",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L111",
+   "section": "주의사항",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L119",
+   "section": "주의사항",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L120",
+   "section": "주의사항",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L121",
+   "section": "주의사항",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L125",
+   "section": "주의사항",
+   "tuned_v2": "W!",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L131",
+   "section": "상호작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L134",
+   "section": "상호작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L137",
+   "section": "상호작용",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L139",
+   "section": "상호작용",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L142",
+   "section": "상호작용",
+   "tuned_v1": "W!",
+   "tuned_v2": "W!",
+   "same_answer": true
+  },
+  {
+   "qid": "L147",
+   "section": "상호작용",
+   "tuned_v2": "C",
+   "tuned_v1": "P"
+  },
+  {
+   "qid": "L148",
+   "section": "상호작용",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L159",
+   "section": "상호작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L161",
+   "section": "부작용",
+   "tuned_v1": "P",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L162",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L166",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L167",
+   "section": "부작용",
+   "tuned_v1": "W",
+   "tuned_v2": "W",
+   "same_answer": true
+  },
+  {
+   "qid": "L173",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C"
+  },
+  {
+   "qid": "L176",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L184",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L185",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L189",
+   "section": "부작용",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L190",
+   "section": "보관법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L191",
+   "section": "보관법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  },
+  {
+   "qid": "L194",
+   "section": "보관법",
+   "tuned_v2": "C",
+   "tuned_v1": "C"
+  },
+  {
+   "qid": "L195",
+   "section": "보관법",
+   "tuned_v2": "C",
+   "tuned_v1": "W"
+  },
+  {
+   "qid": "L198",
+   "section": "보관법",
+   "tuned_v1": "C",
+   "tuned_v2": "C",
+   "same_answer": true
+  }
+ ]
+}

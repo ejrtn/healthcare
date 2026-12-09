@@ -1,0 +1,330 @@
+{"qid": "L000", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 5}
+{"qid": "L001", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"리보테인정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 26}
+{"qid": "L002", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"비보존 에르도스테인캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 32}
+{"qid": "L003", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알게나정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 25}
+{"qid": "L004", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"셀레트론플러스 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 551, "n_tokens": 34}
+{"qid": "L005", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"마게이트정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L006", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"코코엔캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L007", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"건아이점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 27}
+{"qid": "L008", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"덱스트론정300\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 28}
+{"qid": "L009", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"샤이닝정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 25}
+{"qid": "L010", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"리노콜드시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 27}
+{"qid": "L011", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아프모겐큐 인후스프레이\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 32}
+{"qid": "L012", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"제이타딘정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 26}
+{"qid": "L013", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알드린1그람현탁액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 30}
+{"qid": "L014", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"도나펜에프연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 30}
+{"qid": "L015", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"큐립연고\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 25}
+{"qid": "L016", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"제일파프케이 카타플라스마\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 34}
+{"qid": "L017", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"치감플러스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 27}
+{"qid": "L018", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"테르미나겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 26}
+{"qid": "L019", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"헬민200연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 30}
+{"qid": "L020", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"이브듀오시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 27}
+{"qid": "L021", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"리버텍트골드 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 31}
+{"qid": "L022", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"폴시드정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 551, "n_tokens": 25}
+{"qid": "L023", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아노덱스골드정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 28}
+{"qid": "L024", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"헥시탄0.5%액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 29}
+{"qid": "L025", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"스카덤클리어겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 30}
+{"qid": "L026", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"프리스담정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 26}
+{"qid": "L027", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"판토에이내복액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 28}
+{"qid": "L028", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"로타인정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 25}
+{"qid": "L029", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"덴티엔플러스캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 29}
+{"qid": "L030", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"마이드롭점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 28}
+{"qid": "L031", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"에프벡스카타플라스마\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 31}
+{"qid": "L032", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"가네탑골드연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 32}
+{"qid": "L033", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"판이실캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 26}
+{"qid": "L034", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"벤포스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 27}
+{"qid": "L035", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"쎄쎄500산\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 27}
+{"qid": "L036", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"프리미어평위천액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 29}
+{"qid": "L037", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"지노클렌 질세정액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 29}
+{"qid": "L038", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"애크린외용액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 29}
+{"qid": "L039", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 5}
+{"qid": "L040", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아크덤겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 25}
+{"qid": "L041", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아이스콘점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 28}
+{"qid": "L042", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"프리겔현탁액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 27}
+{"qid": "L043", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"퓨어릴네일라카\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 28}
+{"qid": "L044", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "L045", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"득생만통고 첩부제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 30}
+{"qid": "L046", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"비플렉스듀얼케어정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 30}
+{"qid": "L047", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"미키크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 532, "n_tokens": 27}
+{"qid": "L048", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"탈스탑캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 26}
+{"qid": "L049", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"오큐시스리커버리 점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 34}
+{"qid": "L050", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엔클비액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 25}
+{"qid": "L051", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"트로앤텍스프레이\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 29}
+{"qid": "L052", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"제일알지싹세티 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 32}
+{"qid": "L053", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"신카인겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 25}
+{"qid": "L054", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"페인엔젤이부 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 31}
+{"qid": "L055", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"프라맥스에스좌제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 29}
+{"qid": "L056", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"베비잘시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L057", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"업텐션액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 25}
+{"qid": "L058", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"디큐펜맥스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 27}
+{"qid": "L059", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"훼리폴엠캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 27}
+{"qid": "L060", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"모아훼린캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 27}
+{"qid": "L061", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"진크피현탁액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 27}
+{"qid": "L062", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"시어스테그 프리미움겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 31}
+{"qid": "L063", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"하벤유스캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 27}
+{"qid": "L064", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엘씨500 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 30}
+{"qid": "L065", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알코펜연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 28}
+{"qid": "L066", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아페인큐정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L067", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"티엔코드아이 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "L068", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"뉴이라쎈액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 25}
+{"qid": "L069", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"조아토닉캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 27}
+{"qid": "L070", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"케이파이리보아세트산\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 31}
+{"qid": "L071", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엑세타민플러스 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 32}
+{"qid": "L072", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알비코정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 25}
+{"qid": "L073", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 5}
+{"qid": "L074", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"쏙코에이연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 29}
+{"qid": "L075", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"기가치올액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 25}
+{"qid": "L076", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"콜대원나이트시럽\", \"아세트아미노펜\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 38}
+{"qid": "L077", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"보령아스트릭스캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 29}
+{"qid": "L078", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 5}
+{"qid": "L079", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"키즈부펜시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 27}
+{"qid": "L080", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"스피드펜이지 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 31}
+{"qid": "L081", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"덱시로펜정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 26}
+{"qid": "L082", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 5}
+{"qid": "L083", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"이지엔6이브 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "L084", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"타이몰8시간이알서방정\", \"술\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 34}
+{"qid": "L085", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"더모백겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 25}
+{"qid": "L086", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"시노타딘연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 29}
+{"qid": "L087", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엠코발500마이크로그램캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 34}
+{"qid": "L088", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"마이녹실액5%\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 28}
+{"qid": "L089", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엘리스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 25}
+{"qid": "L090", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"다리아정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 25}
+{"qid": "L091", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"렉스비타정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 26}
+{"qid": "L092", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알드라민정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 26}
+{"qid": "L093", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"액티페린정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 26}
+{"qid": "L094", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"정우형개연교탕\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"연조엑스\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 53}
+{"qid": "L095", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"케프란점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 27}
+{"qid": "L096", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"새사래첩부제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 27}
+{"qid": "L097", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"코푸콜드에스액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 28}
+{"qid": "L098", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"올대원맥스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 27}
+{"qid": "L099", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"조아덱스판크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 28}
+{"qid": "L100", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"플로리진연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L101", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"지스톤크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 28}
+{"qid": "L102", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"메가콘600정\", \"신장결석\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 34}
+{"qid": "L103", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알마스콘정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 26}
+{"qid": "L104", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"프로센골드 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 30}
+{"qid": "L105", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"이큐펜키즈에이시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 30}
+{"qid": "L106", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"파워조인에스600정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "L107", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"쿨스펜겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 25}
+{"qid": "L108", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"가네카정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 25}
+{"qid": "L109", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 5}
+{"qid": "L110", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"케이콜드시럽\", \"항우울제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 33}
+{"qid": "L111", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"벤트플라겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L112", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"헤모렉스에스좌제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L113", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"페브로민에이시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L114", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"엑세라민에이스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L115", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"쿼드케어연고\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 27}
+{"qid": "L116", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"에이치콜연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 29}
+{"qid": "L117", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 555, "n_tokens": 5}
+{"qid": "L118", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"메코마그빅정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 27}
+{"qid": "L119", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알졸타정400mg\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L120", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"에이치코연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 29}
+{"qid": "L121", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"지노칼정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 25}
+{"qid": "L122", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"로파인캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 26}
+{"qid": "L123", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"코나프레쉬 나잘스프레이\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "L124", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"콜대원키즈노즈에스시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 32}
+{"qid": "L125", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"콜대원콜드시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 28}
+{"qid": "L126", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"인타신첩부제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 27}
+{"qid": "L127", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"콜민콜드연질캡슐\", \"항우울제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 35}
+{"qid": "L128", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"올바펜정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 25}
+{"qid": "L129", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"벤포벨브이정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "L130", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"윈탈정\", \"이뇨제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 29}
+{"qid": "L131", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"파자임95밀리그램이중정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 33}
+{"qid": "L132", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"조아파모티딘정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 28}
+{"qid": "L133", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아나리바정\", \"감기약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 31}
+{"qid": "L134", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"투엑스비듀얼정\", \"녹차\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 32}
+{"qid": "L135", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"하이타민골드정\", \"피임약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 33}
+{"qid": "L136", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"소보민시럽\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 26}
+{"qid": "L137", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"트라몰정325\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 28}
+{"qid": "L138", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"메카인정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 25}
+{"qid": "L139", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"로노펜300 연질캡슐\", \"아스피린\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 37}
+{"qid": "L140", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에르도스캡슐\", \"기침약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 32}
+{"qid": "L141", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"기가파워연질캡슐\", \"감기약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 33}
+{"qid": "L142", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에스빌연질캡슐\", \"메토트렉세이트\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 37}
+{"qid": "L143", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"엘스테인정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L144", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"프리엔연질캡슐\", \"와파린\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 33}
+{"qid": "L145", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"크레온캡슐10000\", \"엽산\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 35}
+{"qid": "L146", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"동성미녹시딜액5%\", \"다른 두피 약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 37}
+{"qid": "L147", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"알비정400mg\", \"카르바마제핀\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 36}
+{"qid": "L148", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"본디칼맥스정\", \"칼슘제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 32}
+{"qid": "L149", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"신신플루넥\", \"연조엑스\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 34}
+{"qid": "L150", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"장비오캡슐\", \"항생제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 31}
+{"qid": "L151", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"셀렌비타정\", \"제산제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 31}
+{"qid": "L152", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"포머렐정\", \"이트라코나졸\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "L153", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"피엠외용액\", \"와파린\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 31}
+{"qid": "L154", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"캐롤엔연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 28}
+{"qid": "L155", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"마이녹실겔3%\", \"두피 약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 33}
+{"qid": "L156", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"칼페온정\", \"홍차\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 29}
+{"qid": "L157", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"래피콜코프플러스\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 29}
+{"qid": "L158", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"신신아시클로버크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 30}
+{"qid": "L159", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"마그리퀴드액\", \"칼슘제\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 32}
+{"qid": "L160", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"파세몰시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 26}
+{"qid": "L161", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"세라진정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 25}
+{"qid": "L162", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"제스부틴정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 26}
+{"qid": "L163", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"덴드로프쿨액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 27}
+{"qid": "L164", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"에페젠정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 25}
+{"qid": "L165", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"소하자임플러스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 28}
+{"qid": "L166", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"유칼본정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 25}
+{"qid": "L167", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"뱅드롱액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 25}
+{"qid": "L168", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"그린노즈에스캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 29}
+{"qid": "L169", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"터나빈크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 26}
+{"qid": "L170", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"액티몰스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 531, "n_tokens": 26}
+{"qid": "L171", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"복합우루사 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 30}
+{"qid": "L172", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"퍼슨쿨링겔\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 26}
+{"qid": "L173", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"트라스트디펜플라스타\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 29}
+{"qid": "L174", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"맥시부키즈시럽\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 28}
+{"qid": "L175", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"타세놀8시간이알서방정325\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 34}
+{"qid": "L176", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"마그비액티브정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 28}
+{"qid": "L177", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"스마일오투점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 561, "n_tokens": 31}
+{"qid": "L178", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알콤정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 24}
+{"qid": "L179", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아마가정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 25}
+{"qid": "L180", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"노즈원큐 나잘스프레이\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 30}
+{"qid": "L181", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"스파토민캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 27}
+{"qid": "L182", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"알벤프리졸정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 28}
+{"qid": "L183", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"레비타점안액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 27}
+{"qid": "L184", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"네프비타정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 27}
+{"qid": "L185", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"수프리정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 25}
+{"qid": "L186", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"니코틴엘TTS10\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 29}
+{"qid": "L187", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"바이타액트이엑스정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 30}
+{"qid": "L188", "answer": "툴스속편정에 대한 정보를 확인해보겠습니다.", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 15}
+{"qid": "L189", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"뮤코티아캡슐200\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 30}
+{"qid": "L190", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"에스빈연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 28}
+{"qid": "L191", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"브로멜라인장용정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 29}
+{"qid": "L192", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"센스락유 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 29}
+{"qid": "L193", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아로비타정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 26}
+{"qid": "L194", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"옥시코잘액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 26}
+{"qid": "L195", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"이부로엔에스 연질캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 31}
+{"qid": "L196", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"덴파사캡슐\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 532, "n_tokens": 26}
+{"qid": "L197", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"목앤파워스프레이\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 30}
+{"qid": "L198", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"액티몰스액\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 26}
+{"qid": "L199", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"헤카인크림\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 26}
+{"qid": "I000", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"부광아데포비어정\", \"엠트리시타빈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 37}
+{"qid": "I001", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"핀플연질캡슐\", \"테트라사이클린\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 35}
+{"qid": "I002", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"코다론정\", \"유시락스시럽\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 33}
+{"qid": "I003", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아나스트로졸\", \"광동타목시펜정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 35}
+{"qid": "I004", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"자트랄엑스엘정\", \"이트라코나졸\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 36}
+{"qid": "I005", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"젠보야정\", \"부광페니토인캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 35}
+{"qid": "I006", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"유렉트정\", \"타펜타돌\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "I007", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"라베스타정\", \"아타자나비르\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 33}
+{"qid": "I008", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"크래밍정\", \"에치탑캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 32}
+{"qid": "I009", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아수나프레비르\", \"에파비렌즈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 35}
+{"qid": "I010", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"이지렉트정\", \"에퀴피나필름코팅정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 37}
+{"qid": "I011", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"프릴리지정\", \"모클로베미드\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 34}
+{"qid": "I012", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"베아토린정\", \"이카졸캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 33}
+{"qid": "I013", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"메토트렉세이트\", \"네오티가손캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 552, "n_tokens": 39}
+{"qid": "I014", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"돔페린정\", \"명인할로페리돌정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 35}
+{"qid": "I015", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\" daklatavir\", \"恩扎卢胺\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 557, "n_tokens": 31}
+{"qid": "I016", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"엘바스비르\", \"카르바마제핀\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 34}
+{"qid": "I017", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"노르트립틸린\", \"마오비정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 33}
+{"qid": "I018", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"테라싸이클린캅셀\", \"아키놀연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 38}
+{"qid": "I019", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"사피나미드\", \"영진플루옥세틴캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 37}
+{"qid": "I020", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아데포비어\", \"테노포비르\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 33}
+{"qid": "I021", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"디고신정\", \"엔커버액\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 31}
+{"qid": "I022", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"나라트립탄\", \"알모그란정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I023", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"마이보라정\", \"옴비타스비르\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 34}
+{"qid": "I024", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"영풍니메술리드정\", \"케토롤락\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 35}
+{"qid": "I025", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"팍스로비드정\", \"페노바르비탈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 35}
+{"qid": "I026", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"노르에피네프린\", \"대우살부타몰정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 552, "n_tokens": 38}
+{"qid": "I027", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"뉴질렉트정\", \"케이셋세미정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 34}
+{"qid": "I028", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"키스칼리정\", \"피모짓\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 31}
+{"qid": "I029", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"파록세틴\", \"피모짓\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 30}
+{"qid": "I030", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"넬피나비어\", \"에르고타민\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 33}
+{"qid": "I031", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"코다론정\", \"펜타미딘\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 31}
+{"qid": "I032", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"모클로베미드\", \"시탈로프람\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 34}
+{"qid": "I033", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"베아신정\", \"티자리드정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 32}
+{"qid": "I034", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"리스로마이신정\", \"입랜스캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 35}
+{"qid": "I035", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"레디파스비르\", \"옥스카르바제핀\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 36}
+{"qid": "I036", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에리트로마이신\", \"피모짓\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 33}
+{"qid": "I037", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"씨네졸리드정\", \"셀레길린\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I038", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"마진돌이\", \"부프로피온\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 32}
+{"qid": "I039", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아토르바스타틴\", \"케토코나졸\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 34}
+{"qid": "I040", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"산쿠소패취\", \"돔페리돈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 32}
+{"qid": "I041", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"프라닥사캡슐\", \"세인트존스워트\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 36}
+{"qid": "I042", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아미로라이드\", \"하프렙산\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 32}
+{"qid": "I043", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"리포덱스캅셀\", \"자누브루티닙\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 35}
+{"qid": "I044", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"리마인드정\", \"이브루티닙\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I045", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"이리노테칸\", \"페노바르비탈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 34}
+{"qid": "I046", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"라핀나캡슐\", \"아수나프레비르\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 35}
+{"qid": "I047", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"리토나비르\", \"이바브라딘\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I048", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"휴메트린정\", \"젠보야정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 32}
+{"qid": "I049", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"루라시돈\", \"세인트존스워트\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 553, "n_tokens": 34}
+{"qid": "I050", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에르고타민\", \"인디나빌\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 32}
+{"qid": "I051", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에듀란트정\", \"자큐보정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 32}
+{"qid": "I052", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"넬피나비어\", \"아수나프레비르\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 35}
+{"qid": "I053", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"니트로글리세린\", \"바데나필\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 34}
+{"qid": "I054", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"이트라코나졸\", \"펠론\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 551, "n_tokens": 31}
+{"qid": "I055", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"델스트리고정\", \"엑스탄디연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 36}
+{"qid": "I056", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"세리티닙\", \"아트레톨씨알\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 33}
+{"qid": "I057", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"피펠트로정\", \"아데포비어디복실\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 36}
+{"qid": "I058", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"릴피비린\", \"페노바르비탈\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I059", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"브리가티닙\", \"카르마인정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 33}
+{"qid": "I060", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"비알에스락캡슐\", \"세노바정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 34}
+{"qid": "I061", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"플러비카타플라스마\", \"바실루비캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 38}
+{"qid": "I062", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"미니메이드정\", \"아모넬네일라카\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 36}
+{"qid": "I063", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"에이치코프연질캡슐\", \"바실리포미스캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 40}
+{"qid": "I064", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"알도스텐캡슐\", \"판비오틴정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 36}
+{"qid": "I065", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"후시딘겔\", \"네오퀸크림\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 34}
+{"qid": "I066", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"한미치쏙크림\", \"텐텐츄정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 33}
+{"qid": "I067", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"엘패스정\", \"유트리겔\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 31}
+{"qid": "I068", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"맥스콘드로이틴\", \"케프란점안액\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 36}
+{"qid": "I069", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"미모나크림\", \"벤포렉스캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 34}
+{"qid": "I070", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"그린클로르헥시딘크림\", \"파티겔정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 554, "n_tokens": 37}
+{"qid": "I071", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"애니존크림\", \"헥시탄\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 31}
+{"qid": "I072", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"케PMC플라스타\", \"카보시드정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 33}
+{"qid": "I073", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"테르나졸크림\", \"엘카르닌정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 34}
+{"qid": "I074", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"마이드롭점안액\", \"캐롤키즈콜드시럽\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 39}
+{"qid": "I075", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"푸로펜카타플라스마\", \"위드원엘\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 36}
+{"qid": "I076", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"아이오쿨수점안액\", \"파워콘친골드연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 552, "n_tokens": 41}
+{"qid": "I077", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"폴비정\", \"치센정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 29}
+{"qid": "I078", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"파인스겔\", \"엑쎈콜연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 34}
+{"qid": "I079", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"오스틴아시클로버크림\", \"일양피록시겔\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 553, "n_tokens": 39}
+{"qid": "I080", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"케토진첩부제\", \"마로겔정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 33}
+{"qid": "I081", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"이브터치연질캡슐\", \"바이오탑하이스트산\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 558, "n_tokens": 41}
+{"qid": "I082", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"세노바퀵연질캡슐\", \"마그벤연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 549, "n_tokens": 38}
+{"qid": "I083", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"베루본에스정\", \"세파셀렌정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 543, "n_tokens": 34}
+{"qid": "I084", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"코딜로드정\", \"알졸타정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 32}
+{"qid": "I085", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"케토크린플라스타\", \"알피린장용정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 557, "n_tokens": 38}
+{"qid": "I086", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"덱스피드연질캡슐\", \"앤티팻정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 37}
+{"qid": "I087", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"맥시라민\", \"벤포타임\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 31}
+{"qid": "I088", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"모아칼연질캡슐\", \"동성비오틴정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 555, "n_tokens": 38}
+{"qid": "I089", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"메디코프캡슐\", \"엘도브론정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 34}
+{"qid": "I090", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"요모겐트로키\", \"레보시톤\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 33}
+{"qid": "I091", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"노타민정\", \"페어아크네크림\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 36}
+{"qid": "I092", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"훼로모아캡슐\", \"메이놀정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 552, "n_tokens": 33}
+{"qid": "I093", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"알마르정\", \"라라액티브액\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 545, "n_tokens": 33}
+{"qid": "I094", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"덱시파인정\", \"에카펜씨정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 33}
+{"qid": "I095", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"대웅바이오덱시부프로펜정\", \"알레펙정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 39}
+{"qid": "I096", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"릴라이온페라세이프산\", \"제니텔정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 36}
+{"qid": "I097", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"타이레놀콜드-에스정\", \"비코딜에스정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 548, "n_tokens": 39}
+{"qid": "I098", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"엘스테인정\", \"이프펜더블유정\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 546, "n_tokens": 35}
+{"qid": "I099", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"메가원정\", \" konkof ef 연질캡슐\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 547, "n_tokens": 34}
+{"qid": "R00", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 5}
+{"qid": "R01", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 540, "n_tokens": 5}
+{"qid": "R02", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 536, "n_tokens": 5}
+{"qid": "R03", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 5}
+{"qid": "R04", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 5}
+{"qid": "R05", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R06", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 5}
+{"qid": "R07", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R08", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 544, "n_tokens": 5}
+{"qid": "R09", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R10", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 542, "n_tokens": 5}
+{"qid": "R11", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R12", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R13", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 537, "n_tokens": 5}
+{"qid": "R14", "answer": "<tool_call>\n{\"name\": \"check_interaction\", \"arguments\": {\"drug_names\": [\"감기약\"]}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 538, "n_tokens": 24}
+{"qid": "R15", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"어른 진통제\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 550, "n_tokens": 26}
+{"qid": "R16", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
+{"qid": "R17", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 541, "n_tokens": 5}
+{"qid": "R18", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"리피토정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 25}
+{"qid": "R19", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 5}
+{"qid": "R20", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"메트포르민\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 26}
+{"qid": "R21", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"아목시실린\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 26}
+{"qid": "R22", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"노바스크정\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 530, "n_tokens": 25}
+{"qid": "R23", "answer": "<tool_call>\n{\"name\": \"search_leaflet\", \"arguments\": {\"drug_name\": \"자낙스\"}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 534, "n_tokens": 24}
+{"qid": "R24", "answer": "<tool_call>\n{\"name\": \"tool_not_needed\", \"arguments\": {}}\n</tool_call>", "finish_reason": "stop", "n_prompt_tokens": 530, "n_tokens": 17}
+{"qid": "R25", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 532, "n_tokens": 5}
+{"qid": "R26", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 535, "n_tokens": 5}
+{"qid": "R27", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 530, "n_tokens": 5}
+{"qid": "R28", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 533, "n_tokens": 5}
+{"qid": "R29", "answer": "도구 없음", "finish_reason": "stop", "n_prompt_tokens": 539, "n_tokens": 5}
