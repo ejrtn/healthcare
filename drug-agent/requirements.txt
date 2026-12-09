@@ -1,0 +1,9 @@
+# 로컬(데이터 수집·가공, 채점, 웹 데모). Kaggle 학습은 KAGGLE.md
+requests==2.34.2
+numpy==2.5.5
+kiwipiepy==0.25.1
+transformers==4.56.2
+fastapi==0.165.2
+uvicorn==0.56.0
+# GGUF 변환(convert_hf_to_gguf.py)에만 필요
+# torch (CPU), sentencepiece, protobuf
