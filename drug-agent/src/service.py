@@ -73,12 +73,15 @@ class Pipeline:
             missing = [p for p in (LLAMA_BIN, BASE_GGUF, *ADAPTERS.values()) if not os.path.exists(p)]
             if missing:
                 raise FileNotFoundError("없음: " + ", ".join(os.path.relpath(p, ROOT) for p in missing))
-            # 슬롯 2개: 라우터(0)와 고르기(1)가 서로의 캐시를 덮어쓰지 않게. 라우터의 지시문·도구 설명(약 550토큰)은
-            # 질문마다 같아서 캐시에 남으면 다시 읽지 않는다. -c는 슬롯 둘이 나눠 쓰므로 슬롯당 8192.
-            # -fa on, 배치 2048: 입력 읽기(prefill)가 초당 약 130 → 155토큰.
-            cmd = [LLAMA_BIN, "-m", BASE_GGUF, "--port", str(LLAMA_PORT), "--host", "127.0.0.1", "-c", "16384", "-np", "2",
+            # -fa on, 배치 2048: 입력 읽기(prefill)가 초당 약 130 → 155토큰 (Vulkan).
+            # 캐시: llama-server는 지난 프롬프트를 RAM에 보관했다 되살린다(--cache-ram, 기본 8GB). 그래서 라우터의
+            # 고정 지시문(약 550토큰)은 질문마다 다시 읽지 않는다. CPU 10문항: 캐시 끔 43.7초 → 기본 12.1초.
+            # 라우터·고르기 칸을 나누는 것(-np 2)은 이 캐시 위에서 효과가 없었다(12.0초) → 칸 1개.
+            # LLAMA_ARGS: 비교 실험용 추가 인자 (예: "--cache-ram 0")
+            cmd = [LLAMA_BIN, "-m", BASE_GGUF, "--port", str(LLAMA_PORT), "--host", "127.0.0.1", "-c", "8192", "-np", "1",
                    "-ngl", os.environ.get("NGL", "99"), "-fa", "on", "-ub", "2048", "-b", "2048",
-                   "--lora-init-without-apply", "--lora", ",".join(ADAPTERS.values())]  # --lora는 쉼표로 한 번에
+                   "--lora-init-without-apply", "--lora", ",".join(ADAPTERS.values()),
+                   *os.environ.get("LLAMA_ARGS", "").split()]  # --lora는 쉼표로 한 번에
             self.log = open(os.path.join(ROOT, "models", "llama_server.log"), "w", encoding="utf-8")
             self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=self.log, stderr=subprocess.STDOUT)
             while True:
@@ -124,7 +127,6 @@ class Pipeline:
         t = time.time()
         r = requests.post(self.url + "/completion", timeout=900, json={
             "prompt": ids, "n_predict": max_new_tokens, "temperature": 0.0, "top_k": 1, "cache_prompt": True,
-            "id_slot": 0 if tools else 1,  # 라우터 0, 고르기 1 (start()의 슬롯 설명)
             "lora": [{"id": i, "scale": 1.0 if name == adapter else 0.0} for i, name in enumerate(ADAPTERS)]})
         r.raise_for_status()
         d = r.json()
