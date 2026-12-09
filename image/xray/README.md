@@ -148,7 +148,8 @@ xray/
 브라우저 ──(페이지)── web/  :8000   페이지와 모델 서버 주소만 준다
     └────(JSON)──── api/  :8001   모델 로드, 224로 맞추기, 예측 + Grad-CAM, 기록 저장
 ```
-- 모델: 사전학습 ViT-S/16 (`checkpoints/chexpert_vit_small_f1_s42/best.pt`), 공통 7개 질병.
+- 모델: 사전학습 ConvNeXt-T (`checkpoints/chexpert_convnext_tiny_f1_s42/best.pt`), 공통 7개 질병.
+  - CNN을 고른 이유: 기흉(폐 가장자리의 얇은 선)처럼 질병마다 특정 위치의 작은 소견을 봐야 한다. 가까운 영역을 촘촘히 보는 합성곱이 이 특성에 맞고, 실제로 다른 병원(NIH) test에서 ViT보다 높았다 (평균 +0.008, 기흉 +0.025). ViT의 장점인 학습 속도(1.6배)보다 이쪽을 택했다.
 - 두 서버는 따로 띄우고 따로 고친다. 웹은 모델·torch를 불러오지 않고, 모델 서버는 화면이 없다. 모델 서버 주소는 `XRAY_API_URL`, 허용할 웹 주소는 `XRAY_WEB_ORIGIN`(CORS)로 바꾼다.
 
 ```bash
@@ -168,7 +169,7 @@ python -m venv .venv                            # 가상 환경 (git 제외)
   비율을 유지한 채 긴 변을 224로 줄이고 남는 곳은 검은색, `preprocess.py --resize pad`와 같음). 화면에 `원본 1000×800 → 224×224`처럼 표시.
 - **업로드 목록:** 올린 사진마다 224 사진과 예측 결과를 `uploads/<id>/`에 저장해 두고, 누르면 모델을 다시 돌리지 않고 그대로 다시 본다. 삭제 가능 (두 번 눌러 확인).
 - 결과: 7개 질병 확률, **NIH test 중 상위 %**(확률이 보정되지 않아 순위를 함께 봄, 기준은 `results/.../preds_nih_test.csv`), 질병별 Grad-CAM (표의 행을 누르면 바뀜).
-- 확인: 서버가 계산한 확률과 Kaggle 평가 때 저장한 확률의 차이 최대 0.0012 (GPU 반정밀도 vs CPU). CPU에서 한 장에 약 2초 (7개 질병 Grad-CAM 포함).
+- 확인: 서버가 계산한 확률과 Kaggle 평가 때 저장한 확률의 차이 최대 0.0013 (NIH test 5장, GPU 반정밀도 vs CPU). CPU에서 한 장에 약 0.4초 (7개 질병 Grad-CAM 포함).
 
 API (`api/main.py`)
 | | |

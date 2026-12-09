@@ -1,14 +1,16 @@
 """흉부 X-ray 모델 서버 (FastAPI). 화면 없이 JSON만 준다 — 화면은 web/이 따로 맡는다.
 
-모델: CheXpert로 학습한 ViT-S/16 (ImageNet 사전학습 → 전체 미세조정), 공통 7개 질병.
+모델: CheXpert로 학습한 ConvNeXt-T (ImageNet 사전학습 → 전체 미세조정), 공통 7개 질병.
+기흉(폐 가장자리의 얇은 선)처럼 특정 위치의 작은 소견을 봐야 하는 질병이 있어, 가까운 영역을 촘촘히 보는
+CNN을 쓴다. 다른 병원(NIH) test에서도 ViT보다 높았다 (평균 AUROC +0.008, 기흉 +0.025).
 연구·포트폴리오용 데모이며 진단에 쓰면 안 된다.
 
 실행 (image/xray 폴더에서)
   python -m uvicorn api.main:app --port 8001
 
 환경 변수 (모두 선택)
-  XRAY_CKPT        모델 파일             기본 checkpoints/chexpert_vit_small_f1_s42/best.pt
-  XRAY_REF_PREDS   '상위 %' 기준 예측    기본 results/chexpert_vit_small_f1_s42/preds_nih_test.csv
+  XRAY_CKPT        모델 파일             기본 checkpoints/chexpert_convnext_tiny_f1_s42/best.pt
+  XRAY_REF_PREDS   '상위 %' 기준 예측    기본 results/chexpert_convnext_tiny_f1_s42/preds_nih_test.csv
   XRAY_UPLOAD_DIR  올린 사진 기록 폴더   기본 uploads
   XRAY_WEB_ORIGIN  웹 주소(CORS)         기본 http://localhost:8000
 
@@ -38,9 +40,9 @@ from .reference import Reference  # noqa: E402
 from .uploads import UploadStore  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-CKPT = os.environ.get("XRAY_CKPT", os.path.join(ROOT, "checkpoints", "chexpert_vit_small_f1_s42", "best.pt"))
+CKPT = os.environ.get("XRAY_CKPT", os.path.join(ROOT, "checkpoints", "chexpert_convnext_tiny_f1_s42", "best.pt"))
 REF_PREDS = os.environ.get("XRAY_REF_PREDS",
-                           os.path.join(ROOT, "results", "chexpert_vit_small_f1_s42", "preds_nih_test.csv"))
+                           os.path.join(ROOT, "results", "chexpert_convnext_tiny_f1_s42", "preds_nih_test.csv"))
 UPLOAD_DIR = os.environ.get("XRAY_UPLOAD_DIR", os.path.join(ROOT, "uploads"))
 WEB_ORIGIN = os.environ.get("XRAY_WEB_ORIGIN", "http://localhost:8000")
 MAX_UPLOAD = 300 * 1024 * 1024  # 300MB (npy 여러 장 묶음까지)
@@ -52,7 +54,7 @@ print(f"[model] {MODEL.name} ({MODEL.device}), best epoch {MODEL.best_epoch}, �
 REF = Reference(REF_PREDS, MODEL.labels)
 STORE = UploadStore(UPLOAD_DIR)
 
-app = FastAPI(title="Chest X-ray ViT API")
+app = FastAPI(title="Chest X-ray CNN API")
 app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in WEB_ORIGIN.split(",")],
                    allow_methods=["GET", "POST", "DELETE"], allow_headers=["*"])
 
