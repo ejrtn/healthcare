@@ -1,0 +1,23 @@
+/usr/local/lib/python3.12/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/usr/local/lib/python3.12/dist-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+[nih_test] 25596장, 평가 라벨 7개 (공통 7개)
+   mAUC 전체 0.7938 | 공통7 0.7938 [0.7870, 0.8002]
+     Atelectasis    0.7592  (양성 3279)
+     Cardiomegaly   0.878  (양성 1069)
+     Consolidation  0.7218  (양성 1815)
+     Edema          0.8103  (양성 925)
+     Effusion       0.8255  (양성 4658)
+     Pneumonia      0.7001  (양성 555)
+     Pneumothorax   0.8621  (양성 2665)
+[chexpert_valid] 202장, 평가 라벨 7개 (공통 7개)
+   mAUC 전체 0.8548 | 공통7 0.8548 [0.8201, 0.8885]
+     Atelectasis    0.802  (양성 75)
+     Cardiomegaly   0.8262  (양성 66)
+     Consolidation  0.8756  (양성 32)
+     Edema          0.9344  (양성 42)
+     Effusion       0.9231  (양성 64)
+     Pneumonia      0.7568  (양성 8)
+     Pneumothorax   0.8652  (양성 7)
+[saved] /kaggle/working/xray_runs/chexpert_convnext_tiny_f1_s42/eval_results.json

@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Consolidation,p_Consolidation
+tp,00013670_055.png,Consolidation|Infiltration,AP,56,M,1.0,0.9281487
+tp,00013670_048.png,Consolidation|Pneumonia,AP,56,M,1.0,0.8836382
+tp,00013670_059.png,Consolidation|Edema,AP,56,M,1.0,0.8828326
+tp,00015676_009.png,Consolidation,PA,20,M,1.0,0.8645393
+fp,00016009_046.png,Effusion,AP,55,F,0.0,0.9241418
+fp,00015676_002.png,Infiltration|Pleural_Thickening,PA,19,M,0.0,0.91367656
+fp,00006425_003.png,Nodule,PA,49,M,0.0,0.8962514
+fp,00013670_056.png,Atelectasis|Infiltration|Mass,AP,56,M,0.0,0.8842393
+fn,00008008_002.png,Consolidation|Mass|Nodule,PA,19,F,1.0,0.0013406205
+fn,00004381_032.png,Consolidation|Effusion,AP,25,M,1.0,0.0018895388
+fn,00021070_000.png,Consolidation|Nodule,PA,32,M,1.0,0.002217013
+fn,00002529_019.png,Consolidation|Infiltration,PA,17,F,1.0,0.0023504829
+tn,00028499_002.png,No Finding,AP,20,F,0.0,0.00058611616
+tn,00025346_000.png,No Finding,PA,43,M,0.0,0.00064368563
+tn,00013993_001.png,No Finding,AP,41,M,0.0,0.00064368563
+tn,00018412_005.png,No Finding,PA,64,M,0.0,0.0007733057

@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Edema,p_Edema
+tp,00018387_023.png,Edema|Infiltration,AP,57,M,1.0,0.9851576
+tp,00004344_036.png,Cardiomegaly|Edema|Infiltration|Pneumonia,AP,48,F,1.0,0.979354
+tp,00013625_078.png,Edema|Infiltration|Pneumonia,AP,66,M,1.0,0.96741027
+tp,00006304_021.png,Edema|Effusion|Infiltration,AP,67,F,1.0,0.967101
+fp,00014203_066.png,Mass,AP,31,M,0.0,0.979354
+fp,00013625_075.png,Cardiomegaly|Effusion|Infiltration,AP,66,M,0.0,0.97389406
+fp,00017405_026.png,Effusion,AP,65,M,0.0,0.96909106
+fp,00018387_001.png,Infiltration,AP,57,M,0.0,0.9686196
+fn,00023052_001.png,Edema|Infiltration|Pneumonia,AP,48,F,1.0,0.004248079
+fn,00015953_004.png,Edema,AP,40,F,1.0,0.01802074
+fn,00012263_010.png,Edema,AP,35,F,1.0,0.024469668
+fn,00006425_027.png,Edema|Emphysema|Pneumothorax,AP,50,M,1.0,0.0355444
+tn,00028499_002.png,No Finding,AP,20,F,0.0,0.00047656128
+tn,00030144_001.png,No Finding,AP,36,M,0.0,0.0007014083
+tn,00020482_023.png,No Finding,AP,29,F,0.0,0.0007524628
+tn,00028957_001.png,No Finding,AP,16,M,0.0,0.0007643033

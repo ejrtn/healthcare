@@ -1,7 +1,7 @@
 """웹으로 확인하기: FastAPI + 한 장짜리 화면.
 
 처음 한 번 준비 (models/ 아래, git에 안 올라감)
-  models/llama_cpp/bin_cpu/  llama.cpp b13083 Windows 실행 파일 (CPU. bin_vulkan은 uvicorn 아래에서 모델 읽기가 멈춰 기본에서 뺌)
+  models/llama_cpp/bin_vulkan/, bin_cpu/  llama.cpp b13083 Windows 실행 파일 (Vulkan이 있으면 내장 GPU, 없으면 CPU)
   models/llama_cpp/src/                 같은 버전 소스 (GGUF 변환 스크립트)
   models/gguf/                          아래 변환 결과
     python models\\llama_cpp\\src\\convert_hf_to_gguf.py <Qwen2.5-3B-Instruct 폴더> --outtype q8_0 --outfile models\\gguf\\qwen2.5-3b-instruct-q8_0.gguf

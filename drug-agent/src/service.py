@@ -6,7 +6,7 @@
   ④ 나이    질문 나이와 겹치는 나이 금지·상의 문장을 코드가 더한다 (src/age.py)
   ⑤ 답변    고른 문장을 원문 그대로 금지·중지 / 상의 / 참고로 묶어 보여 준다 (모델이 문장을 쓰지 않음)
 
-모델은 llama.cpp의 llama-server(로컬 CPU)로 돌린다. 질문 하나에 30~50초. 베이스 3B(Q8_0 GGUF) 하나에 LoRA 두 개를 올려 두고
+모델은 llama.cpp의 llama-server(내장 GPU Vulkan, 없으면 CPU)로 돌린다. 베이스 3B(Q8_0 GGUF) 하나에 LoRA 두 개를 올려 두고
 요청마다 어떤 어댑터를 켤지 고른다. 둘 다 끄면 학습 전 3B와 비교할 수 있다.
   (PyTorch bf16 CPU는 초당 약 4토큰이라 문장 목록 1,500토큰에 6분 → 쓰지 않음)
 프롬프트는 HF 토크나이저의 채팅 템플릿으로 만들고 토큰 번호를 그대로 넘긴다 → Kaggle 평가(kaggle/e2e_gen.py, vLLM)와
@@ -15,12 +15,12 @@ GGUF 만들기·서버 바이너리 위치는 app/server.py 맨 위 설명.
 """
 import os
 import re
-import subprocess
 import threading
+import subprocess
 import time
 
 import requests
-from transformers import AutoTokenizer  # 스레드 안에서 처음 import하면 uvicorn에서 멈춰서 여기서
+from transformers import AutoTokenizer
 
 from age import age_keys
 from agent import TOOLS, Agent, compact
@@ -37,7 +37,7 @@ ADAPTERS = {"router": os.path.join(GGUF, "router_lora_v1.gguf"),  # 순서 = lla
             "select": os.path.join(GGUF, os.environ.get("SELECT_LORA", "select_DG_lora_v1") + ".gguf")}
 LLAMA_DIR = os.path.join(ROOT, "models", "llama_cpp")
 LLAMA_BIN = os.environ.get("LLAMA_BIN") or next(
-    (p for p in (os.path.join(LLAMA_DIR, d, "llama-server.exe") for d in ("bin_cpu", "bin_vulkan")) if os.path.exists(p)),
+    (p for p in (os.path.join(LLAMA_DIR, d, "llama-server.exe") for d in ("bin_vulkan", "bin_cpu")) if os.path.exists(p)),
     os.path.join(LLAMA_DIR, "bin_cpu", "llama-server.exe"))
 LLAMA_PORT = int(os.environ.get("LLAMA_PORT", 8081))
 
@@ -66,28 +66,29 @@ class Pipeline:
 
     # ── 모델 (llama-server를 자식 프로세스로 띄움) ──
     def load(self):
+        """llama-server를 자식 프로세스로 띄우고 준비될 때까지 기다린다 (뒤쪽 스레드에서, Vulkan 25~50초)"""
         try:
             t = time.time()
+            self.tok = AutoTokenizer.from_pretrained(BASE_MODEL)
             missing = [p for p in (LLAMA_BIN, BASE_GGUF, *ADAPTERS.values()) if not os.path.exists(p)]
             if missing:
                 raise FileNotFoundError("없음: " + ", ".join(os.path.relpath(p, ROOT) for p in missing))
-            self.tok = AutoTokenizer.from_pretrained(BASE_MODEL)
-            cmd = [LLAMA_BIN, "-m", BASE_GGUF, "--port", str(LLAMA_PORT), "--host", "127.0.0.1", "-c", "8192",
-                   "-np", "1", "--lora-init-without-apply", "-ngl", os.environ.get("NGL", "99")]
-            cmd += ["--lora", ",".join(ADAPTERS.values())]  # 여러 번 넘기면 마지막 것만 쓰임 → 쉼표로 이어 한 번
+            # 슬롯 2개: 라우터(0)와 고르기(1)가 서로의 캐시를 덮어쓰지 않게. 라우터의 지시문·도구 설명(약 550토큰)은
+            # 질문마다 같아서 캐시에 남으면 다시 읽지 않는다. -c는 슬롯 둘이 나눠 쓰므로 슬롯당 8192.
+            # -fa on, 배치 2048: 입력 읽기(prefill)가 초당 약 130 → 155토큰.
+            cmd = [LLAMA_BIN, "-m", BASE_GGUF, "--port", str(LLAMA_PORT), "--host", "127.0.0.1", "-c", "16384", "-np", "2",
+                   "-ngl", os.environ.get("NGL", "99"), "-fa", "on", "-ub", "2048", "-b", "2048",
+                   "--lora-init-without-apply", "--lora", ",".join(ADAPTERS.values())]  # --lora는 쉼표로 한 번에
             self.log = open(os.path.join(ROOT, "models", "llama_server.log"), "w", encoding="utf-8")
-            self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=self.log, stderr=subprocess.STDOUT,
-                                         creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0))
+            self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=self.log, stderr=subprocess.STDOUT)
             while True:
                 if self.proc.poll() is not None:
                     raise RuntimeError("llama-server가 멈췄습니다 (models/llama_server.log)")
                 try:
-                    code = requests.get(self.url + "/health", timeout=2).status_code
-                    self.status["health"] = code
-                    if code == 200:
+                    if requests.get(self.url + "/health", timeout=2).status_code == 200:
                         break
-                except requests.RequestException as e:
-                    self.status["health"] = type(e).__name__
+                except requests.RequestException:
+                    pass
                 time.sleep(1)
             self.status = {"state": "ready", "error": None, "load_sec": round(time.time() - t, 1),
                            "base": os.path.basename(BASE_GGUF), "server": os.path.basename(os.path.dirname(LLAMA_BIN)),
@@ -123,6 +124,7 @@ class Pipeline:
         t = time.time()
         r = requests.post(self.url + "/completion", timeout=900, json={
             "prompt": ids, "n_predict": max_new_tokens, "temperature": 0.0, "top_k": 1, "cache_prompt": True,
+            "id_slot": 0 if tools else 1,  # 라우터 0, 고르기 1 (start()의 슬롯 설명)
             "lora": [{"id": i, "scale": 1.0 if name == adapter else 0.0} for i, name in enumerate(ADAPTERS)]})
         r.raise_for_status()
         d = r.json()

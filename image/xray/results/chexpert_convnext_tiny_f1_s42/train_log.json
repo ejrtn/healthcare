@@ -1,0 +1,172 @@
+{
+  "run": "chexpert_convnext_tiny_f1_s42",
+  "model": "convnext_tiny.fb_in22k_ft_in1k",
+  "params_M": 27.825511,
+  "n_train": 171927,
+  "n_val": 19100,
+  "best_val_mean_auc": 0.8263091526503229,
+  "args": {
+    "model": "convnext_tiny",
+    "train_set": "chexpert",
+    "data_root": "/kaggle/input/datasets/yoodeoksu/x-ray-224/xray224",
+    "out_dir": "/kaggle/working/xray_runs",
+    "run_name": null,
+    "img_size": 224,
+    "epochs": 8,
+    "freeze_epochs": 1,
+    "bs": 64,
+    "lr": 0.0001,
+    "head_lr": 0.001,
+    "wd": 0.05,
+    "warmup_frac": 0.05,
+    "uncertain": "ignore",
+    "pos_weight": "none",
+    "labels": "common",
+    "val_frac": 0.1,
+    "seed": 42,
+    "workers": 4,
+    "limit": 0,
+    "resume": null,
+    "time_limit_hours": 10.5,
+    "log_every": 50,
+    "no_preload": false
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "stage": "head_only",
+      "train_loss": 0.3704326563776205,
+      "val_mean_auc": 0.7087448270608159,
+      "val_auc": {
+        "Atelectasis": 0.6437286926183133,
+        "Cardiomegaly": 0.728926031772322,
+        "Consolidation": 0.6488206273500391,
+        "Edema": 0.7732816591705216,
+        "Effusion": 0.7642397790125429,
+        "Pneumonia": 0.6645379316894005,
+        "Pneumothorax": 0.7376790678125715
+      },
+      "train_sec": 287.6,
+      "val_sec": 43.4
+    },
+    {
+      "epoch": 2,
+      "stage": "full",
+      "train_loss": 0.3216782806362133,
+      "val_mean_auc": 0.8064514531643632,
+      "val_auc": {
+        "Atelectasis": 0.7177604764366775,
+        "Cardiomegaly": 0.8860090220018719,
+        "Consolidation": 0.7282612612612612,
+        "Edema": 0.8529659717964438,
+        "Effusion": 0.8854659849208764,
+        "Pneumonia": 0.7300042139864288,
+        "Pneumothorax": 0.8446932417469825
+      },
+      "train_sec": 836.6,
+      "val_sec": 32.6
+    },
+    {
+      "epoch": 3,
+      "stage": "full",
+      "train_loss": 0.297413820441055,
+      "val_mean_auc": 0.8207570075591616,
+      "val_auc": {
+        "Atelectasis": 0.729107857797979,
+        "Cardiomegaly": 0.8884730800901888,
+        "Consolidation": 0.741540994776289,
+        "Edema": 0.8600075422789749,
+        "Effusion": 0.8917057908332946,
+        "Pneumonia": 0.7608565792965164,
+        "Pneumothorax": 0.8736072078408881
+      },
+      "train_sec": 831.8,
+      "val_sec": 32.6
+    },
+    {
+      "epoch": 4,
+      "stage": "full",
+      "train_loss": 0.28636418901001087,
+      "val_mean_auc": 0.8249015662540938,
+      "val_auc": {
+        "Atelectasis": 0.7337910246758235,
+        "Cardiomegaly": 0.8904766889951056,
+        "Consolidation": 0.7481109596991949,
+        "Edema": 0.8629408622166738,
+        "Effusion": 0.8921337977380942,
+        "Pneumonia": 0.770119250375339,
+        "Pneumothorax": 0.8767383800784256
+      },
+      "train_sec": 830.3,
+      "val_sec": 32.5
+    },
+    {
+      "epoch": 5,
+      "stage": "full",
+      "train_loss": 0.2740489845944268,
+      "val_mean_auc": 0.8263091526503229,
+      "val_auc": {
+        "Atelectasis": 0.7366684432483797,
+        "Cardiomegaly": 0.8873850699983803,
+        "Consolidation": 0.7528305700658643,
+        "Edema": 0.8607688475505932,
+        "Effusion": 0.8930074645908597,
+        "Pneumonia": 0.7704072308446002,
+        "Pneumothorax": 0.8830964422535832
+      },
+      "train_sec": 833.2,
+      "val_sec": 32.7
+    },
+    {
+      "epoch": 6,
+      "stage": "full",
+      "train_loss": 0.2590361088958145,
+      "val_mean_auc": 0.823842765716441,
+      "val_auc": {
+        "Atelectasis": 0.7346339365891695,
+        "Cardiomegaly": 0.886459887717171,
+        "Consolidation": 0.7512283039341863,
+        "Edema": 0.860529600849939,
+        "Effusion": 0.8909093365855615,
+        "Pneumonia": 0.7660863491322378,
+        "Pneumothorax": 0.8770519452068208
+      },
+      "train_sec": 826.8,
+      "val_sec": 32.5
+    },
+    {
+      "epoch": 7,
+      "stage": "full",
+      "train_loss": 0.24189905736287495,
+      "val_mean_auc": 0.817603452397966,
+      "val_auc": {
+        "Atelectasis": 0.7285617987180878,
+        "Cardiomegaly": 0.8794810265561026,
+        "Consolidation": 0.7421993590228884,
+        "Edema": 0.858745206101313,
+        "Effusion": 0.8863261146604694,
+        "Pneumonia": 0.757451633748195,
+        "Pneumothorax": 0.8704590279787062
+      },
+      "train_sec": 824.3,
+      "val_sec": 32.4
+    },
+    {
+      "epoch": 8,
+      "stage": "full",
+      "train_loss": 0.23208237726210837,
+      "val_mean_auc": 0.814530879373008,
+      "val_auc": {
+        "Atelectasis": 0.7256572726780812,
+        "Cardiomegaly": 0.8776864179860863,
+        "Consolidation": 0.7377280641986524,
+        "Edema": 0.8570024105850844,
+        "Effusion": 0.8842300726408715,
+        "Pneumonia": 0.7533614826307837,
+        "Pneumothorax": 0.8660504348914974
+      },
+      "train_sec": 822.2,
+      "val_sec": 32.0
+    }
+  ]
+}

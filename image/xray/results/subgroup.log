@@ -1,0 +1,34 @@
+[그룹 크기와 양성 비율]
+                   n  Atelectasis  Cardiomegaly  Consolidation  Edema  Effusion  Pneumonia  Pneumothorax
+View Position                                                                                           
+AP             14500        0.132         0.044          0.098  0.058     0.200      0.027         0.077
+PA             11096        0.123         0.038          0.035  0.007     0.158      0.015         0.140 
+
+                    n  Atelectasis  Cardiomegaly  Consolidation  Edema  Effusion  Pneumonia  Pneumothorax
+Patient Gender                                                                                           
+F               10714        0.127         0.049          0.072  0.038     0.179      0.021         0.115
+M               14882        0.129         0.036          0.070  0.035     0.184      0.022         0.096 
+
+           n  Atelectasis  Cardiomegaly  Consolidation  Edema  Effusion  Pneumonia  Pneumothorax
+age                                                                                             
+<40     8290        0.095         0.049          0.066  0.041     0.157      0.028         0.110
+40-59  11224        0.140         0.040          0.074  0.038     0.188      0.019         0.099
+60+     6079        0.152         0.035          0.072  0.026     0.205      0.019         0.106 
+
+[공통 7개 평균 AUROC, 그룹별]
+                                       all  view=AP  view=PA   sex=F   sex=M  age=<40  age=40-59  age=60+
+run                                                                                                      
+chexpert_convnext_tiny_f1_s42       0.7938   0.7631   0.8070  0.7882  0.7978   0.8059     0.7874   0.7838
+chexpert_convnext_tiny_scratch_s42  0.7365   0.7046   0.7529  0.7280  0.7428   0.7437     0.7326   0.7308
+chexpert_vit_small_f1_s42           0.7856   0.7565   0.7947  0.7748  0.7929   0.7972     0.7762   0.7830
+chexpert_vit_small_scratch_s42      0.6994   0.6775   0.6960  0.6909  0.7055   0.7061     0.6980   0.6903 
+
+[음성 사진에서 촬영 방식(AP vs PA)을 가르는 AUROC — 0.5면 촬영 방식을 안 봄]
+                                    Atelectasis  Cardiomegaly  Consolidation  Edema  Effusion  Pneumonia  Pneumothorax   mean
+run                                                                                                                          
+chexpert_convnext_tiny_f1_s42             0.585         0.709          0.710  0.923     0.584      0.614         0.422  0.650
+chexpert_convnext_tiny_scratch_s42        0.643         0.690          0.682  0.871     0.593      0.446         0.513  0.634
+chexpert_vit_small_f1_s42                 0.577         0.635          0.724  0.891     0.588      0.583         0.477  0.639
+chexpert_vit_small_scratch_s42            0.642         0.650          0.641  0.824     0.630      0.345         0.490  0.603
+
+[saved] /kaggle/working/subgroup_nih_test.csv

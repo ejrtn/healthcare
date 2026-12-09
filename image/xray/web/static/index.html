@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흉부 X-ray 판독 보조 데모</title>
+<script src="/config.js"></script>
+<style>
+  :root {
+    --bg: #f4f6f8; --panel: #ffffff; --fg: #1c2430; --muted: #66707d; --line: #dde2e8;
+    --accent: #2563a8; --accent-soft: #e3edf8; --pos: #c2410c; --ok: #15803d; --bad: #b91c1c;
+    --bar: #2563a8; --warn-bg: #fff7e6; --warn-fg: #8a5a00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c; --panel: #1b2129; --fg: #e3e8ee; --muted: #9aa4b0; --line: #2c343e;
+      --accent: #6ea8e8; --accent-soft: #1f2e40; --pos: #fb923c; --ok: #4ade80; --bad: #f87171;
+      --bar: #6ea8e8; --warn-bg: #2b2416; --warn-fg: #e9c27a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 14px/1.5 "Pretendard", "Malgun Gothic", system-ui, sans-serif; }
+  header { padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--panel);
+           display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; }
+  header h1 { margin: 0; font-size: 18px; }
+  header .model { color: var(--muted); font-size: 13px; }
+  .warn { background: var(--warn-bg); color: var(--warn-fg); padding: 8px 20px; font-size: 13px; }
+  main { display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 16px; padding: 16px; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); padding: 10px; } }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0; }
+  .tabs { display: flex; gap: 4px; margin-bottom: 12px; }
+  .tabs button { flex: 1; padding: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg);
+                 border-radius: 6px; cursor: pointer; font: inherit; }
+  .tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  label.f { display: block; font-size: 12px; color: var(--muted); margin: 8px 0 3px; }
+  select, input[type=text], input[type=number] { width: 100%; padding: 6px 8px; border: 1px solid var(--line);
+         border-radius: 6px; background: var(--panel); color: var(--fg); font: inherit; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .btn { padding: 8px 12px; border: 1px solid var(--accent); background: var(--accent); color: #fff;
+         border-radius: 6px; cursor: pointer; font: inherit; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .list { margin-top: 10px; border: 1px solid var(--line); border-radius: 6px; max-height: 62vh; overflow: auto; }
+  .list .it { padding: 7px 10px; border-bottom: 1px solid var(--line); cursor: pointer; display: grid;
+              grid-template-columns: 1fr auto; gap: 2px 8px; }
+  .list .it:hover, .list .it.on { background: var(--accent-soft); }
+  .list .it .nm { font-variant-numeric: tabular-nums; }
+  .list .it .sub { grid-column: 1 / -1; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+  .list .it .del { padding: 1px 8px; border: 1px solid var(--line); background: transparent; color: var(--muted);
+                   border-radius: 4px; cursor: pointer; font: inherit; font-size: 12px; }
+  .list .it .del[data-armed] { border-color: var(--bad); color: var(--bad); }
+  .pager { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 6px; color: var(--muted); font-size: 12px; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .viewer { display: grid; grid-template-columns: auto minmax(440px, 1fr); gap: 18px; align-items: start; }
+  @media (max-width: 1340px) { .viewer { grid-template-columns: minmax(0, 1fr); } }
+  .viewer > div { min-width: 0; }
+  td.lb { white-space: nowrap; } td.lb small { display: block; color: var(--muted); font-size: 11px; }
+  canvas { width: 448px; max-width: 100%; aspect-ratio: 1; border-radius: 6px; background: #000; display: block; }
+  .ctrl { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-top: 8px; font-size: 13px; }
+  .meta { margin: 0 0 10px; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+  .meta b { color: var(--fg); font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 7px 8px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; }
+  th { color: var(--muted); font-weight: 500; font-size: 12px; }
+  tbody tr { cursor: pointer; }
+  tbody tr:hover, tbody tr.on { background: var(--accent-soft); }
+  .bar { position: relative; height: 8px; background: var(--line); border-radius: 4px; min-width: 80px; }
+  .bar i { position: absolute; inset: 0 auto 0 0; background: var(--bar); border-radius: 4px; }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+  .err { color: var(--bad); font-size: 13px; margin-top: 8px; white-space: pre-wrap; }
+  .tablewrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>흉부 X-ray 판독 보조 데모</h1>
+  <span class="model" id="modelInfo">모델 서버 연결 중…</span>
+</header>
+<div class="warn">연구·포트폴리오용 데모입니다. 진단에 쓰지 마세요. 올린 사진은 이 서버의 uploads 폴더에 224×224로 저장됩니다.</div>
+
+<main>
+  <section class="panel">
+    <div class="tabs">
+      <button id="tabUp" class="on">업로드</button>
+      <button id="tabHist">업로드 목록</button>
+    </div>
+
+    <div id="paneUp">
+      <label class="f">사진 (PNG · JPG · NPY)</label>
+      <input id="fImg" type="file" accept=".png,.jpg,.jpeg,.npy">
+      <div id="idxBox" hidden>
+        <label class="f">npy 안의 몇 번째 사진 (0부터)</label>
+        <input id="fIdx" type="number" min="0" value="0">
+      </div>
+      <div style="margin-top:12px"><button class="btn" id="upBtn">예측</button></div>
+      <div class="hint">
+        올린 사진은 학습 때와 같은 방법으로 224×224로 맞춘 뒤 예측합니다
+        (비율을 유지한 채 긴 변을 224로 줄이고, 남는 곳은 검은색으로 채움).<br>
+        npy: (H, W) 한 장 또는 (N, H, W) 여러 장.
+      </div>
+    </div>
+
+    <div id="paneHist" hidden>
+      <div class="pager" style="margin-top:0">
+        <span id="histInfo"></span>
+        <button class="btn ghost" id="histReload">새로고침</button>
+      </div>
+      <div class="list" id="hist"></div>
+      <div class="hint">항목을 누르면 저장된 결과를 다시 봅니다 (모델을 다시 돌리지 않음).</div>
+    </div>
+    <div class="err" id="err"></div>
+  </section>
+
+  <section class="panel" id="out">
+    <div class="empty">왼쪽에서 사진을 올리거나 목록에서 고르세요.</div>
+  </section>
+</main>
+
+<script>
+const API = window.XRAY_API_URL || "http://localhost:8001";
+const $ = (id) => document.getElementById(id);
+const KO = { Atelectasis: "무기폐", Cardiomegaly: "심비대", Consolidation: "경화", Edema: "부종",
+             Effusion: "흉수", Pneumonia: "폐렴", Pneumothorax: "기흉" };
+let INFO = null, current = null, camLabel = 0, opacity = 0.45, showCam = true;
+
+async function api(path, opts) {
+  const r = await fetch(API + path, opts);
+  if (!r.ok) { let m = r.statusText; try { m = (await r.json()).detail || m; } catch {} throw new Error(m); }
+  return r.json();
+}
+function showErr(e) { $("err").textContent = e ? String(e.message || e) : ""; }
+
+async function init() {
+  try { INFO = await api("/info"); }
+  catch (e) { $("modelInfo").textContent = `모델 서버(${API})에 연결하지 못했습니다`; showErr(e); return; }
+  $("modelInfo").textContent = `${INFO.model} · best epoch ${INFO.best_epoch} · 검증 mAUC ${INFO.val_mean_auc?.toFixed(3)} · ${INFO.device}`;
+  loadHist();
+}
+
+async function predictUpload() {
+  showErr();
+  const f = $("fImg").files[0];
+  if (!f) { showErr("사진 파일을 고르세요"); return; }
+  const fd = new FormData();
+  fd.append("image", f);
+  fd.append("index", $("fIdx").value || 0);
+  busy(); $("upBtn").disabled = true;
+  try { const r = await api("/predict", { method: "POST", body: fd }); render(r); loadHist(r.id); }
+  catch (e) { showErr(e); idle(); }
+  finally { $("upBtn").disabled = false; }
+}
+
+async function loadHist(selected) {
+  try {
+    const r = await api("/uploads");
+    $("histInfo").textContent = `${r.items.length}건`;
+    $("hist").innerHTML = r.items.length ? "" : '<div class="empty">아직 올린 사진이 없습니다</div>';
+    for (const it of r.items) {
+      const d = document.createElement("div");
+      d.className = "it" + (it.id === (selected || current?.id) ? " on" : "");
+      d.dataset.id = it.id;
+      d.innerHTML = `<span class="nm"></span><button class="del" title="기록 지우기">삭제</button><span class="sub"></span>`;
+      const m = it.meta;
+      d.querySelector(".nm").textContent = m.upload + (m.index !== null && m.index !== undefined ? ` [${m.index}]` : "");
+      d.querySelector(".sub").textContent = `${it.created} · 가장 높음 ${it.top.label} ${it.top.p.toFixed(3)}`;
+      d.onclick = () => openHist(it.id);
+      d.querySelector(".del").onclick = (e) => { e.stopPropagation(); askDelete(d, it.id); };
+      $("hist").appendChild(d);
+    }
+  } catch (e) { $("histInfo").textContent = ""; showErr(e); }
+}
+
+async function openHist(id) {
+  showErr(); busy();
+  document.querySelectorAll("#hist .it").forEach(x => x.classList.toggle("on", x.dataset.id === id));
+  try { render(await api(`/uploads/${id}`)); } catch (e) { showErr(e); idle(); }
+}
+
+function askDelete(row, id) {  // 브라우저 confirm 대신 행 안에서 한 번 더 누르게 한다
+  const b = row.querySelector(".del");
+  if (b.dataset.armed) { doDelete(id); return; }
+  b.dataset.armed = 1; b.textContent = "정말 삭제";
+  setTimeout(() => { if (b.isConnected) { delete b.dataset.armed; b.textContent = "삭제"; } }, 3000);
+}
+async function doDelete(id) {
+  try {
+    await api(`/uploads/${id}`, { method: "DELETE" });
+    if (current?.id === id) { current = null; idle(); }
+    loadHist();
+  } catch (e) { showErr(e); }
+}
+
+function busy() { if (!current) $("out").innerHTML = '<div class="empty">예측 중…</div>'; else $("out").style.opacity = .6; }
+function idle() { $("out").style.opacity = 1; if (!current) $("out").innerHTML = '<div class="empty">왼쪽에서 사진을 올리거나 목록에서 고르세요.</div>'; }
+
+function render(r) {
+  current = r; $("out").style.opacity = 1;
+  // 처음엔 확률이 가장 높은 질병의 Grad-CAM을 보여준다
+  camLabel = r.preds.reduce((b, x, i, a) => x.p > a[b].p ? i : b, 0);
+  const m = r.meta || {};
+  const metaBits = [`<b>${esc(m.upload)}</b>${m.index !== null && m.index !== undefined ? ` [${m.index} / ${m.n_images}장]` : ""}`];
+  if (m.original_size) metaBits.push(`원본 ${m.original_size.join("×")} → ${m.resized.join("×")}`);
+  if (r.created) metaBits.push(r.created);
+  $("out").innerHTML = `
+    <p class="meta">${metaBits.join(" · ")}</p>
+    <div class="viewer">
+      <div>
+        <canvas id="cv" width="448" height="448"></canvas>
+        <div class="ctrl">
+          <label><input type="checkbox" id="camOn" ${showCam ? "checked" : ""}> Grad-CAM</label>
+          <label>진하기 <input type="range" id="op" min="0" max="1" step="0.05" value="${opacity}"></label>
+          <span id="camName"></span>
+        </div>
+        <div class="hint">빨간 곳 = 그 질병 점수를 올린 곳. 확률이 아주 낮으면 근거가 없어 테두리가 칠해질 수 있으니 해석하지 않습니다.</div>
+      </div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>질병</th><th>확률</th><th></th><th class="num">상위 %</th></tr></thead>
+          <tbody id="tb"></tbody>
+        </table>
+        <div class="hint">모델은 확률이 보정되지 않았으므로 '상위 %'(같은 모델이 NIH test 2.6만 장에 낸 확률 중 순위)를 함께 보세요. 행을 누르면 그 질병의 Grad-CAM을 봅니다.</div>
+      </div>
+    </div>`;
+  const tb = $("tb");
+  r.preds.forEach((x, i) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td class="lb">${x.label}<small>${KO[x.label] || ""}</small></td>
+      <td class="num">${x.p.toFixed(3)}</td><td><div class="bar"><i style="width:${(x.p * 100).toFixed(1)}%"></i></div></td>
+      <td class="num">${x.top_pct === null ? "–" : x.top_pct < 1 ? x.top_pct.toFixed(2) + "%" : x.top_pct.toFixed(1) + "%"}</td>`;
+    tr.onclick = () => { camLabel = i; draw(); };
+    tb.appendChild(tr);
+  });
+  $("camOn").onchange = (e) => { showCam = e.target.checked; draw(); };
+  $("op").oninput = (e) => { opacity = +e.target.value; draw(); };
+  const img = new Image();
+  img.onload = () => { current._img = img; draw(); };
+  img.src = "data:image/png;base64," + r.image_png;
+}
+
+function jet(t) {  // 0~1 → [r, g, b]
+  const c = (x) => Math.max(0, Math.min(1, x));
+  return [c(1.5 - Math.abs(4 * t - 3)), c(1.5 - Math.abs(4 * t - 2)), c(1.5 - Math.abs(4 * t - 1))].map(v => v * 255);
+}
+
+function draw() {
+  if (!current || !current._img) return;
+  const cv = $("cv"), ctx = cv.getContext("2d");
+  ctx.imageSmoothingEnabled = true;
+  ctx.drawImage(current._img, 0, 0, cv.width, cv.height);
+  document.querySelectorAll("#tb tr").forEach((tr, i) => tr.classList.toggle("on", i === camLabel));
+  const x = current.preds[camLabel];
+  $("camName").textContent = `${x.label} (${KO[x.label] || ""}) p=${x.p.toFixed(3)}`;
+  if (!showCam) return;
+  const cam = x.cam, h = cam.length, w = cam[0].length;
+  const small = document.createElement("canvas"); small.width = w; small.height = h;
+  const sctx = small.getContext("2d"), id = sctx.createImageData(w, h);
+  for (let i = 0; i < h; i++) for (let j = 0; j < w; j++) {
+    const t = cam[i][j], [r, g, b] = jet(t), k = (i * w + j) * 4;
+    id.data[k] = r; id.data[k + 1] = g; id.data[k + 2] = b; id.data[k + 3] = 255 * opacity * (0.25 + 0.75 * t);
+  }
+  sctx.putImageData(id, 0, 0);
+  ctx.drawImage(small, 0, 0, cv.width, cv.height);  // 브라우저가 부드럽게 키움
+}
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function tab(up) {
+  $("tabUp").classList.toggle("on", up); $("tabHist").classList.toggle("on", !up);
+  $("paneUp").hidden = !up; $("paneHist").hidden = up;
+  if (!up) loadHist();
+}
+$("tabUp").onclick = () => tab(true);
+$("tabHist").onclick = () => tab(false);
+$("histReload").onclick = () => loadHist();
+$("fImg").onchange = () => { const f = $("fImg").files[0]; $("idxBox").hidden = !(f && f.name.toLowerCase().endsWith(".npy")); };
+$("upBtn").onclick = predictUpload;
+init();
+</script>
+</body>
+</html>

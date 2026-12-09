@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Pneumonia,p_Pneumonia
+tp,00014197_002.png,Infiltration|Pneumonia,AP,58,M,1.0,0.84972197
+tp,00016705_003.png,Pneumonia,PA,24,M,1.0,0.83867973
+tp,00013992_028.png,Edema|Infiltration|Pneumonia,AP,60,M,1.0,0.8095773
+tp,00019150_002.png,Infiltration|Pneumonia,AP,69,M,1.0,0.76699245
+fp,00017138_018.png,No Finding,AP,23,M,0.0,0.9036349
+fp,00013670_080.png,Consolidation|Infiltration|Mass,AP,56,M,0.0,0.8984105
+fp,00013670_055.png,Consolidation|Infiltration,AP,56,M,0.0,0.87883514
+fp,00013670_085.png,Infiltration,AP,56,M,0.0,0.85776806
+fn,00016607_040.png,Infiltration|Pneumonia,PA,64,M,1.0,0.0015487612
+fn,00013285_027.png,Atelectasis|Consolidation|Pneumonia,AP,17,M,1.0,0.00198004
+fn,00010071_004.png,Atelectasis|Emphysema|Pneumonia|Pneumothorax,PA,35,F,1.0,0.0031358358
+fn,00004808_003.png,Atelectasis|Pneumonia,PA,31,M,1.0,0.0032986512
+tn,00016508_033.png,Fibrosis|Infiltration,AP,51,F,0.0,0.0002098831
+tn,00011831_005.png,Pneumothorax,AP,57,F,0.0,0.00037409563
+tn,00026132_006.png,Effusion|Infiltration|Pneumothorax,AP,29,M,0.0,0.00038147115
+tn,00016607_004.png,No Finding,PA,63,M,0.0,0.00039204178

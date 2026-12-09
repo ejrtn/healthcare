@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Pneumothorax,p_Pneumothorax
+tp,00013111_064.png,Emphysema|Pneumothorax,PA,21,M,1.0,0.99959236
+tp,00013310_047.png,Infiltration|Pneumothorax,AP,58,M,1.0,0.9994766
+tp,00018055_008.png,Emphysema|Pneumothorax,AP,64,M,1.0,0.99916387
+tp,00010012_035.png,Consolidation|Emphysema|Pneumothorax,AP,53,M,1.0,0.99913067
+fp,00008008_037.png,No Finding,PA,24,F,0.0,0.9990226
+fp,00010767_015.png,Effusion|Emphysema,PA,57,M,0.0,0.99801993
+fp,00010071_005.png,No Finding,PA,35,F,0.0,0.99750805
+fp,00020671_004.png,Effusion,PA,39,M,0.0,0.99690056
+fn,00023228_003.png,Atelectasis|Infiltration|Pneumothorax,PA,62,M,1.0,0.00092900335
+fn,00003028_070.png,Effusion|Pneumothorax,AP,58,F,1.0,0.0011695103
+fn,00020772_014.png,Pneumothorax,PA,72,F,1.0,0.0013045066
+fn,00000116_012.png,Pneumothorax,AP,75,F,1.0,0.0013617034
+tn,00000032_031.png,Cardiomegaly|Infiltration,AP,55,F,0.0,9.028038e-05
+tn,00006304_013.png,Cardiomegaly|Effusion|Nodule,AP,67,F,0.0,9.83812e-05
+tn,00006481_019.png,No Finding,AP,52,M,0.0,0.00017952797
+tn,00013625_055.png,Infiltration,AP,66,M,0.0,0.00020027376

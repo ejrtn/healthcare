@@ -1,0 +1,19 @@
+[nih_test] 25596장, 평가 라벨 7개 (공통 7개)
+   mAUC 전체 0.7856 | 공통7 0.7856 [0.7780, 0.7922]
+     Atelectasis    0.748  (양성 3279)
+     Cardiomegaly   0.8702  (양성 1069)
+     Consolidation  0.7316  (양성 1815)
+     Edema          0.801  (양성 925)
+     Effusion       0.8209  (양성 4658)
+     Pneumonia      0.6902  (양성 555)
+     Pneumothorax   0.8376  (양성 2665)
+[chexpert_valid] 202장, 평가 라벨 7개 (공통 7개)
+   mAUC 전체 0.8384 | 공통7 0.8384 [0.7840, 0.8919]
+     Atelectasis    0.7935  (양성 75)
+     Cardiomegaly   0.8329  (양성 66)
+     Consolidation  0.9147  (양성 32)
+     Edema          0.9225  (양성 42)
+     Effusion       0.926  (양성 64)
+     Pneumonia      0.7336  (양성 8)
+     Pneumothorax   0.7458  (양성 7)
+[saved] /kaggle/working/xray_runs/chexpert_vit_small_f1_s42/eval_results.json

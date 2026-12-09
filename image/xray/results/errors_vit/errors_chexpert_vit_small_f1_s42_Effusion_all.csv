@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Effusion,p_Effusion
+tp,00017036_007.png,Cardiomegaly|Effusion|Mass,PA,27,M,1.0,0.99973255
+tp,00025252_000.png,Effusion,PA,30,M,1.0,0.9996567
+tp,00021181_001.png,Atelectasis|Consolidation|Effusion|Mass,PA,58,F,1.0,0.9993761
+tp,00009437_007.png,Effusion|Pneumothorax,PA,38,F,1.0,0.99936634
+fp,00017036_002.png,No Finding,PA,27,M,0.0,0.99943846
+fp,00026098_006.png,No Finding,PA,42,M,0.0,0.99932015
+fp,00021840_010.png,No Finding,PA,59,F,0.0,0.9992848
+fp,00017036_024.png,No Finding,AP,29,M,0.0,0.9992175
+fn,00020438_002.png,Effusion,AP,29,M,1.0,0.002673006
+fn,00019018_023.png,Cardiomegaly|Effusion,AP,27,M,1.0,0.0030994155
+fn,00003064_029.png,Atelectasis|Effusion,AP,35,M,1.0,0.0034698907
+fn,00004381_032.png,Consolidation|Effusion,AP,25,M,1.0,0.0036076165
+tn,00029878_001.png,No Finding,AP,20,F,0.0,0.0007613258
+tn,00007728_005.png,No Finding,AP,33,M,0.0,0.0009888597
+tn,00025521_001.png,No Finding,AP,30,F,0.0,0.0011116682
+tn,00011557_002.png,No Finding,AP,36,M,0.0,0.0011879054

@@ -1,0 +1,17 @@
+kind,Image Index,Finding Labels,View Position,Patient Age,Patient Gender,y_Atelectasis,p_Atelectasis
+tp,00015018_005.png,Atelectasis|Infiltration,PA,39,M,1.0,0.93732566
+tp,00014116_002.png,Atelectasis|Infiltration,AP,54,M,1.0,0.9313377
+tp,00028572_011.png,Atelectasis|Emphysema|Pneumothorax,PA,54,M,1.0,0.9273633
+tp,00002856_017.png,Atelectasis|Cardiomegaly|Effusion,AP,52,F,1.0,0.9183339
+fp,00018412_003.png,No Finding,PA,63,M,0.0,0.9410069
+fp,00019271_045.png,No Finding,AP,55,M,0.0,0.93306583
+fp,00002101_004.png,No Finding,PA,59,M,0.0,0.9175984
+fp,00030446_000.png,No Finding,PA,78,F,0.0,0.90312344
+fn,00013150_005.png,Atelectasis,PA,48,F,1.0,0.00189692
+fn,00016719_005.png,Atelectasis|Nodule,PA,51,F,1.0,0.0031480708
+fn,00016267_000.png,Atelectasis,PA,57,M,1.0,0.0035106489
+fn,00003528_064.png,Atelectasis,PA,47,M,1.0,0.003839395
+tn,00029056_002.png,No Finding,AP,19,M,0.0,0.00071802974
+tn,00028526_021.png,No Finding,AP,34,M,0.0,0.00079783343
+tn,00009889_003.png,No Finding,PA,24,M,0.0,0.00084264233
+tn,00029056_003.png,No Finding,AP,19,M,0.0,0.0008492455
