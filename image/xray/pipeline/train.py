@@ -16,6 +16,9 @@ test 세트(NIH 공식 test, CheXpert)는 여기서 전혀 보지 않는다 → 
   python train.py --model convnext_tiny --no-pretrained --epochs 30
   → 실행 이름 chexpert_convnext_tiny_scratch_s42
 
+seed 반복 (학습 무작위성만 바꾸고 검증 분할은 seed 42와 같게)
+  python train.py --model convnext_tiny --seed 43 --split-seed 42   → chexpert_convnext_tiny_f1_s43
+
 나눠서 학습 (Kaggle 세션 12시간 제한)
   매 epoch 끝, 그리고 --time-limit-hours가 지난 순간(epoch 중간이라도) last.pt를 저장한다.
   last.pt = 모델 + optimizer + 몇 번째 epoch의 몇 번째 batch까지 했는지.
@@ -65,6 +68,8 @@ def parse_args():
                     help="common: 두 데이터셋 공통 질병 7개만 학습 / all: 학습 데이터셋의 14개 전부")
     ap.add_argument("--val-frac", type=float, default=0.1)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--split-seed", type=int, default=None,
+                    help="검증셋 환자 분할 seed (없으면 --seed). seed 반복에서 분할은 고정하고 학습 무작위성만 바꿀 때 42")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--limit", type=int, default=0, help="빠른 확인용: 앞에서 N장만 사용")
     ap.add_argument("--resume", default=None, help="이전 세션의 last.pt 경로 → 이어서 학습")
@@ -170,7 +175,8 @@ def main():
     print(f"[labels] {len(labels)}개: {labels}")
     if args.limit:
         df = df.sample(n=min(args.limit, len(df)), random_state=args.seed).reset_index(drop=True)
-    tr_df, va_df = data.patient_split(df, args.val_frac, args.seed)
+    split_seed = args.seed if getattr(args, "split_seed", None) is None else args.split_seed
+    tr_df, va_df = data.patient_split(df, args.val_frac, split_seed)
     va_df[["img_path", "patient"]].to_csv(os.path.join(out, "val_split.csv"), index=False)
     print(f"[data] {args.train_set} train {len(tr_df)}장 / val {len(va_df)}장 "
           f"(환자 {tr_df.patient.nunique()} / {va_df.patient.nunique()}명)")

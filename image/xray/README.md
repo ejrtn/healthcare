@@ -240,6 +240,18 @@ python $CODE/compare.py $R/cnn/preds_nih_test.csv $R/vit/preds_nih_test.csv
 python $CODE/compare.py $R/cnn/preds_chexpert_valid.csv $R/vit/preds_chexpert_valid.csv
 ```
 
+**세션 D: seed 반복** (T4×2, 세션 하나)
+사전학습 CNN과 ViT를 seed 43, 44로 다시 학습하고 평가한다. GPU 0은 CNN, GPU 1은 ViT를 동시에 돌린다.
+검증 분할은 seed 42와 같게 고정해(`--split-seed 42`) 학습 무작위성(헤드 초기값, 섞는 순서, 증강, dropout)만 바뀐다.
+```bash
+!bash /kaggle/input/datasets/yoodeoksu/python-code/run_seeds.sh
+```
+끝나면 `xray_runs/chexpert_*_f1_s43`, `_s44` 폴더의 csv·json을 `results/`에 넣고 로컬에서 정리한다.
+```bash
+python pipeline/seeds.py --runs results --seeds 42 43 44                    # NIH test
+python pipeline/seeds.py --runs results --seeds 42 43 44 --set chexpert_valid
+```
+
 빠른 확인(경로·속도)은 학습 명령에 `--limit 2000 --epochs 2 --run-name smoke`를 붙인다.
 
 결과 파일:
