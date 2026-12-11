@@ -16,8 +16,10 @@
 API
   GET  /api/status    모델 상태
   GET  /api/examples  평가 질문 530개 (qid, 직접/간접, 유형, dev/test)
-  POST /api/ask       {question, router_lora, select_lora, age_rule} → 단계별 결과
-                      질문이 평가 질문과 글자까지 같으면 정답과 비교한 점수도 준다
+  POST /api/ask       {question, router_lora, select_lora, age_rule, conversation, context} → 단계별 결과
+                      context: 직전 응답의 conversation.context를 그대로 → 이어지는 대화
+                      되물으면 conversation.clarify.options[].question 중 하나를 같은 context로 다시 보낸다
+                      이전 대화 없이 평가 질문과 글자까지 같으면 정답과 비교한 점수도 준다
 """
 import json
 import os
@@ -51,11 +53,28 @@ with open(os.path.join(ROOT, "data", "eval", "e2e_v1.jsonl"), encoding="utf-8") 
 BY_TEXT = {q["question"].strip(): q for q in EVAL}
 
 
+class Turn(BaseModel):
+    """이전 턴 하나 (서버가 직전 응답의 conversation.context로 준 것을 화면이 그대로 돌려보냄)"""
+    q: str = Field(max_length=400)
+    calls: list[dict] = Field(default_factory=list, max_length=4)
+    results: list[dict] = Field(default_factory=list, max_length=4)
+
+
+class Pending(BaseModel):
+    """직전 응답이 되물은 것 (conversation.clarify.pending을 그대로 돌려보냄). 이번 입력을 그 답으로 본다"""
+    question: str = Field(max_length=400)
+    input: str = Field(max_length=100)
+    asks: int = Field(default=1, ge=1, le=10)
+
+
 class Ask(BaseModel):
     question: str = Field(min_length=2, max_length=300)
     router_lora: bool = True
     select_lora: bool = True
     age_rule: bool = True
+    conversation: bool = True       # 이어지는 대화 + 되묻기·다시 찾기 규칙. 끄면 평가와 같은 질문 하나짜리
+    context: list[Turn] = Field(default_factory=list, max_length=4)
+    pending: Pending | None = None   # 되묻기에 대한 답일 때만 (약 이름을 다시 쓰거나 '모르겠어')
 
 
 @app.get("/")
@@ -78,4 +97,9 @@ def ask(req: Ask):  # def(동기) → FastAPI가 스레드에서 돌려 서버�
     if pipe.status["state"] != "ready":
         raise HTTPException(503, f"모델 상태: {pipe.status['state']} {pipe.status.get('error') or ''}")
     q = req.question.strip()
-    return pipe.ask(q, req.router_lora, req.select_lora, req.age_rule, gold=BY_TEXT.get(q))
+    ctx = [t.model_dump() for t in req.context] if req.conversation else []
+    if len(json.dumps(ctx, ensure_ascii=False)) > 8000:
+        raise HTTPException(413, "이전 대화가 너무 깁니다. 대화를 새로 시작하세요.")
+    gold = None if ctx else BY_TEXT.get(q)  # 정답 비교는 첫 질문(이전 대화 없음)일 때만
+    return pipe.ask(q, req.router_lora, req.select_lora, req.age_rule, gold=gold, context=ctx, conversation=req.conversation,
+                    pending=req.pending.model_dump() if req.pending else None)

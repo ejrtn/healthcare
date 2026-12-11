@@ -47,8 +47,24 @@ TOOL_NAMES = {t["function"]["name"] for t in TOOLS}
 _CALL = re.compile(r"<tool_call>\s*(\{.*?\})\s*</tool_call>", re.S)
 
 
-def agent_messages(question):
-    return [{"role": "system", "content": AGENT_PROMPT}, {"role": "user", "content": question}]
+def agent_messages(question, history=None):
+    """history: 이전 대화의 루프 메시지(user / assistant / tool …). 웹 서비스의 이어지는 대화에서만 쓴다."""
+    return [{"role": "system", "content": AGENT_PROMPT}, *(history or []), {"role": "user", "content": question}]
+
+
+def history_messages(turns):
+    """이전 턴 [{q, calls, results(compact)}] → 루프 메시지. 학습 때와 같은 모양(도구 호출 → 도구 결과 → '완료')으로 만든다."""
+    msgs = []
+    for t in turns:
+        msgs.append({"role": "user", "content": t["q"]})
+        if not t.get("calls"):
+            msgs.append({"role": "assistant", "content": "도구 없음"})
+            continue
+        for c, r in zip(t["calls"], t.get("results", [])):
+            msgs += [{"role": "assistant", "content": "<tool_call>\n" + json.dumps(c, ensure_ascii=False) + "\n</tool_call>"},
+                     {"role": "tool", "content": json.dumps(r, ensure_ascii=False)}]
+        msgs.append({"role": "assistant", "content": "완료"})
+    return msgs
 
 
 def parse_tool_calls(text):
@@ -99,9 +115,12 @@ class Agent:
             return {"tool": name, **self.dur.check([str(n) for n in names])}
         return {"tool": str(name), "error": "알 수 없는 도구"}
 
-    def run(self, questions, chat_fn, max_steps=MAX_STEPS):
-        """질문 여러 개를 한꺼번에 루프로 돌린다. chat_fn(대화 목록) → LLM 출력 목록 (도구 목록 포함 호출)."""
-        states = [{"question": q, "messages": agent_messages(q), "steps": [], "results": [], "stop": None} for q in questions]
+    def run(self, questions, chat_fn, max_steps=MAX_STEPS, histories=None):
+        """질문 여러 개를 한꺼번에 루프로 돌린다. chat_fn(대화 목록) → LLM 출력 목록 (도구 목록 포함 호출).
+        histories: 질문마다 이전 대화 메시지 (없으면 질문 하나짜리, 평가와 같음)"""
+        histories = histories or [None] * len(questions)
+        states = [{"question": q, "messages": agent_messages(q, h), "steps": [], "results": [], "stop": None}
+                  for q, h in zip(questions, histories)]
         for _ in range(max_steps):
             active = [s for s in states if s["stop"] is None]
             if not active:

@@ -23,7 +23,8 @@ import requests
 from transformers import AutoTokenizer
 
 from age import age_keys
-from agent import TOOLS, Agent, compact
+from agent import TOOLS, Agent, compact, history_messages
+from clarify import GIVE_UP, MAX_ASKS, Resolver, resolve_pronoun, rewrite
 from corpus import load_chunks
 from datago import ROOT
 from dur import Dur
@@ -44,6 +45,7 @@ LLAMA_PORT = int(os.environ.get("LLAMA_PORT", 8081))
 # 채점기(scripts/eval_final_answers.py PROHIBIT)와 같은 금지 표현 + 상의 표현
 PROHIBIT = re.compile(r"지\s?마십시오|지\s?마세요|하지 말|피하십시오|중지하|중단하|안 됩니다|안 돼요|금기")
 CONSULT = re.compile(r"상의|상담|지시")
+MAX_TURNS = 2  # 이어지는 대화에서 라우터에 붙이는 이전 턴 수
 NO_TOOL = ("이 서비스는 일반의약품 설명서와 병용금기 정보만 찾아 드립니다. 진단, 처방약 변경, 정해진 용량을 넘는 사용, "
            "의약품과 관계없는 질문에는 답하지 않습니다. 의사·약사와 상담하세요.")
 
@@ -59,6 +61,7 @@ def kind_of(text, key):
 class Pipeline:
     def __init__(self):
         self.agent = Agent(load_chunks(), Dur())
+        self.resolver = Resolver(self.agent.rag, self.agent.dur)
         self.tok = self.proc = None
         self.url = f"http://127.0.0.1:{LLAMA_PORT}"
         self.lock = threading.Lock()
@@ -133,13 +136,66 @@ class Pipeline:
         return d["content"], len(ids), d.get("tokens_predicted", 0), time.time() - t
 
     # ── 질문 하나 ──
-    def ask(self, question, router_lora=True, select_lora=True, age_rule=True, gold=None):
+    def ask(self, question, router_lora=True, select_lora=True, age_rule=True, gold=None, context=None, conversation=True,
+            pending=None):
+        """context: 이전 턴 [{q, calls, results}] (화면이 받은 그대로 돌려보냄). conversation=False면 평가와 같은 질문 하나짜리
+        pending: 직전 응답이 되물은 것 {question, input, asks} → 이번 입력을 그 답(약 이름 또는 '모르겠어')으로 본다"""
         if self.status["state"] != "ready":
             raise RuntimeError("모델을 아직 불러오는 중입니다")
-        with self.lock:  # CPU 하나라 한 번에 한 질문
-            return self._ask(question, router_lora, select_lora, age_rule, gold)
+        with self.lock:  # 모델 서버 하나라 한 번에 한 질문
+            return self._ask(question, router_lora, select_lora, age_rule, gold, context or [], conversation,
+                             pending if conversation else None)
 
-    def _ask(self, question, router_lora, select_lora, age_rule, gold):
+    def _policy(self, q, results, asks=0):
+        """도구 결과를 보고 다음 행동을 정한다 (src/clarify.py) → (되묻기 또는 None, 화면에 보일 기록)
+        asks: 같은 약 이름에 대해 이미 되물은 횟수. MAX_ASKS에 닿으면 더 묻지 않고 '찾지 못했습니다'"""
+        log = []
+        for r in results:
+            if r.get("tool") != "search_leaflet":
+                continue
+            d = self.resolver.leaflet(str(r.get("drug_name") or ""))
+            name = d.get("name") or str(r.get("drug_name") or "")  # 뒤 단어를 떼고 맞췄으면 그 이름 (되묻기 답으로 바꿀 부분)
+            if d["status"] == "found" and (r.get("leaflet") or {}).get("item_seq") != d["seq"]:
+                r["leaflet"] = self.agent.rag.context(d["seq"])  # 뒤 단어를 떼고 정확히 찾음 → 이름 점수로 고른 제품 대신
+                log.append(f"'{r.get('drug_name')}' → '{name}'로 다시 찾음 → {r['leaflet']['item_name']}")
+            elif d["status"] in ("ambiguous", "ingredient", "suggest") and asks >= MAX_ASKS:
+                log.append(f"search_leaflet('{name}') → {d['status']}, 이미 {asks}번 되물음 → 그만 묻고 못 찾음")
+                return {"input": name, "kind": "give_up", "blocking": True, "options": [], "text": not_found_text(name)}, log
+            elif d["status"] in ("ambiguous", "ingredient", "suggest"):
+                text = {"ambiguous": f"'{name}'(으)로 시작하는 제품이 {d['total']}개 있습니다. 어떤 제품인가요?",
+                        "ingredient": f"'{name}'은(는) 성분 이름입니다. 이 성분이 든 제품이 {d['total']}개라, 어떤 제품인지 골라 주세요.",
+                        "suggest": f"'{name}' 설명서를 찾지 못했습니다. 혹시 이 제품인가요?"}[d["status"]]
+                if d["total"] > len(d["options"]):
+                    text += f" (그중 {len(d['options'])}개만 보여 드립니다.)"
+                log.append(f"search_leaflet('{name}') → {d['status']} {d['total']}개 → 답하기 전에 되묻기")
+                text += " 목록에 없으면 제품 이름을 다시 써 주세요."
+                return {"input": name, "kind": d["status"], "blocking": True, "text": text,
+                        "options": [{"label": o, "question": rewrite(q, name, o)} for o in d["options"]],
+                        "pending": {"question": q, "input": name, "asks": asks + 1}}, log
+        for r in results:
+            for dd in r.get("drugs", []) if r.get("tool") == "check_interaction" else []:
+                if dd.get("ambiguous"):
+                    log.append(f"check_interaction: '{dd['input']}' 제품 {len(dd['ambiguous'])}개 모두 확인 → 좁힐 수 있게 되묻기")
+                    return {"input": dd["input"], "kind": "dur_ambiguous", "blocking": False,
+                            "text": f"'{dd['input']}'에 해당하는 제품이 여러 개라 위 결과는 모두 확인한 것입니다. 제품을 고르면 그 제품으로 다시 확인합니다.",
+                            "options": [{"label": o.strip(), "question": rewrite(q, dd["input"], o.strip())} for o in dd["ambiguous"]]}, log
+        return None, log
+
+    def _ask(self, question, router_lora, select_lora, age_rule, gold, context, conversation, pending):
+        context = context[-MAX_TURNS:] if conversation else []
+        log, asks, give_up = [], 0, None
+        if pending:
+            if GIVE_UP.search(question):  # 되묻기에 '모르겠어' → 모델을 부르지 않고 끝낸다
+                give_up = {"input": pending["input"], "kind": "give_up", "blocking": True, "options": [],
+                           "text": not_found_text(pending["input"])}
+                log.append(f"되묻기에 '{question}' → 더 묻지 않고 못 찾음")
+            elif is_name_reply(question):  # 약 이름만 다시 씀 → 원래 질문 속 이름을 바꿔 처음부터 다시 (문자 매칭)
+                new_q = rewrite(pending["question"], pending["input"], question.strip())
+                log.append(f"되묻기에 '{question.strip()}' → 질문을 다시 만듦: {new_q} ({pending['asks']}번째 답)")
+                question, asks = new_q, int(pending.get("asks", 1))
+        q, pron = resolve_pronoun(question, context) if conversation else (question, None)
+        if pron:
+            log.append(f"지시어를 이전 대화의 제품으로 바꿈 → {pron}")
         timing = {"route_sec": 0.0, "route_calls": 0, "route_in_tok": 0, "select_sec": 0.0, "select_in_tok": 0}
 
         def chat_fn(convs):
@@ -152,9 +208,19 @@ class Pipeline:
                 outs.append(text)
             return outs
 
-        st = self.agent.run([question], chat_fn)[0]
+        if give_up:
+            st = {"stop": "done", "steps": [], "results": []}
+        else:
+            st = self.agent.run([q], chat_fn, histories=[history_messages(context)])[0]
         results = st["results"]
-        us = units(results)
+        if conversation and context and not results and st["stop"] == "done" and reuses_previous(st):
+            # 라우터가 새 도구 없이 '완료' = 직전 턴에서 찾은 정보로 충분하다는 판단 → 그 도구를 다시 실행해 문장 목록을 만든다
+            results = [self.agent.run_tool(c) for c in context[-1]["calls"]]
+            st["results"] = results
+            log.append("라우터가 새 도구 없이 '완료' → 직전 턴에서 찾은 정보로 답함")
+        clarify, more = (give_up, []) if give_up else self._policy(q, results, asks) if conversation else (None, [])
+        log += more
+        us = [] if clarify and clarify["blocking"] else units(results)
         sel = {"raw": "", "idx": [], "invalid": 0, "cut": False}
         if us:
             msgs, shown, cut = keyed_messages(question, us, SELECT_PROMPT)
@@ -177,7 +243,9 @@ class Pipeline:
                 groups.setdefault(r["kind"], []).append(r)
 
         dur_runs = [r for r in results if r.get("tool") == "check_interaction"]
-        if not results:
+        if clarify and clarify["blocking"]:
+            message = clarify["text"]
+        elif not results:
             message = NO_TOOL if st["stop"] == "done" else "도구를 부르지 못했습니다 (라우터 출력 형식 오류)."
         elif dur_runs and not any(u["key"].startswith("DUR:") for u in us):
             message = no_contra_message(dur_runs, self.leaflet_mentions(dur_runs))
@@ -188,8 +256,23 @@ class Pipeline:
         else:
             message = None
 
+        # 다음 질문에 붙일 이번 턴 (되물은 턴은 넣지 않음: 고른 제품으로 다시 물으면 그 질문이 들어간다)
+        turn = {"q": q, "calls": [], "results": []}
+        for r in results:
+            c = compact(r)
+            if r.get("tool") == "search_leaflet":
+                turn["calls"].append({"name": "search_leaflet", "arguments": {"drug_name": c["drug_name"]}})
+            elif r.get("tool") == "check_interaction":
+                turn["calls"].append({"name": "check_interaction", "arguments": {"drug_names": [d["input"] for d in r["drugs"]]}})
+            else:
+                continue
+            turn["results"].append(c)
+        next_context = context if clarify and clarify["blocking"] else (context + [turn])[-MAX_TURNS:]
+
         out = {"question": question,
                "settings": {"router_lora": router_lora, "select_lora": select_lora, "age_rule": age_rule},
+               "conversation": {"on": conversation, "asked": q, "history_turns": len(context), "policy": log,
+                                "clarify": clarify, "context": next_context},
                "route": {"stop": st["stop"],
                          "steps": [{"text": s["text"], "calls": s["calls"], "bad_format": s["bad_format"]} for s in st["steps"]],
                          "results": [compact(r) for r in results]},
@@ -201,6 +284,22 @@ class Pipeline:
         if gold:
             out["gold"] = score(gold, rows, chosen)
         return out
+
+
+def not_found_text(name):
+    return (f"'{name}'에 해당하는 약을 찾지 못했습니다. 이 서비스에 설명서가 있는 일반의약품인지, "
+            "제품 이름을 확인해 다시 물어 주세요.")
+
+
+def is_name_reply(text):
+    """되묻기에 대한 답이 약 이름 하나인가 (짧고 질문 꼴이 아님). 새 질문이면 되묻기를 버리고 새로 처리"""
+    t = text.strip()
+    return 0 < len(t) <= 30 and "?" not in t and len(t.split()) <= 3
+
+
+def reuses_previous(state):
+    """첫 출력이 '완료'(도구 없음과 다름): 이전 대화의 결과로 충분하다고 본 것"""
+    return bool(state["steps"]) and state["steps"][0]["text"].strip() == "완료"
 
 
 COMBINE = re.compile(r"함께|병용|같이")  # 다른 약과 함께 쓰는 것에 대한 문장

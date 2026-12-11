@@ -53,6 +53,12 @@ td.n{font-family:ui-monospace,Consolas,monospace;white-space:nowrap}
 details summary{cursor:pointer;font-weight:600;font-size:14px}
 .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:s 1s linear infinite;vertical-align:-2px}
 @keyframes s{to{transform:rotate(360deg)}}
+.ctx{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;padding:8px 10px;border-radius:8px;background:var(--accent-soft);color:var(--accent)}
+.ctx ol{margin:0;padding-left:18px;color:var(--fg)}
+.clar{margin-top:12px;display:grid;gap:8px}
+.clar .opts{display:flex;flex-wrap:wrap;gap:8px}
+.clar button{border-color:var(--accent);color:var(--accent)}
+.policy{margin:0;padding-left:18px;font-size:13px}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -69,6 +75,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px}
       <label><input type="checkbox" id="router" checked> 라우터 학습 어댑터</label>
       <label><input type="checkbox" id="select" checked> 고르기 학습 어댑터(DG)</label>
       <label><input type="checkbox" id="age" checked> 나이 규칙</label>
+      <label><input type="checkbox" id="conv" checked> 이어지는 대화 · 되묻기</label>
       <span style="flex:1"></span>
       <span id="timer" class="sub" hidden></span>
       <button id="go" class="primary" disabled>물어보기</button>
@@ -84,6 +91,8 @@ details summary{cursor:pointer;font-weight:600;font-size:14px}
     <div class="sub">평가 질문을 글자 그대로 물으면 정답과 비교한 점수와 정답 문장 표시가 함께 나옵니다. 로컬 llama.cpp(3B Q8)로 돌아 질문 하나에 수십 초 걸릴 수 있습니다.</div>
   </section>
 
+  <div id="ctx" class="ctx" hidden><span>이어서 묻는 중 · 이전 질문</span><ol id="ctxList"></ol><span style="flex:1"></span><button id="reset">새 대화</button></div>
+
   <section id="err" class="card msg" hidden></section>
 
   <div id="out" hidden style="display:grid;gap:16px">
@@ -98,6 +107,7 @@ details summary{cursor:pointer;font-weight:600;font-size:14px}
     <section class="card">
       <h2>단계별</h2>
       <div class="stats" id="timing" style="margin-bottom:12px"></div>
+      <div id="policyBox" hidden style="margin-bottom:10px"><b style="font-size:14px">코드 규칙이 한 일</b><ul class="policy" id="policy"></ul></div>
       <details open><summary>① 라우터 · 도구 호출</summary><div id="steps"></div></details>
       <details style="margin-top:10px"><summary>② 고르기 모델 출력</summary><pre id="selRaw"></pre></details>
       <details style="margin-top:10px" id="unitsBox"><summary>③ 받은 문장 전체 (<span id="unitN"></span>)</summary>
@@ -109,7 +119,20 @@ details summary{cursor:pointer;font-weight:600;font-size:14px}
 <script>
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-let EX = [];
+const Q_HINT = $('q').placeholder;
+let EX = [], CTX = [], PENDING = null;  // PENDING: 서버가 되물은 것. 다음 입력을 그 답으로 보낸다
+
+function showCtx(){
+  const on = $('conv').checked && CTX.length > 0;
+  $('ctx').hidden = !on;
+  const ol = $('ctxList'); ol.textContent = '';
+  for (const t of CTX){
+    const prods = t.results.map(r => r.product || (r.drugs ? r.drugs.map(d => d.product || d.input).join(' + ') : null)).filter(Boolean);
+    ol.append(el('li', null, t.q + (prods.length ? `  → ${prods.join(', ')}` : '')));
+  }
+}
+$('reset').onclick = () => { CTX = []; PENDING = null; showCtx(); $('q').focus(); };
+$('conv').onchange = showCtx;
 
 async function poll(){
   try{
@@ -151,10 +174,14 @@ async function ask(){
   const tick = setInterval(() => { timer.textContent = ''; timer.append(el('span','spin'), ` ${Math.round((Date.now()-t0)/1000)}초`); }, 500);
   try{
     const r = await fetch('/api/ask', {method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({question, router_lora:$('router').checked, select_lora:$('select').checked, age_rule:$('age').checked})});
+      body: JSON.stringify({question, router_lora:$('router').checked, select_lora:$('select').checked, age_rule:$('age').checked,
+                            conversation:$('conv').checked, context:$('conv').checked ? CTX : [],
+                            pending:$('conv').checked ? PENDING : null})});
     const d = await r.json();
     if (!r.ok) throw new Error(d.detail || r.statusText);
     render(d, (Date.now()-t0)/1000);
+    if (d.conversation.on){ CTX = d.conversation.context; PENDING = (d.conversation.clarify || {}).pending || null; showCtx(); $('q').value = ''; }
+    $('q').placeholder = PENDING ? '목록에 없으면 제품 이름을 다시 쓰거나 "모르겠어"' : Q_HINT;
   }catch(e){ $('err').textContent = '오류: ' + e.message; $('err').hidden = false; }
   finally{ clearInterval(tick); timer.textContent = `${Math.round((Date.now()-t0)/1000)}초`; $('go').disabled = false; }
 }
@@ -179,7 +206,30 @@ function render(d, total){
     }
     box.append(h, ul); a.append(box);
   }
+  const c = d.conversation.clarify;
+  if (c){
+    const box = el('div','clar');
+    if (!c.blocking) box.append(el('div','msg', c.text));
+    const opts = el('div','opts');
+    for (const o of c.options){
+      const b = el('button', null, o.label);
+      b.onclick = () => { PENDING = null; $('q').value = o.question; ask(); };
+      opts.append(b);
+    }
+    if (c.pending){  // 목록에 없을 때: 그만 묻고 '찾지 못함'으로 끝낸다
+      const b = el('button', null, '찾는 약이 없어요');
+      b.onclick = () => { $('q').value = '모르겠어'; ask(); };
+      opts.append(b);
+    }
+    box.append(opts); a.append(box);
+  }
   a.append(el('div','disc', d.answer.disclaimer));
+
+  const conv = d.conversation, pb = $('policy'); pb.textContent = '';
+  const notes = [...(conv.history_turns ? [`이전 대화 ${conv.history_turns}턴을 라우터에 함께 넘김`] : []),
+                 ...(conv.asked !== d.question ? [`라우터에 넘긴 질문: ${conv.asked}`] : []), ...conv.policy];
+  for (const n of notes) pb.append(el('li', null, n));
+  $('policyBox').hidden = !notes.length;
 
   // 정답 비교
   const gc = $('goldCard'); gc.hidden = !d.gold;
