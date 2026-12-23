@@ -1,11 +1,5 @@
 # 포트폴리오
 
-## [`image/xray/`](image/xray/README.md) — 흉부 X-ray 판독 보조 AI
-
-CheXpert로 학습하고 NIH로 테스트. CNN(ConvNeXt-T)과 ViT(ViT-S/16)를 같은 조건으로 비교해
-다른 병원에서 CNN이 조금 높고(+0.008, 기흉 +0.025), 질병마다 특정 위치의 작은 소견을 봐야 하는 특성에 맞아 CNN을 선택.
-사전학습을 빼면 두 구조의 차이가 4.5배로 커지는 것도 확인. FastAPI 모델 서버와 웹을 분리한 데모.
-
 ## [`drug-agent/`](drug-agent/README.md) — 의약품 설명서 상담 Agent
 
 식약처 설명서의 원문 문장만 골라 답하는 RAG + Tool Calling Agent. Qwen2.5-3B에 LoRA 두 개
